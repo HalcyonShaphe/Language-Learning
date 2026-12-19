@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "grammar_zh",
+  "language": "zh",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "zh_01",
+      "level": 1,
+      "title": "Trật tự câu",
+      "formula": "Chủ ngữ + động từ + tân ngữ",
+      "explanation": "Tiếng Trung phổ thông thường đặt tân ngữ sau động từ.",
+      "examples": [
+        {
+          "text": "我学中文。",
+          "reading": "Wǒ xué Zhōngwén.",
+          "meaning": "Tôi học tiếng Trung."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "我___中文。 (học)",
+          "options": [
+            "学",
+            "吃",
+            "喝"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_02",
+      "level": 1,
+      "title": "Câu hỏi với 吗",
+      "formula": "Câu trần thuật + 吗？",
+      "explanation": "Thêm 吗 cuối câu để hỏi có/không. Giữ nguyên trật tự câu.",
+      "examples": [
+        {
+          "text": "你是学生吗？",
+          "reading": "Nǐ shì xuésheng ma?",
+          "meaning": "Bạn là học sinh à?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "你是学生___？",
+          "options": [
+            "吗",
+            "的",
+            "了"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_03",
+      "level": 1,
+      "title": "Phủ định 不",
+      "formula": "不 + động từ / tính từ",
+      "explanation": "不 thường phủ định thói quen, ý định hoặc trạng thái.",
+      "examples": [
+        {
+          "text": "我不喝咖啡。",
+          "reading": "Wǒ bù hē kāfēi.",
+          "meaning": "Tôi không uống cà phê."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "我___喝咖啡。 (không)",
+          "options": [
+            "不",
+            "很",
+            "也"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_04",
+      "level": 2,
+      "title": "Sở hữu 的",
+      "formula": "Người sở hữu + 的 + danh từ",
+      "explanation": "的 nối người sở hữu với vật được sở hữu.",
+      "examples": [
+        {
+          "text": "这是我的书。",
+          "reading": "Zhè shì wǒ de shū.",
+          "meaning": "Đây là sách của tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "我___书 (sách của tôi)",
+          "options": [
+            "的",
+            "吗",
+            "过"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_05",
+      "level": 2,
+      "title": "Số và lượng từ",
+      "formula": "Số + lượng từ + danh từ",
+      "explanation": "Dùng lượng từ thích hợp giữa số và danh từ, ví dụ 本 cho sách.",
+      "examples": [
+        {
+          "text": "我有三本书。",
+          "reading": "Wǒ yǒu sān běn shū.",
+          "meaning": "Tôi có ba quyển sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "三___书",
+          "options": [
+            "本",
+            "杯",
+            "条"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_06",
+      "level": 2,
+      "title": "Kinh nghiệm với 过",
+      "formula": "Động từ + 过",
+      "explanation": "过 diễn tả trải nghiệm đã từng có.",
+      "examples": [
+        {
+          "text": "我去过北京。",
+          "reading": "Wǒ qùguo Běijīng.",
+          "meaning": "Tôi từng đến Bắc Kinh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "我去___北京。 (từng)",
+          "options": [
+            "过",
+            "吗",
+            "的"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_07",
+      "level": 3,
+      "title": "So sánh với 比",
+      "formula": "A + 比 + B + tính từ",
+      "explanation": "比 đặt trước đối tượng được đem ra so sánh.",
+      "examples": [
+        {
+          "text": "今天比昨天冷。",
+          "reading": "Jīntiān bǐ zuótiān lěng.",
+          "meaning": "Hôm nay lạnh hơn hôm qua."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "今天___昨天冷。",
+          "options": [
+            "比",
+            "把",
+            "被"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_08",
+      "level": 3,
+      "title": "Câu chữ 把",
+      "formula": "Chủ ngữ + 把 + tân ngữ + động từ + bổ ngữ",
+      "explanation": "把 nhấn mạnh cách xử lý hoặc kết quả tác động lên đối tượng xác định.",
+      "examples": [
+        {
+          "text": "请把门关上。",
+          "reading": "Qǐng bǎ mén guānshàng.",
+          "meaning": "Vui lòng đóng cửa lại."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "请___门关上。",
+          "options": [
+            "把",
+            "比",
+            "从"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_09",
+      "level": 3,
+      "title": "Nhượng bộ 虽然…但是…",
+      "formula": "虽然 + mệnh đề + 但是 + mệnh đề",
+      "explanation": "Dùng cặp liên từ để nối hai ý tương phản.",
+      "examples": [
+        {
+          "text": "虽然很累，但是我很开心。",
+          "reading": "Suīrán hěn lèi, dànshì wǒ hěn kāixīn.",
+          "meaning": "Tuy rất mệt nhưng tôi rất vui."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "虽然很累，___我很开心。",
+          "options": [
+            "但是",
+            "因为",
+            "所以"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

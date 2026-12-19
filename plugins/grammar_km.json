@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "grammar_km",
+  "language": "km",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "km_01",
+      "level": 1,
+      "title": "Trật tự câu",
+      "formula": "Chủ ngữ + động từ + tân ngữ",
+      "explanation": "Tiếng Khmer thường đặt tân ngữ sau động từ.",
+      "examples": [
+        {
+          "text": "ខ្ញុំរៀនភាសាខ្មែរ។",
+          "reading": "khnhom rien phiesa khmae",
+          "meaning": "Tôi học tiếng Khmer."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ខ្ញុំ___ភាសាខ្មែរ។ (học)",
+          "options": [
+            "រៀន",
+            "ផឹក",
+            "ញ៉ាំ"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_02",
+      "level": 1,
+      "title": "Câu hỏi có không",
+      "formula": "តើ + câu + ទេ?",
+      "explanation": "Có thể dùng តើ mở đầu và ទេ ở cuối để hỏi có/không.",
+      "examples": [
+        {
+          "text": "តើអ្នកសុខសប្បាយទេ?",
+          "reading": "tae neak sok sabbay te?",
+          "meaning": "Bạn khỏe không?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "តើអ្នកសុខសប្បាយ___?",
+          "options": [
+            "ទេ",
+            "និង",
+            "នៃ"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_03",
+      "level": 1,
+      "title": "Phủ định",
+      "formula": "មិន + động từ + ទេ",
+      "explanation": "Mẫu phủ định phổ biến dùng មិន trước động từ, ទេ cuối câu.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមិនដឹងទេ។",
+          "reading": "khnhom min deng te",
+          "meaning": "Tôi không biết."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ខ្ញុំ___ដឹងទេ។",
+          "options": [
+            "មិន",
+            "នឹង",
+            "បាន"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_04",
+      "level": 2,
+      "title": "Sở hữu",
+      "formula": "Danh từ + របស់ + người sở hữu",
+      "explanation": "Trong mẫu này, người sở hữu đứng sau danh từ và របស់.",
+      "examples": [
+        {
+          "text": "នេះជាសៀវភៅរបស់ខ្ញុំ។",
+          "reading": "nih chea sievphov robos khnhom",
+          "meaning": "Đây là sách của tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "សៀវភៅ___ខ្ញុំ (sách của tôi)",
+          "options": [
+            "របស់",
+            "ទៅ",
+            "នឹង"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_05",
+      "level": 2,
+      "title": "Đang thực hiện",
+      "formula": "កំពុង + động từ",
+      "explanation": "កំពុង diễn tả hành động đang diễn ra.",
+      "examples": [
+        {
+          "text": "ខ្ញុំកំពុងអានសៀវភៅ។",
+          "reading": "khnhom kompong an sievphov",
+          "meaning": "Tôi đang đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ខ្ញុំ___អានសៀវភៅ។ (đang)",
+          "options": [
+            "កំពុង",
+            "មិន",
+            "នឹង"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_06",
+      "level": 2,
+      "title": "Tương lai",
+      "formula": "នឹង + động từ",
+      "explanation": "នឹង có thể đánh dấu dự định hoặc sự việc trong tương lai.",
+      "examples": [
+        {
+          "text": "ខ្ញុំនឹងទៅភ្នំពេញ។",
+          "reading": "khnhom neng tov phnom penh",
+          "meaning": "Tôi sẽ đi Phnom Penh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ខ្ញុំ___ទៅភ្នំពេញ។ (sẽ)",
+          "options": [
+            "នឹង",
+            "កំពុង",
+            "មិន"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_07",
+      "level": 3,
+      "title": "So sánh hơn",
+      "formula": "A + tính từ + ជាង + B",
+      "explanation": "ជាង tương ứng với hơn trong phép so sánh.",
+      "examples": [
+        {
+          "text": "ផ្ទះនេះធំជាងផ្ទះនោះ។",
+          "reading": "pteah nih thom cheang pteah noh",
+          "meaning": "Nhà này lớn hơn nhà kia."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ផ្ទះនេះធំ___ផ្ទះនោះ។",
+          "options": [
+            "ជាង",
+            "របស់",
+            "និង"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_08",
+      "level": 3,
+      "title": "Nguyên nhân",
+      "formula": "Mệnh đề + ពីព្រោះ + nguyên nhân",
+      "explanation": "ពីព្រោះ dùng để giới thiệu lý do.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមិនទៅទេ ពីព្រោះខ្ញុំឈឺ។",
+          "reading": "khnhom min tov te, pi pruoh khnhom chheu",
+          "meaning": "Tôi không đi vì tôi bệnh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ខ្ញុំមិនទៅទេ ___ខ្ញុំឈឺ។",
+          "options": [
+            "ពីព្រោះ",
+            "ប៉ុន្តែ",
+            "ឬ"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_09",
+      "level": 3,
+      "title": "Điều kiện",
+      "formula": "បើ + điều kiện + kết quả",
+      "explanation": "បើ tương ứng với nếu, dùng trước điều kiện.",
+      "examples": [
+        {
+          "text": "បើភ្លៀង ខ្ញុំនឹងនៅផ្ទះ។",
+          "reading": "bae phlieng, khnhom neng nov pteah",
+          "meaning": "Nếu trời mưa, tôi sẽ ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "___ភ្លៀង ខ្ញុំនឹងនៅផ្ទះ។",
+          "options": [
+            "បើ",
+            "និង",
+            "ឬ"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

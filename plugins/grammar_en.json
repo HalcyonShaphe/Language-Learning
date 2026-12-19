@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "grammar_en",
+  "language": "en",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "en_01",
+      "level": 1,
+      "title": "To be",
+      "formula": "I am / He is / They are",
+      "explanation": "Chọn dạng be theo chủ ngữ ở hiện tại.",
+      "examples": [
+        {
+          "text": "She is a student.",
+          "reading": "She is a student.",
+          "meaning": "Cô ấy là học sinh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "She ___ a student.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_02",
+      "level": 1,
+      "title": "Hiện tại đơn",
+      "formula": "S + V(s/es)",
+      "explanation": "Ngôi thứ ba số ít thêm s/es vào động từ ở câu khẳng định.",
+      "examples": [
+        {
+          "text": "He works every day.",
+          "reading": "He works every day.",
+          "meaning": "Anh ấy làm việc mỗi ngày."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "He ___ every day.",
+          "options": [
+            "works",
+            "work",
+            "working"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_03",
+      "level": 1,
+      "title": "Hỏi với do/does",
+      "formula": "Do/Does + S + V?",
+      "explanation": "Sau does dùng động từ nguyên mẫu.",
+      "examples": [
+        {
+          "text": "Does she like tea?",
+          "reading": "Does she like tea?",
+          "meaning": "Cô ấy thích trà không?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Does she ___ tea?",
+          "options": [
+            "like",
+            "likes",
+            "liked"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_04",
+      "level": 2,
+      "title": "Hiện tại tiếp diễn",
+      "formula": "S + am/is/are + V-ing",
+      "explanation": "Dùng cho hành động đang diễn ra tại thời điểm nói.",
+      "examples": [
+        {
+          "text": "I am reading a book.",
+          "reading": "I am reading a book.",
+          "meaning": "Tôi đang đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "I am ___ a book.",
+          "options": [
+            "reading",
+            "read",
+            "reads"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_05",
+      "level": 2,
+      "title": "Quá khứ đơn",
+      "formula": "S + V-ed / V2",
+      "explanation": "Dùng cho hành động đã kết thúc trong quá khứ.",
+      "examples": [
+        {
+          "text": "We went home yesterday.",
+          "reading": "We went home yesterday.",
+          "meaning": "Hôm qua chúng tôi về nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "We ___ home yesterday.",
+          "options": [
+            "went",
+            "go",
+            "going"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_06",
+      "level": 2,
+      "title": "So sánh hơn",
+      "formula": "Tính từ ngắn-er + than",
+      "explanation": "Với tính từ ngắn như tall, thêm -er và đặt than trước đối tượng so sánh.",
+      "examples": [
+        {
+          "text": "Tom is taller than Ben.",
+          "reading": "Tom is taller than Ben.",
+          "meaning": "Tom cao hơn Ben."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Tom is ___ than Ben.",
+          "options": [
+            "taller",
+            "tallest",
+            "tall"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_07",
+      "level": 3,
+      "title": "Hiện tại hoàn thành",
+      "formula": "S + have/has + V3",
+      "explanation": "Dùng cho trải nghiệm hoặc sự việc có liên hệ đến hiện tại.",
+      "examples": [
+        {
+          "text": "I have visited Bangkok.",
+          "reading": "I have visited Bangkok.",
+          "meaning": "Tôi đã từng đến Bangkok."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "I have ___ Bangkok.",
+          "options": [
+            "visited",
+            "visit",
+            "visiting"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_08",
+      "level": 3,
+      "title": "Điều kiện loại 2",
+      "formula": "If + S + V2, S + would + V",
+      "explanation": "Diễn tả tình huống giả định ở hiện tại hoặc tương lai.",
+      "examples": [
+        {
+          "text": "If I had time, I would travel.",
+          "reading": "If I had time, I would travel.",
+          "meaning": "Nếu có thời gian, tôi sẽ đi du lịch."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "If I had time, I ___ travel.",
+          "options": [
+            "would",
+            "will",
+            "did"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_09",
+      "level": 3,
+      "title": "Câu bị động",
+      "formula": "S + be + V3",
+      "explanation": "Chủ ngữ nhận tác động của hành động. Chia be theo thì và chủ ngữ.",
+      "examples": [
+        {
+          "text": "The book was written in 2020.",
+          "reading": "The book was written in 2020.",
+          "meaning": "Cuốn sách được viết năm 2020."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "The book was ___ in 2020.",
+          "options": [
+            "written",
+            "write",
+            "writing"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

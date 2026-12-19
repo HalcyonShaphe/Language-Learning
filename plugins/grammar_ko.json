@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "grammar_ko",
+  "language": "ko",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "ko_01",
+      "level": 1,
+      "title": "Trật tự câu",
+      "formula": "Chủ ngữ + tân ngữ + động từ",
+      "explanation": "Động từ thường đứng cuối câu tiếng Hàn.",
+      "examples": [
+        {
+          "text": "저는 한국어를 공부해요.",
+          "reading": "jeoneun hangugeoreul gongbuhaeyo",
+          "meaning": "Tôi học tiếng Hàn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "저는 한국어를 ___. (học)",
+          "options": [
+            "공부해요",
+            "먹어요",
+            "마셔요"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_02",
+      "level": 1,
+      "title": "Trợ từ chủ đề",
+      "formula": "Danh từ + 은/는",
+      "explanation": "Dùng 은 sau phụ âm cuối, 는 sau nguyên âm.",
+      "examples": [
+        {
+          "text": "저는 학생이에요.",
+          "reading": "jeoneun haksaeng-ieyo",
+          "meaning": "Tôi là học sinh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "저___ 학생이에요.",
+          "options": [
+            "는",
+            "은",
+            "을"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_03",
+      "level": 1,
+      "title": "Trợ từ tân ngữ",
+      "formula": "Danh từ + 을/를",
+      "explanation": "Dùng 을 sau phụ âm cuối, 를 sau nguyên âm.",
+      "examples": [
+        {
+          "text": "저는 책을 읽어요.",
+          "reading": "jeoneun chaegeul ilgeoyo",
+          "meaning": "Tôi đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "책___ 읽어요.",
+          "options": [
+            "을",
+            "를",
+            "는"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_04",
+      "level": 2,
+      "title": "Phủ định 안",
+      "formula": "안 + động từ / tính từ",
+      "explanation": "안 đặt trước nhiều động từ, tính từ để phủ định.",
+      "examples": [
+        {
+          "text": "저는 커피를 안 마셔요.",
+          "reading": "jeoneun keopireul an masyeoyo",
+          "meaning": "Tôi không uống cà phê."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "커피를 ___ 마셔요. (không)",
+          "options": [
+            "안",
+            "잘",
+            "또"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_05",
+      "level": 2,
+      "title": "Quá khứ",
+      "formula": "Gốc động từ + 았/었어요",
+      "explanation": "Chọn 았/었 theo nguyên âm của gốc. 가다 trở thành 갔어요.",
+      "examples": [
+        {
+          "text": "어제 학교에 갔어요.",
+          "reading": "eoje hakgyoe gasseoyo",
+          "meaning": "Hôm qua tôi đã đến trường."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "어제 학교에 ___.",
+          "options": [
+            "갔어요",
+            "갈 거예요",
+            "가고 있어요"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_06",
+      "level": 2,
+      "title": "Đang thực hiện",
+      "formula": "Gốc động từ + 고 있어요",
+      "explanation": "Diễn tả hành động đang diễn ra.",
+      "examples": [
+        {
+          "text": "지금 책을 읽고 있어요.",
+          "reading": "jigeum chaegeul ilkgo isseoyo",
+          "meaning": "Bây giờ tôi đang đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "지금 책을 읽___ 있어요.",
+          "options": [
+            "고",
+            "면",
+            "지만"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_07",
+      "level": 3,
+      "title": "Điều kiện -(으)면",
+      "formula": "Gốc động từ/tính từ + (으)면",
+      "explanation": "Dùng 으면 sau phụ âm cuối (trừ ㄹ), 면 sau nguyên âm hoặc ㄹ.",
+      "examples": [
+        {
+          "text": "시간이 있으면 만나요.",
+          "reading": "sigani isseumyeon mannayo",
+          "meaning": "Nếu có thời gian thì gặp nhau nhé."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "시간이 있___ 만나요.",
+          "options": [
+            "으면",
+            "지만",
+            "어서"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_08",
+      "level": 3,
+      "title": "Tương phản -지만",
+      "formula": "Gốc động từ/tính từ + 지만",
+      "explanation": "지만 nối hai ý tương phản, nghĩa là nhưng.",
+      "examples": [
+        {
+          "text": "비싸지만 좋아요.",
+          "reading": "bissajiman joayo",
+          "meaning": "Tuy đắt nhưng tốt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "비싸___ 좋아요.",
+          "options": [
+            "지만",
+            "고",
+            "면"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ko_09",
+      "level": 3,
+      "title": "Mục đích -(으)러",
+      "formula": "Gốc động từ + (으)러 + động từ di chuyển",
+      "explanation": "Dùng để chỉ mục đích khi đi/đến đâu đó. 먹다 dùng 먹으러.",
+      "examples": [
+        {
+          "text": "밥을 먹으러 가요.",
+          "reading": "babeul meogeureo gayo",
+          "meaning": "Tôi đi ăn cơm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "밥을 먹___ 가요. (đi để ăn)",
+          "options": [
+            "으러",
+            "으면",
+            "지만"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "grammar_th",
+  "language": "th",
+  "version": 1,
+  "lessons": [
+    {
+      "id": "th_01",
+      "level": 1,
+      "title": "Trật tự câu",
+      "formula": "Chủ ngữ + động từ + tân ngữ",
+      "explanation": "Tiếng Thái thường đặt động từ trước tân ngữ.",
+      "examples": [
+        {
+          "text": "ฉันเรียนภาษาไทย",
+          "reading": "chan rian phasa thai",
+          "meaning": "Tôi học tiếng Thái."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ฉัน___ภาษาไทย (học)",
+          "options": [
+            "เรียน",
+            "กิน",
+            "ดื่ม"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_02",
+      "level": 1,
+      "title": "Câu hỏi ไหม",
+      "formula": "Câu + ไหม?",
+      "explanation": "ไหม ở cuối câu dùng để hỏi có/không.",
+      "examples": [
+        {
+          "text": "คุณชอบกาแฟไหม",
+          "reading": "khun chop kafae mai?",
+          "meaning": "Bạn thích cà phê không?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "คุณชอบกาแฟ___?",
+          "options": [
+            "ไหม",
+            "ของ",
+            "แล้ว"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_03",
+      "level": 1,
+      "title": "Phủ định ไม่",
+      "formula": "ไม่ + động từ / tính từ",
+      "explanation": "Đặt ไม่ trước động từ hoặc tính từ cần phủ định.",
+      "examples": [
+        {
+          "text": "ฉันไม่กินเนื้อ",
+          "reading": "chan mai kin nuea",
+          "meaning": "Tôi không ăn thịt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ฉัน___กินเนื้อ",
+          "options": [
+            "ไม่",
+            "จะ",
+            "กำลัง"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_04",
+      "level": 2,
+      "title": "Sở hữu ของ",
+      "formula": "Danh từ + ของ + người sở hữu",
+      "explanation": "ของ nối vật sở hữu với chủ sở hữu.",
+      "examples": [
+        {
+          "text": "นี่คือหนังสือของฉัน",
+          "reading": "ni khue nangsue khong chan",
+          "meaning": "Đây là sách của tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "หนังสือ___ฉัน",
+          "options": [
+            "ของ",
+            "กว่า",
+            "เพราะ"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_05",
+      "level": 2,
+      "title": "Hành động đang diễn ra",
+      "formula": "กำลัง + động từ",
+      "explanation": "กำลัง đánh dấu hành động đang tiếp diễn.",
+      "examples": [
+        {
+          "text": "ฉันกำลังอ่านหนังสือ",
+          "reading": "chan kamlang an nangsue",
+          "meaning": "Tôi đang đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ฉัน___อ่านหนังสือ (đang)",
+          "options": [
+            "กำลัง",
+            "จะ",
+            "เคย"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_06",
+      "level": 2,
+      "title": "Tương lai จะ",
+      "formula": "จะ + động từ",
+      "explanation": "จะ diễn tả sự việc sắp tới hoặc dự định.",
+      "examples": [
+        {
+          "text": "พรุ่งนี้ฉันจะไปตลาด",
+          "reading": "phrung ni chan cha pai talat",
+          "meaning": "Ngày mai tôi sẽ đi chợ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "พรุ่งนี้ฉัน___ไปตลาด (sẽ)",
+          "options": [
+            "จะ",
+            "กำลัง",
+            "เคย"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_07",
+      "level": 3,
+      "title": "So sánh กว่า",
+      "formula": "A + tính từ + กว่า + B",
+      "explanation": "กว่า đứng sau tính từ để tạo phép so sánh hơn.",
+      "examples": [
+        {
+          "text": "วันนี้ร้อนกว่าเมื่อวาน",
+          "reading": "wan ni ron kwa muea wan",
+          "meaning": "Hôm nay nóng hơn hôm qua."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "วันนี้ร้อน___เมื่อวาน",
+          "options": [
+            "กว่า",
+            "ของ",
+            "ไหม"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_08",
+      "level": 3,
+      "title": "Nguyên nhân เพราะ",
+      "formula": "Kết quả + เพราะ + nguyên nhân",
+      "explanation": "เพราะ dùng để nêu lý do.",
+      "examples": [
+        {
+          "text": "ฉันไม่ไปเพราะฝนตก",
+          "reading": "chan mai pai phro fon tok",
+          "meaning": "Tôi không đi vì trời mưa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ฉันไม่ไป___ฝนตก",
+          "options": [
+            "เพราะ",
+            "แต่",
+            "หรือ"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_09",
+      "level": 3,
+      "title": "Điều kiện ถ้า",
+      "formula": "ถ้า + điều kiện + kết quả",
+      "explanation": "ถ้า mở đầu mệnh đề điều kiện.",
+      "examples": [
+        {
+          "text": "ถ้าฝนตก ฉันจะอยู่บ้าน",
+          "reading": "tha fon tok, chan cha yu ban",
+          "meaning": "Nếu trời mưa, tôi sẽ ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "___ฝนตก ฉันจะอยู่บ้าน",
+          "options": [
+            "ถ้า",
+            "กับ",
+            "และ"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
