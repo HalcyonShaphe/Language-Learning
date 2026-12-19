@@ -3,53 +3,53 @@
   "plugins": [
     {
       "id": "grammar_zh",
-      "version": 1,
+      "version": 2,
       "language": "zh",
       "title": "Ngữ pháp tiếng trung",
       "type": "grammar",
       "path": "plugins/grammar_zh.json",
-      "bytes": 5888,
-      "sha256": "176ed2c1dd9ee37ec0b1c90d7ccc0b9c99aca24a38b661d0946062f94d873ae4"
+      "bytes": 109389,
+      "sha256": "0173d0e1a72bb26f034e950ab7c31b6a310bb1f16b7e39a576c33908fca8732f"
     },
     {
       "id": "grammar_km",
-      "version": 1,
+      "version": 2,
       "language": "km",
       "title": "Ngữ pháp tiếng khmer",
       "type": "grammar",
       "path": "plugins/grammar_km.json",
-      "bytes": 6638,
-      "sha256": "735c4316948bd6948f0bc5a25ad6f7dd07c81f689a17851e6625719e949118bf"
+      "bytes": 117610,
+      "sha256": "eac1906e51ebc52a0eeb54d2be1fcaa096f094713a1b47863b01cfb2fc4b867d"
     },
     {
       "id": "grammar_en",
-      "version": 1,
+      "version": 2,
       "language": "en",
       "title": "Ngữ pháp tiếng anh",
       "type": "grammar",
       "path": "plugins/grammar_en.json",
-      "bytes": 5756,
-      "sha256": "8eee39a818e647d7ef0e8a7d986f59c69f78595535963cc065bb043fc12e6679"
+      "bytes": 109652,
+      "sha256": "a85734cde2c79187e043983551d6e9eeed56166882e5fdf2f11f49a542a15909"
     },
     {
       "id": "grammar_th",
-      "version": 1,
+      "version": 2,
       "language": "th",
       "title": "Ngữ pháp tiếng thái",
       "type": "grammar",
       "path": "plugins/grammar_th.json",
-      "bytes": 6480,
-      "sha256": "723cb197a204ae2d006310edd11d220a0533ab05f86a5c34f475e1f4ba9e7df1"
+      "bytes": 113971,
+      "sha256": "a2fe46603332855d90d36b1c2610f9d11ca4ac6b9335dc5e8c69642905e13275"
     },
     {
       "id": "grammar_ko",
-      "version": 1,
+      "version": 2,
       "language": "ko",
       "title": "Ngữ pháp tiếng hàn",
       "type": "grammar",
       "path": "plugins/grammar_ko.json",
-      "bytes": 5955,
-      "sha256": "55f844a52126da4cac60736a1d9c9007096946239f3b01e898009ef2228c18d6"
+      "bytes": 107460,
+      "sha256": "bcda1b176dff283dfbad1669dc34016181624b0ad58a54354873a3b159fb624b"
     }
   ]
 }
