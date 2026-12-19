@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "grammar_en",
   "language": "en",
-  "version": 1,
+  "version": 2,
   "lessons": [
     {
       "id": "en_01",
@@ -226,6 +226,3100 @@
             "writing"
           ],
           "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_10",
+      "level": 1,
+      "title": "Mạo từ a",
+      "formula": "a + danh từ đếm được",
+      "explanation": "Dùng a trước âm phụ âm khi nói tới một vật chưa xác định.",
+      "examples": [
+        {
+          "text": "I need a pen.",
+          "reading": "I need a pen.",
+          "meaning": "Tôi cần một cây bút."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «a + danh từ đếm được» trong bài «Mạo từ a»?",
+          "options": [
+            "Dùng a trước âm phụ âm khi nói tới một vật chưa xác định.",
+            "Dùng has với he, she, it ở hiện tại.",
+            "Diễn tả không có khả năng hoặc không thể làm gì."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I need a pen.» có nghĩa là gì?",
+          "options": [
+            "Anh ấy không biết lái xe.",
+            "Tôi cần một cây bút.",
+            "Cô ấy mặc váy đỏ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_11",
+      "level": 1,
+      "title": "Mạo từ an",
+      "formula": "an + danh từ đếm được",
+      "explanation": "Dùng an trước âm nguyên âm, kể cả h câm.",
+      "examples": [
+        {
+          "text": "She is an artist.",
+          "reading": "She is an artist.",
+          "meaning": "Cô ấy là họa sĩ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «an + danh từ đếm được» trong bài «Mạo từ an»?",
+          "options": [
+            "Dùng an trước âm nguyên âm, kể cả h câm.",
+            "Giới thiệu nhiều vật đang tồn tại.",
+            "Dùng với cả danh từ đếm được số nhiều và không đếm được."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «She is an artist.» có nghĩa là gì?",
+          "options": [
+            "Bạn có bao nhiêu quyển sách?",
+            "Cô ấy là họa sĩ.",
+            "Ở đây có hai cái ghế."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_12",
+      "level": 1,
+      "title": "Mạo từ the",
+      "formula": "the + danh từ",
+      "explanation": "Dùng the khi người nghe biết vật nào đang được nói tới.",
+      "examples": [
+        {
+          "text": "Please close the door.",
+          "reading": "Please close the door.",
+          "meaning": "Vui lòng đóng cửa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «the + danh từ» trong bài «Mạo từ the»?",
+          "options": [
+            "Dùng the khi người nghe biết vật nào đang được nói tới.",
+            "Dùng don't để yêu cầu không làm gì.",
+            "Lược chủ ngữ you khi ra yêu cầu trực tiếp."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «Please close the door.» có nghĩa là gì?",
+          "options": [
+            "Cái cốc ở trên bàn.",
+            "Vui lòng đóng cửa.",
+            "Có ba cái hộp."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_13",
+      "level": 1,
+      "title": "Số nhiều -s",
+      "formula": "N + s",
+      "explanation": "Phần lớn danh từ đếm được thêm s để tạo số nhiều.",
+      "examples": [
+        {
+          "text": "I have two cats.",
+          "reading": "I have two cats.",
+          "meaning": "Tôi có hai con mèo."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + s» trong bài «Số nhiều -s»?",
+          "options": [
+            "Phần lớn danh từ đếm được thêm s để tạo số nhiều.",
+            "Thêm 's sau người sở hữu.",
+            "This chỉ vật gần, that chỉ vật xa."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I have two cats.» có nghĩa là gì?",
+          "options": [
+            "Căn phòng sạch.",
+            "Tôi mua vài quả táo.",
+            "Tôi có hai con mèo."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_14",
+      "level": 1,
+      "title": "Số nhiều -es",
+      "formula": "N + es",
+      "explanation": "Sau các âm như s, sh, ch thường thêm es.",
+      "examples": [
+        {
+          "text": "There are three boxes.",
+          "reading": "There are three boxes.",
+          "meaning": "Có ba cái hộp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + es» trong bài «Số nhiều -es»?",
+          "options": [
+            "Dùng on khi vật ở trên bề mặt.",
+            "Sau các âm như s, sh, ch thường thêm es.",
+            "Một số danh từ đổi gốc ở số nhiều."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «There are three boxes.» có nghĩa là gì?",
+          "options": [
+            "Chúng ta cần bao nhiêu gạo?",
+            "Có ba cái hộp.",
+            "Có một ngân hàng gần đây."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_15",
+      "level": 1,
+      "title": "Số nhiều bất quy tắc",
+      "formula": "child → children",
+      "explanation": "Một số danh từ đổi gốc ở số nhiều.",
+      "examples": [
+        {
+          "text": "The children are outside.",
+          "reading": "The children are outside.",
+          "meaning": "Bọn trẻ ở bên ngoài."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «child → children» trong bài «Số nhiều bất quy tắc»?",
+          "options": [
+            "Where hỏi vị trí.",
+            "Tính từ mô tả thường đứng trước danh từ.",
+            "Một số danh từ đổi gốc ở số nhiều."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «The children are outside.» có nghĩa là gì?",
+          "options": [
+            "Bọn trẻ ở bên ngoài.",
+            "Ai sống ở đây?",
+            "Cái cốc ở trên bàn."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_16",
+      "level": 1,
+      "title": "Đại từ chủ ngữ",
+      "formula": "I, you, he, she, it, we, they",
+      "explanation": "Đại từ chủ ngữ đứng trước động từ trong câu kể.",
+      "examples": [
+        {
+          "text": "They live here.",
+          "reading": "They live here.",
+          "meaning": "Họ sống ở đây."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «I, you, he, she, it, we, they» trong bài «Đại từ chủ ngữ»?",
+          "options": [
+            "Đại từ chủ ngữ đứng trước động từ trong câu kể.",
+            "Dùng với cả danh từ đếm được số nhiều và không đếm được.",
+            "Giới thiệu sự tồn tại của một vật."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «They live here.» có nghĩa là gì?",
+          "options": [
+            "Trường bạn ở đâu?",
+            "Họ sống ở đây.",
+            "Anh ấy không biết lái xe."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_17",
+      "level": 1,
+      "title": "Đại từ tân ngữ",
+      "formula": "me, him, her, us, them",
+      "explanation": "Dùng dạng tân ngữ sau động từ hoặc giới từ.",
+      "examples": [
+        {
+          "text": "She called me.",
+          "reading": "She called me.",
+          "meaning": "Cô ấy gọi tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «me, him, her, us, them» trong bài «Đại từ tân ngữ»?",
+          "options": [
+            "Tính từ có thể làm vị ngữ sau be.",
+            "Dùng dạng tân ngữ sau động từ hoặc giới từ.",
+            "Lược chủ ngữ you khi ra yêu cầu trực tiếp."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «She called me.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy gọi tôi.",
+            "Vui lòng đóng cửa.",
+            "Cô ấy có một chiếc xe đạp."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_18",
+      "level": 1,
+      "title": "Tính từ sở hữu",
+      "formula": "my/your/his/her + N",
+      "explanation": "Từ sở hữu đứng trước danh từ.",
+      "examples": [
+        {
+          "text": "This is her bag.",
+          "reading": "This is her bag.",
+          "meaning": "Đây là túi của cô ấy."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «my/your/his/her + N» trong bài «Tính từ sở hữu»?",
+          "options": [
+            "Từ sở hữu đứng trước danh từ.",
+            "Khi who là chủ ngữ, không thêm do để hỏi.",
+            "Dùng any trong nhiều câu phủ định."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «This is her bag.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy là họa sĩ.",
+            "Đây là túi của cô ấy.",
+            "Cô ấy có một chiếc xe đạp."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_19",
+      "level": 1,
+      "title": "Đại từ sở hữu",
+      "formula": "mine, yours, his, hers, ours, theirs",
+      "explanation": "Thay cho cả cụm danh từ chỉ sở hữu.",
+      "examples": [
+        {
+          "text": "That seat is mine.",
+          "reading": "That seat is mine.",
+          "meaning": "Chỗ ngồi kia là của tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «mine, yours, his, hers, ours, theirs» trong bài «Đại từ sở hữu»?",
+          "options": [
+            "Dùng the khi người nghe biết vật nào đang được nói tới.",
+            "Thay cho cả cụm danh từ chỉ sở hữu.",
+            "Tính từ mô tả thường đứng trước danh từ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «That seat is mine.» có nghĩa là gì?",
+          "options": [
+            "Căn phòng sạch.",
+            "Chỗ ngồi kia là của tôi.",
+            "Gặp tôi ở nhà ga."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_20",
+      "level": 1,
+      "title": "Sở hữu cách",
+      "formula": "'s + N",
+      "explanation": "Thêm 's sau người sở hữu.",
+      "examples": [
+        {
+          "text": "This is Anna's phone.",
+          "reading": "This is Anna's phone.",
+          "meaning": "Đây là điện thoại của Anna."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «'s + N» trong bài «Sở hữu cách»?",
+          "options": [
+            "Dùng a trước âm phụ âm khi nói tới một vật chưa xác định.",
+            "Thêm 's sau người sở hữu.",
+            "Giới thiệu nhiều vật đang tồn tại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «This is Anna's phone.» có nghĩa là gì?",
+          "options": [
+            "Đây là điện thoại của Anna.",
+            "Ở đây có hai cái ghế.",
+            "Vui lòng đóng cửa."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_21",
+      "level": 1,
+      "title": "This và that",
+      "formula": "this/that + N số ít",
+      "explanation": "This chỉ vật gần, that chỉ vật xa.",
+      "examples": [
+        {
+          "text": "That house is old.",
+          "reading": "That house is old.",
+          "meaning": "Ngôi nhà kia cũ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «this/that + N số ít» trong bài «This và that»?",
+          "options": [
+            "Tính từ mô tả thường đứng trước danh từ.",
+            "Đại từ chủ ngữ đứng trước động từ trong câu kể.",
+            "This chỉ vật gần, that chỉ vật xa."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «That house is old.» có nghĩa là gì?",
+          "options": [
+            "Những đôi giày này mới.",
+            "Ngôi nhà kia cũ.",
+            "Tôi có hai con mèo."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_22",
+      "level": 1,
+      "title": "These và those",
+      "formula": "these/those + N số nhiều",
+      "explanation": "These chỉ nhiều vật gần, those chỉ nhiều vật xa.",
+      "examples": [
+        {
+          "text": "These shoes are new.",
+          "reading": "These shoes are new.",
+          "meaning": "Những đôi giày này mới."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «these/those + N số nhiều» trong bài «These và those»?",
+          "options": [
+            "Can không chia theo ngôi, động từ sau nó ở nguyên mẫu.",
+            "These chỉ nhiều vật gần, those chỉ nhiều vật xa.",
+            "Từ sở hữu đứng trước danh từ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «These shoes are new.» có nghĩa là gì?",
+          "options": [
+            "Căn phòng sạch.",
+            "Những đôi giày này mới.",
+            "Bạn đến trường bằng cách nào?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_23",
+      "level": 1,
+      "title": "There is",
+      "formula": "there is + N số ít",
+      "explanation": "Giới thiệu sự tồn tại của một vật.",
+      "examples": [
+        {
+          "text": "There is a bank nearby.",
+          "reading": "There is a bank nearby.",
+          "meaning": "Có một ngân hàng gần đây."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «there is + N số ít» trong bài «There is»?",
+          "options": [
+            "Giới thiệu sự tồn tại của một vật.",
+            "Dùng the khi người nghe biết vật nào đang được nói tới.",
+            "Một số danh từ đổi gốc ở số nhiều."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «There is a bank nearby.» có nghĩa là gì?",
+          "options": [
+            "Có một ngân hàng gần đây.",
+            "Cô ấy gọi tôi.",
+            "Trường bạn ở đâu?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_24",
+      "level": 1,
+      "title": "There are",
+      "formula": "there are + N số nhiều",
+      "explanation": "Giới thiệu nhiều vật đang tồn tại.",
+      "examples": [
+        {
+          "text": "There are two chairs here.",
+          "reading": "There are two chairs here.",
+          "meaning": "Ở đây có hai cái ghế."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «there are + N số nhiều» trong bài «There are»?",
+          "options": [
+            "Thay cho cả cụm danh từ chỉ sở hữu.",
+            "What có thể hỏi tân ngữ của hành động.",
+            "Giới thiệu nhiều vật đang tồn tại."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «There are two chairs here.» có nghĩa là gì?",
+          "options": [
+            "Ai sống ở đây?",
+            "Bạn có bao nhiêu quyển sách?",
+            "Ở đây có hai cái ghế."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_25",
+      "level": 1,
+      "title": "Tính từ trước danh từ",
+      "formula": "Adj + N",
+      "explanation": "Tính từ mô tả thường đứng trước danh từ.",
+      "examples": [
+        {
+          "text": "She wears a red dress.",
+          "reading": "She wears a red dress.",
+          "meaning": "Cô ấy mặc váy đỏ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + N» trong bài «Tính từ trước danh từ»?",
+          "options": [
+            "Tính từ mô tả thường đứng trước danh từ.",
+            "Dùng don't để yêu cầu không làm gì.",
+            "Thêm 's sau người sở hữu."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «She wears a red dress.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy mặc váy đỏ.",
+            "Có nhiều nước.",
+            "Bạn đến trường bằng cách nào?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_26",
+      "level": 1,
+      "title": "Tính từ sau be",
+      "formula": "S + be + Adj",
+      "explanation": "Tính từ có thể làm vị ngữ sau be.",
+      "examples": [
+        {
+          "text": "The room is clean.",
+          "reading": "The room is clean.",
+          "meaning": "Căn phòng sạch."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + be + Adj» trong bài «Tính từ sau be»?",
+          "options": [
+            "Tính từ có thể làm vị ngữ sau be.",
+            "Lược chủ ngữ you khi ra yêu cầu trực tiếp.",
+            "Từ sở hữu đứng trước danh từ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «The room is clean.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy là họa sĩ.",
+            "Chỗ ngồi kia là của tôi.",
+            "Căn phòng sạch."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_27",
+      "level": 1,
+      "title": "Câu mệnh lệnh",
+      "formula": "V nguyên mẫu",
+      "explanation": "Lược chủ ngữ you khi ra yêu cầu trực tiếp.",
+      "examples": [
+        {
+          "text": "Open your book.",
+          "reading": "Open your book.",
+          "meaning": "Hãy mở sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V nguyên mẫu» trong bài «Câu mệnh lệnh»?",
+          "options": [
+            "Dùng any trong nhiều câu phủ định.",
+            "Lược chủ ngữ you khi ra yêu cầu trực tiếp.",
+            "What có thể hỏi tân ngữ của hành động."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Open your book.» có nghĩa là gì?",
+          "options": [
+            "Hãy mở sách.",
+            "Ai sống ở đây?",
+            "Tôi biết bơi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_28",
+      "level": 1,
+      "title": "Mệnh lệnh phủ định",
+      "formula": "Don't + V",
+      "explanation": "Dùng don't để yêu cầu không làm gì.",
+      "examples": [
+        {
+          "text": "Don't touch the glass.",
+          "reading": "Don't touch the glass.",
+          "meaning": "Đừng chạm vào kính."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Don't + V» trong bài «Mệnh lệnh phủ định»?",
+          "options": [
+            "Dùng don't để yêu cầu không làm gì.",
+            "Where hỏi vị trí.",
+            "Tính từ mô tả thường đứng trước danh từ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «Don't touch the glass.» có nghĩa là gì?",
+          "options": [
+            "Đừng chạm vào kính.",
+            "Bạn bắt đầu làm lúc nào?",
+            "Tôi có hai con mèo."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_29",
+      "level": 1,
+      "title": "Let's đề nghị",
+      "formula": "Let's + V",
+      "explanation": "Rủ người nghe cùng làm gì.",
+      "examples": [
+        {
+          "text": "Let's go home.",
+          "reading": "Let's go home.",
+          "meaning": "Chúng ta về nhà đi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Let's + V» trong bài «Let's đề nghị»?",
+          "options": [
+            "Giới thiệu sự tồn tại của một vật.",
+            "Rủ người nghe cùng làm gì.",
+            "Dùng the khi người nghe biết vật nào đang được nói tới."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Let's go home.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy mặc váy đỏ.",
+            "Chúng ta về nhà đi.",
+            "Chúng tôi không có sữa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_30",
+      "level": 1,
+      "title": "Can khả năng",
+      "formula": "can + V",
+      "explanation": "Can không chia theo ngôi, động từ sau nó ở nguyên mẫu.",
+      "examples": [
+        {
+          "text": "I can swim.",
+          "reading": "I can swim.",
+          "meaning": "Tôi biết bơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «can + V» trong bài «Can khả năng»?",
+          "options": [
+            "Dùng dạng tân ngữ sau động từ hoặc giới từ.",
+            "Can không chia theo ngôi, động từ sau nó ở nguyên mẫu.",
+            "Phần lớn danh từ đếm được thêm s để tạo số nhiều."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «I can swim.» có nghĩa là gì?",
+          "options": [
+            "Tôi có hai con mèo.",
+            "Tôi thường đọc sách ban đêm.",
+            "Tôi biết bơi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_31",
+      "level": 1,
+      "title": "Can't phủ định",
+      "formula": "can't + V",
+      "explanation": "Diễn tả không có khả năng hoặc không thể làm gì.",
+      "examples": [
+        {
+          "text": "He can't drive.",
+          "reading": "He can't drive.",
+          "meaning": "Anh ấy không biết lái xe."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «can't + V» trong bài «Can't phủ định»?",
+          "options": [
+            "Many dùng với danh từ đếm được số nhiều, much dùng với danh từ không đếm được.",
+            "Dùng dạng tân ngữ sau động từ hoặc giới từ.",
+            "Diễn tả không có khả năng hoặc không thể làm gì."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «He can't drive.» có nghĩa là gì?",
+          "options": [
+            "Bạn đến trường bằng cách nào?",
+            "Anh ấy không biết lái xe.",
+            "Có nhiều nước."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_32",
+      "level": 1,
+      "title": "Have sở hữu",
+      "formula": "have/has + N",
+      "explanation": "Dùng has với he, she, it ở hiện tại.",
+      "examples": [
+        {
+          "text": "She has a bicycle.",
+          "reading": "She has a bicycle.",
+          "meaning": "Cô ấy có một chiếc xe đạp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «have/has + N» trong bài «Have sở hữu»?",
+          "options": [
+            "Dùng has với he, she, it ở hiện tại.",
+            "Dùng any trong nhiều câu phủ định.",
+            "How hỏi phương thức thực hiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «She has a bicycle.» có nghĩa là gì?",
+          "options": [
+            "Có nhiều nước.",
+            "Chúng ta về nhà đi.",
+            "Cô ấy có một chiếc xe đạp."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_33",
+      "level": 1,
+      "title": "Some câu khẳng định",
+      "formula": "some + N số nhiều/không đếm được",
+      "explanation": "Chỉ một lượng không xác định.",
+      "examples": [
+        {
+          "text": "I bought some apples.",
+          "reading": "I bought some apples.",
+          "meaning": "Tôi mua vài quả táo."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «some + N số nhiều/không đếm được» trong bài «Some câu khẳng định»?",
+          "options": [
+            "Dùng has với he, she, it ở hiện tại.",
+            "Chỉ một lượng không xác định.",
+            "Dùng với cả danh từ đếm được số nhiều và không đếm được."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «I bought some apples.» có nghĩa là gì?",
+          "options": [
+            "Bọn trẻ ở bên ngoài.",
+            "Cô ấy là họa sĩ.",
+            "Tôi mua vài quả táo."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_34",
+      "level": 1,
+      "title": "Any câu phủ định",
+      "formula": "not + any + N",
+      "explanation": "Dùng any trong nhiều câu phủ định.",
+      "examples": [
+        {
+          "text": "We don't have any milk.",
+          "reading": "We don't have any milk.",
+          "meaning": "Chúng tôi không có sữa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «not + any + N» trong bài «Any câu phủ định»?",
+          "options": [
+            "How hỏi phương thức thực hiện.",
+            "Where hỏi vị trí.",
+            "Dùng any trong nhiều câu phủ định."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «We don't have any milk.» có nghĩa là gì?",
+          "options": [
+            "Đây là điện thoại của Anna.",
+            "Chúng tôi không có sữa.",
+            "Hãy mở sách."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_35",
+      "level": 1,
+      "title": "Much và many",
+      "formula": "many + N đếm được số nhiều",
+      "explanation": "Many dùng với danh từ đếm được số nhiều, much dùng với danh từ không đếm được.",
+      "examples": [
+        {
+          "text": "How many books do you have?",
+          "reading": "How many books do you have?",
+          "meaning": "Bạn có bao nhiêu quyển sách?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «many + N đếm được số nhiều» trong bài «Much và many»?",
+          "options": [
+            "Many dùng với danh từ đếm được số nhiều, much dùng với danh từ không đếm được.",
+            "Dùng the khi người nghe biết vật nào đang được nói tới.",
+            "Dùng an trước âm nguyên âm, kể cả h câm."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «How many books do you have?» có nghĩa là gì?",
+          "options": [
+            "Những đôi giày này mới.",
+            "Anh ấy không biết lái xe.",
+            "Bạn có bao nhiêu quyển sách?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_36",
+      "level": 1,
+      "title": "A lot of",
+      "formula": "a lot of + N",
+      "explanation": "Dùng với cả danh từ đếm được số nhiều và không đếm được.",
+      "examples": [
+        {
+          "text": "There is a lot of water.",
+          "reading": "There is a lot of water.",
+          "meaning": "Có nhiều nước."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «a lot of + N» trong bài «A lot of»?",
+          "options": [
+            "Dùng với cả danh từ đếm được số nhiều và không đếm được.",
+            "Where hỏi vị trí.",
+            "Giới thiệu nhiều vật đang tồn tại."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «There is a lot of water.» có nghĩa là gì?",
+          "options": [
+            "Chìa khóa ở trong ngăn kéo.",
+            "Có nhiều nước.",
+            "Cô ấy mặc váy đỏ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_37",
+      "level": 1,
+      "title": "How much hỏi lượng",
+      "formula": "How much + N không đếm được?",
+      "explanation": "Hỏi lượng của chất hoặc vật không đếm từng đơn vị.",
+      "examples": [
+        {
+          "text": "How much rice do we need?",
+          "reading": "How much rice do we need?",
+          "meaning": "Chúng ta cần bao nhiêu gạo?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «How much + N không đếm được?» trong bài «How much hỏi lượng»?",
+          "options": [
+            "Một số danh từ đổi gốc ở số nhiều.",
+            "Hỏi lượng của chất hoặc vật không đếm từng đơn vị.",
+            "Thay cho cả cụm danh từ chỉ sở hữu."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «How much rice do we need?» có nghĩa là gì?",
+          "options": [
+            "Cô ấy là họa sĩ.",
+            "Chúng ta cần bao nhiêu gạo?",
+            "Bạn bắt đầu làm lúc nào?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_38",
+      "level": 1,
+      "title": "Where hỏi nơi chốn",
+      "formula": "Where + be + S?",
+      "explanation": "Where hỏi vị trí.",
+      "examples": [
+        {
+          "text": "Where is your school?",
+          "reading": "Where is your school?",
+          "meaning": "Trường bạn ở đâu?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Where + be + S?» trong bài «Where hỏi nơi chốn»?",
+          "options": [
+            "Many dùng với danh từ đếm được số nhiều, much dùng với danh từ không đếm được.",
+            "Where hỏi vị trí.",
+            "Dùng has với he, she, it ở hiện tại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Where is your school?» có nghĩa là gì?",
+          "options": [
+            "Hãy mở sách.",
+            "Anh ấy không biết lái xe.",
+            "Trường bạn ở đâu?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_39",
+      "level": 1,
+      "title": "When hỏi thời gian",
+      "formula": "When + trợ động từ + S + V?",
+      "explanation": "When hỏi thời điểm.",
+      "examples": [
+        {
+          "text": "When do you start work?",
+          "reading": "When do you start work?",
+          "meaning": "Bạn bắt đầu làm lúc nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «When + trợ động từ + S + V?» trong bài «When hỏi thời gian»?",
+          "options": [
+            "At xem địa điểm như một điểm gặp hoặc hoạt động.",
+            "Giới thiệu sự tồn tại của một vật.",
+            "When hỏi thời điểm."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «When do you start work?» có nghĩa là gì?",
+          "options": [
+            "Bạn bắt đầu làm lúc nào?",
+            "Đây là túi của cô ấy.",
+            "Cái cốc ở trên bàn."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_40",
+      "level": 1,
+      "title": "Who làm chủ ngữ",
+      "formula": "Who + V?",
+      "explanation": "Khi who là chủ ngữ, không thêm do để hỏi.",
+      "examples": [
+        {
+          "text": "Who lives here?",
+          "reading": "Who lives here?",
+          "meaning": "Ai sống ở đây?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Who + V?» trong bài «Who làm chủ ngữ»?",
+          "options": [
+            "Thêm 's sau người sở hữu.",
+            "Khi who là chủ ngữ, không thêm do để hỏi.",
+            "Dùng in khi vật nằm bên trong phạm vi."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Who lives here?» có nghĩa là gì?",
+          "options": [
+            "Cái cốc ở trên bàn.",
+            "Ai sống ở đây?",
+            "Cô ấy gọi tôi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_41",
+      "level": 1,
+      "title": "What hỏi sự vật",
+      "formula": "What + do/does + S + V?",
+      "explanation": "What có thể hỏi tân ngữ của hành động.",
+      "examples": [
+        {
+          "text": "What do you want?",
+          "reading": "What do you want?",
+          "meaning": "Bạn muốn gì?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «What + do/does + S + V?» trong bài «What hỏi sự vật»?",
+          "options": [
+            "Dùng has với he, she, it ở hiện tại.",
+            "What có thể hỏi tân ngữ của hành động.",
+            "Dùng với cả danh từ đếm được số nhiều và không đếm được."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «What do you want?» có nghĩa là gì?",
+          "options": [
+            "Đừng chạm vào kính.",
+            "Bạn muốn gì?",
+            "Có nhiều nước."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_42",
+      "level": 1,
+      "title": "How hỏi cách thức",
+      "formula": "How + do/does + S + V?",
+      "explanation": "How hỏi phương thức thực hiện.",
+      "examples": [
+        {
+          "text": "How do you get to school?",
+          "reading": "How do you get to school?",
+          "meaning": "Bạn đến trường bằng cách nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «How + do/does + S + V?» trong bài «How hỏi cách thức»?",
+          "options": [
+            "Từ sở hữu đứng trước danh từ.",
+            "Rủ người nghe cùng làm gì.",
+            "How hỏi phương thức thực hiện."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «How do you get to school?» có nghĩa là gì?",
+          "options": [
+            "Ai sống ở đây?",
+            "Bạn bắt đầu làm lúc nào?",
+            "Bạn đến trường bằng cách nào?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_43",
+      "level": 1,
+      "title": "In chỉ vị trí",
+      "formula": "in + không gian",
+      "explanation": "Dùng in khi vật nằm bên trong phạm vi.",
+      "examples": [
+        {
+          "text": "The keys are in the drawer.",
+          "reading": "The keys are in the drawer.",
+          "meaning": "Chìa khóa ở trong ngăn kéo."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «in + không gian» trong bài «In chỉ vị trí»?",
+          "options": [
+            "Dùng in khi vật nằm bên trong phạm vi.",
+            "Thêm 's sau người sở hữu.",
+            "Hỏi lượng của chất hoặc vật không đếm từng đơn vị."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «The keys are in the drawer.» có nghĩa là gì?",
+          "options": [
+            "Bạn muốn gì?",
+            "Chìa khóa ở trong ngăn kéo.",
+            "Bạn bắt đầu làm lúc nào?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_44",
+      "level": 1,
+      "title": "On chỉ bề mặt",
+      "formula": "on + bề mặt",
+      "explanation": "Dùng on khi vật ở trên bề mặt.",
+      "examples": [
+        {
+          "text": "The cup is on the table.",
+          "reading": "The cup is on the table.",
+          "meaning": "Cái cốc ở trên bàn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «on + bề mặt» trong bài «On chỉ bề mặt»?",
+          "options": [
+            "Dùng on khi vật ở trên bề mặt.",
+            "Chỉ một lượng không xác định.",
+            "Từ sở hữu đứng trước danh từ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «The cup is on the table.» có nghĩa là gì?",
+          "options": [
+            "Ai sống ở đây?",
+            "Bạn có bao nhiêu quyển sách?",
+            "Cái cốc ở trên bàn."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_45",
+      "level": 1,
+      "title": "At chỉ điểm",
+      "formula": "at + địa điểm",
+      "explanation": "At xem địa điểm như một điểm gặp hoặc hoạt động.",
+      "examples": [
+        {
+          "text": "Meet me at the station.",
+          "reading": "Meet me at the station.",
+          "meaning": "Gặp tôi ở nhà ga."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «at + địa điểm» trong bài «At chỉ điểm»?",
+          "options": [
+            "At xem địa điểm như một điểm gặp hoặc hoạt động.",
+            "Tính từ có thể làm vị ngữ sau be.",
+            "Từ sở hữu đứng trước danh từ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «Meet me at the station.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy là họa sĩ.",
+            "Cô ấy gọi tôi.",
+            "Gặp tôi ở nhà ga."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_46",
+      "level": 1,
+      "title": "Trạng từ tần suất",
+      "formula": "S + often + V",
+      "explanation": "Trạng từ tần suất thường đứng trước động từ thường.",
+      "examples": [
+        {
+          "text": "I often read at night.",
+          "reading": "I often read at night.",
+          "meaning": "Tôi thường đọc sách ban đêm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + often + V» trong bài «Trạng từ tần suất»?",
+          "options": [
+            "Trạng từ tần suất thường đứng trước động từ thường.",
+            "Dùng an trước âm nguyên âm, kể cả h câm.",
+            "Một số danh từ đổi gốc ở số nhiều."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I often read at night.» có nghĩa là gì?",
+          "options": [
+            "Tôi thường đọc sách ban đêm.",
+            "Anh ấy không biết lái xe.",
+            "Bạn bắt đầu làm lúc nào?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_47",
+      "level": 2,
+      "title": "Hiện tại đơn phủ định",
+      "formula": "don't/doesn't + V",
+      "explanation": "Sau doesn't dùng động từ nguyên mẫu.",
+      "examples": [
+        {
+          "text": "He doesn't eat meat.",
+          "reading": "He doesn't eat meat.",
+          "meaning": "Anh ấy không ăn thịt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «don't/doesn't + V» trong bài «Hiện tại đơn phủ định»?",
+          "options": [
+            "Sau doesn't dùng động từ nguyên mẫu.",
+            "Diễn tả yêu cầu mạnh hoặc nghĩa vụ.",
+            "Sự kiện ngắn xen vào hành động đang diễn ra."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «He doesn't eat meat.» có nghĩa là gì?",
+          "options": [
+            "Bạn nên nghỉ ngơi.",
+            "Cô ấy muốn học tiếng Anh.",
+            "Anh ấy không ăn thịt."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_48",
+      "level": 2,
+      "title": "Quá khứ phủ định",
+      "formula": "didn't + V",
+      "explanation": "Did mang dấu quá khứ, động từ sau nó giữ nguyên mẫu.",
+      "examples": [
+        {
+          "text": "I didn't see her.",
+          "reading": "I didn't see her.",
+          "meaning": "Tôi đã không gặp cô ấy."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «didn't + V» trong bài «Quá khứ phủ định»?",
+          "options": [
+            "Dùng to V sau want khi nói muốn thực hiện hành động.",
+            "Enough đứng sau tính từ để chỉ đủ mức.",
+            "Did mang dấu quá khứ, động từ sau nó giữ nguyên mẫu."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I didn't see her.» có nghĩa là gì?",
+          "options": [
+            "Ngày mai tôi có hẹn gặp Lan.",
+            "Cô ấy hát trong khi tôi đang nấu ăn.",
+            "Tôi đã không gặp cô ấy."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_49",
+      "level": 2,
+      "title": "Câu hỏi quá khứ",
+      "formula": "Did + S + V?",
+      "explanation": "Dùng did để hỏi sự kiện quá khứ.",
+      "examples": [
+        {
+          "text": "Did you call him?",
+          "reading": "Did you call him?",
+          "meaning": "Bạn đã gọi anh ấy chưa?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Did + S + V?» trong bài «Câu hỏi quá khứ»?",
+          "options": [
+            "Dùng did để hỏi sự kiện quá khứ.",
+            "Did mang dấu quá khứ, động từ sau nó giữ nguyên mẫu.",
+            "Diễn tả ngừng thực hiện hành động đó."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «Did you call him?» có nghĩa là gì?",
+          "options": [
+            "Bạn nên nghỉ ngơi.",
+            "Anh ấy đã bỏ hút thuốc.",
+            "Bạn đã gọi anh ấy chưa?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_50",
+      "level": 2,
+      "title": "Was và were",
+      "formula": "was/were + Adj",
+      "explanation": "Was dùng với I và ngôi ba số ít, were với you và số nhiều.",
+      "examples": [
+        {
+          "text": "They were tired.",
+          "reading": "They were tired.",
+          "meaning": "Họ đã mệt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «was/were + Adj» trong bài «Was và were»?",
+          "options": [
+            "Dùng will cho dự đoán hoặc quyết định tức thời.",
+            "Was dùng với I và ngôi ba số ít, were với you và số nhiều.",
+            "Dùng để nói về hoạt động mình yêu thích."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «They were tired.» có nghĩa là gì?",
+          "options": [
+            "Họ đã mệt.",
+            "Túi này nặng bằng túi kia.",
+            "Tôi đã không gặp cô ấy."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_51",
+      "level": 2,
+      "title": "Quá khứ tiếp diễn",
+      "formula": "was/were + V-ing",
+      "explanation": "Mô tả hành động đang diễn ra tại thời điểm quá khứ.",
+      "examples": [
+        {
+          "text": "I was cooking at six.",
+          "reading": "I was cooking at six.",
+          "meaning": "Lúc sáu giờ tôi đang nấu ăn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «was/were + V-ing» trong bài «Quá khứ tiếp diễn»?",
+          "options": [
+            "Did mang dấu quá khứ, động từ sau nó giữ nguyên mẫu.",
+            "Mô tả hành động đang diễn ra tại thời điểm quá khứ.",
+            "Diễn tả điều không được phép làm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «I was cooking at six.» có nghĩa là gì?",
+          "options": [
+            "Sách này thú vị hơn sách kia.",
+            "Tôi muốn gọi trà.",
+            "Lúc sáu giờ tôi đang nấu ăn."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_52",
+      "level": 2,
+      "title": "When nối hai hành động",
+      "formula": "QK tiếp diễn + when + QK đơn",
+      "explanation": "Sự kiện ngắn xen vào hành động đang diễn ra.",
+      "examples": [
+        {
+          "text": "I was sleeping when he called.",
+          "reading": "I was sleeping when he called.",
+          "meaning": "Tôi đang ngủ thì anh ấy gọi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «QK tiếp diễn + when + QK đơn» trong bài «When nối hai hành động»?",
+          "options": [
+            "Sự kiện ngắn xen vào hành động đang diễn ra.",
+            "Nhờ người khác một cách lịch sự.",
+            "Dùng more với nhiều tính từ dài."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I was sleeping when he called.» có nghĩa là gì?",
+          "options": [
+            "Bạn không được đỗ xe ở đây.",
+            "Tôi đang ngủ thì anh ấy gọi.",
+            "Thêm một chút đường."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_53",
+      "level": 2,
+      "title": "While chỉ đồng thời",
+      "formula": "while + mệnh đề tiếp diễn",
+      "explanation": "Diễn tả hai hoạt động đang xảy ra cùng lúc.",
+      "examples": [
+        {
+          "text": "She sang while I was cooking.",
+          "reading": "She sang while I was cooking.",
+          "meaning": "Cô ấy hát trong khi tôi đang nấu ăn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «while + mệnh đề tiếp diễn» trong bài «While chỉ đồng thời»?",
+          "options": [
+            "Diễn tả không cần thiết, khác với cấm làm.",
+            "Diễn tả hai hoạt động đang xảy ra cùng lúc.",
+            "Nhờ người khác một cách lịch sự."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «She sang while I was cooking.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy hát trong khi tôi đang nấu ăn.",
+            "Họ đã mệt.",
+            "Anh ấy không ăn thịt."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_54",
+      "level": 2,
+      "title": "Will dự đoán",
+      "formula": "will + V",
+      "explanation": "Dùng will cho dự đoán hoặc quyết định tức thời.",
+      "examples": [
+        {
+          "text": "I think it will rain.",
+          "reading": "I think it will rain.",
+          "meaning": "Tôi nghĩ trời sẽ mưa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «will + V» trong bài «Will dự đoán»?",
+          "options": [
+            "Diễn tả khả năng chưa chắc chắn.",
+            "Was dùng với I và ngôi ba số ít, were với you và số nhiều.",
+            "Dùng will cho dự đoán hoặc quyết định tức thời."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I think it will rain.» có nghĩa là gì?",
+          "options": [
+            "Bạn đã gọi anh ấy chưa?",
+            "Sách này thú vị hơn sách kia.",
+            "Tôi nghĩ trời sẽ mưa."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_55",
+      "level": 2,
+      "title": "Be going to",
+      "formula": "be going to + V",
+      "explanation": "Diễn tả dự định đã có hoặc dự đoán dựa trên dấu hiệu.",
+      "examples": [
+        {
+          "text": "We're going to visit Hue.",
+          "reading": "We're going to visit Hue.",
+          "meaning": "Chúng tôi định thăm Huế."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «be going to + V» trong bài «Be going to»?",
+          "options": [
+            "Diễn tả dự định đã có hoặc dự đoán dựa trên dấu hiệu.",
+            "Sau doesn't dùng động từ nguyên mẫu.",
+            "Nhờ người khác một cách lịch sự."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «We're going to visit Hue.» có nghĩa là gì?",
+          "options": [
+            "Chúng tôi định thăm Huế.",
+            "Tôi muốn gọi trà.",
+            "Bạn nên nghỉ ngơi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_56",
+      "level": 2,
+      "title": "Hiện tại tiếp diễn cho lịch hẹn",
+      "formula": "be + V-ing + thời gian tương lai",
+      "explanation": "Dùng cho kế hoạch đã sắp xếp.",
+      "examples": [
+        {
+          "text": "I'm meeting Lan tomorrow.",
+          "reading": "I'm meeting Lan tomorrow.",
+          "meaning": "Ngày mai tôi có hẹn gặp Lan."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «be + V-ing + thời gian tương lai» trong bài «Hiện tại tiếp diễn cho lịch hẹn»?",
+          "options": [
+            "Dùng cho kế hoạch đã sắp xếp.",
+            "Enough đứng sau tính từ để chỉ đủ mức.",
+            "Diễn tả yêu cầu mạnh hoặc nghĩa vụ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I'm meeting Lan tomorrow.» có nghĩa là gì?",
+          "options": [
+            "Ngày mai tôi có hẹn gặp Lan.",
+            "Rửa tay trước khi ăn.",
+            "Anh ấy đã bỏ hút thuốc."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_57",
+      "level": 2,
+      "title": "Shall I đề nghị",
+      "formula": "Shall I + V?",
+      "explanation": "Đề nghị thực hiện việc gì giúp người nghe.",
+      "examples": [
+        {
+          "text": "Shall I open the window?",
+          "reading": "Shall I open the window?",
+          "meaning": "Tôi mở cửa sổ nhé?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Shall I + V?» trong bài «Shall I đề nghị»?",
+          "options": [
+            "Diễn đạt lời khuyên.",
+            "Đề nghị thực hiện việc gì giúp người nghe.",
+            "Diễn tả dự định đã có hoặc dự đoán dựa trên dấu hiệu."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Shall I open the window?» có nghĩa là gì?",
+          "options": [
+            "Bạn không cần chờ.",
+            "Nó quá nóng để uống.",
+            "Tôi mở cửa sổ nhé?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_58",
+      "level": 2,
+      "title": "Should lời khuyên",
+      "formula": "should + V",
+      "explanation": "Diễn đạt lời khuyên.",
+      "examples": [
+        {
+          "text": "You should rest.",
+          "reading": "You should rest.",
+          "meaning": "Bạn nên nghỉ ngơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «should + V» trong bài «Should lời khuyên»?",
+          "options": [
+            "Diễn tả kéo dài tới một mốc.",
+            "Enough đứng sau tính từ để chỉ đủ mức.",
+            "Diễn đạt lời khuyên."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «You should rest.» có nghĩa là gì?",
+          "options": [
+            "Bạn nên nghỉ ngơi.",
+            "Nó quá nóng để uống.",
+            "Tôi có vài người bạn ở đây."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_59",
+      "level": 2,
+      "title": "Must nghĩa vụ",
+      "formula": "must + V",
+      "explanation": "Diễn tả yêu cầu mạnh hoặc nghĩa vụ.",
+      "examples": [
+        {
+          "text": "You must wear a helmet.",
+          "reading": "You must wear a helmet.",
+          "meaning": "Bạn phải đội mũ bảo hiểm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «must + V» trong bài «Must nghĩa vụ»?",
+          "options": [
+            "Diễn tả yêu cầu mạnh hoặc nghĩa vụ.",
+            "Diễn đạt lời khuyên.",
+            "So sánh hai đối tượng có mức độ ngang nhau."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «You must wear a helmet.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy hát trong khi tôi đang nấu ăn.",
+            "Bạn phải đội mũ bảo hiểm.",
+            "Bạn không cần chờ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_60",
+      "level": 2,
+      "title": "Have to",
+      "formula": "have/has to + V",
+      "explanation": "Diễn tả việc cần làm do hoàn cảnh hoặc quy định.",
+      "examples": [
+        {
+          "text": "He has to work today.",
+          "reading": "He has to work today.",
+          "meaning": "Anh ấy phải làm việc hôm nay."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «have/has to + V» trong bài «Have to»?",
+          "options": [
+            "Dùng will cho dự đoán hoặc quyết định tức thời.",
+            "Dùng the với dạng so sánh nhất của tính từ ngắn.",
+            "Diễn tả việc cần làm do hoàn cảnh hoặc quy định."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «He has to work today.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy hát trong khi tôi đang nấu ăn.",
+            "Anh ấy phải làm việc hôm nay.",
+            "Bạn phải đội mũ bảo hiểm."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_61",
+      "level": 2,
+      "title": "Don't have to",
+      "formula": "don't/doesn't have to + V",
+      "explanation": "Diễn tả không cần thiết, khác với cấm làm.",
+      "examples": [
+        {
+          "text": "You don't have to wait.",
+          "reading": "You don't have to wait.",
+          "meaning": "Bạn không cần chờ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «don't/doesn't have to + V» trong bài «Don't have to»?",
+          "options": [
+            "Diễn tả hành động xảy ra sau một sự kiện.",
+            "Dùng more với nhiều tính từ dài.",
+            "Diễn tả không cần thiết, khác với cấm làm."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «You don't have to wait.» có nghĩa là gì?",
+          "options": [
+            "Túi này nặng bằng túi kia.",
+            "Tôi mở cửa sổ nhé?",
+            "Bạn không cần chờ."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_62",
+      "level": 2,
+      "title": "Mustn't cấm đoán",
+      "formula": "mustn't + V",
+      "explanation": "Diễn tả điều không được phép làm.",
+      "examples": [
+        {
+          "text": "You mustn't park here.",
+          "reading": "You mustn't park here.",
+          "meaning": "Bạn không được đỗ xe ở đây."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «mustn't + V» trong bài «Mustn't cấm đoán»?",
+          "options": [
+            "Dùng more với nhiều tính từ dài.",
+            "Diễn tả điều không được phép làm.",
+            "So sánh hai đối tượng có mức độ ngang nhau."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «You mustn't park here.» có nghĩa là gì?",
+          "options": [
+            "Bạn phải đội mũ bảo hiểm.",
+            "Tôi nghĩ trời sẽ mưa.",
+            "Bạn không được đỗ xe ở đây."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_63",
+      "level": 2,
+      "title": "May khả năng",
+      "formula": "may + V",
+      "explanation": "Diễn tả khả năng chưa chắc chắn.",
+      "examples": [
+        {
+          "text": "It may rain later.",
+          "reading": "It may rain later.",
+          "meaning": "Lát nữa có thể mưa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «may + V» trong bài «May khả năng»?",
+          "options": [
+            "Diễn tả khả năng chưa chắc chắn.",
+            "Sau doesn't dùng động từ nguyên mẫu.",
+            "Diễn tả ngừng thực hiện hành động đó."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «It may rain later.» có nghĩa là gì?",
+          "options": [
+            "Lát nữa có thể mưa.",
+            "Anh ấy phải làm việc hôm nay.",
+            "Bạn nhắc lại được không?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_64",
+      "level": 2,
+      "title": "Could yêu cầu lịch sự",
+      "formula": "Could you + V?",
+      "explanation": "Nhờ người khác một cách lịch sự.",
+      "examples": [
+        {
+          "text": "Could you repeat that?",
+          "reading": "Could you repeat that?",
+          "meaning": "Bạn nhắc lại được không?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Could you + V?» trong bài «Could yêu cầu lịch sự»?",
+          "options": [
+            "Diễn tả hành động xảy ra sau một sự kiện.",
+            "Nhờ người khác một cách lịch sự.",
+            "Diễn tả kéo dài tới một mốc."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Could you repeat that?» có nghĩa là gì?",
+          "options": [
+            "Bạn đã gọi anh ấy chưa?",
+            "Bạn nhắc lại được không?",
+            "Anh ấy đã bỏ hút thuốc."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_65",
+      "level": 2,
+      "title": "Would like",
+      "formula": "would like + to V/N",
+      "explanation": "Diễn tả mong muốn một cách lịch sự.",
+      "examples": [
+        {
+          "text": "I'd like to order tea.",
+          "reading": "I'd like to order tea.",
+          "meaning": "Tôi muốn gọi trà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «would like + to V/N» trong bài «Would like»?",
+          "options": [
+            "Diễn tả mong muốn một cách lịch sự.",
+            "Diễn tả việc cần làm do hoàn cảnh hoặc quy định.",
+            "Tính chất vượt quá mức cho phép thực hiện hành động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I'd like to order tea.» có nghĩa là gì?",
+          "options": [
+            "Tôi đã không gặp cô ấy.",
+            "Tôi muốn gọi trà.",
+            "Họ đã mệt."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_66",
+      "level": 2,
+      "title": "Like + V-ing",
+      "formula": "like + V-ing",
+      "explanation": "Dùng để nói về hoạt động mình yêu thích.",
+      "examples": [
+        {
+          "text": "I like reading novels.",
+          "reading": "I like reading novels.",
+          "meaning": "Tôi thích đọc tiểu thuyết."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «like + V-ing» trong bài «Like + V-ing»?",
+          "options": [
+            "Diễn tả điều không được phép làm.",
+            "Dùng để nói về hoạt động mình yêu thích.",
+            "Diễn tả khả năng chưa chắc chắn."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «I like reading novels.» có nghĩa là gì?",
+          "options": [
+            "Tôi thích đọc tiểu thuyết.",
+            "Anh ấy phải làm việc hôm nay.",
+            "Anh ấy không ăn thịt."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_67",
+      "level": 2,
+      "title": "Want + to V",
+      "formula": "want + to V",
+      "explanation": "Dùng to V sau want khi nói muốn thực hiện hành động.",
+      "examples": [
+        {
+          "text": "She wants to learn English.",
+          "reading": "She wants to learn English.",
+          "meaning": "Cô ấy muốn học tiếng Anh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «want + to V» trong bài «Want + to V»?",
+          "options": [
+            "Diễn tả hành động xảy ra sau một sự kiện.",
+            "Sự kiện ngắn xen vào hành động đang diễn ra.",
+            "Dùng to V sau want khi nói muốn thực hiện hành động."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «She wants to learn English.» có nghĩa là gì?",
+          "options": [
+            "Cô ấy hát trong khi tôi đang nấu ăn.",
+            "Cô ấy muốn học tiếng Anh.",
+            "Tôi đang ngủ thì anh ấy gọi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_68",
+      "level": 2,
+      "title": "Stop + V-ing",
+      "formula": "stop + V-ing",
+      "explanation": "Diễn tả ngừng thực hiện hành động đó.",
+      "examples": [
+        {
+          "text": "He stopped smoking.",
+          "reading": "He stopped smoking.",
+          "meaning": "Anh ấy đã bỏ hút thuốc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «stop + V-ing» trong bài «Stop + V-ing»?",
+          "options": [
+            "Dùng the với dạng so sánh nhất của tính từ ngắn.",
+            "Diễn tả ngừng thực hiện hành động đó.",
+            "Diễn tả hành động xảy ra sau một sự kiện."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «He stopped smoking.» có nghĩa là gì?",
+          "options": [
+            "Tôi muốn gọi trà.",
+            "Thêm một chút đường.",
+            "Anh ấy đã bỏ hút thuốc."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_69",
+      "level": 2,
+      "title": "Too + Adj",
+      "formula": "too + Adj + to V",
+      "explanation": "Tính chất vượt quá mức cho phép thực hiện hành động.",
+      "examples": [
+        {
+          "text": "It's too hot to drink.",
+          "reading": "It's too hot to drink.",
+          "meaning": "Nó quá nóng để uống."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «too + Adj + to V» trong bài «Too + Adj»?",
+          "options": [
+            "Dùng cho kế hoạch đã sắp xếp.",
+            "Mô tả hành động đang diễn ra tại thời điểm quá khứ.",
+            "Tính chất vượt quá mức cho phép thực hiện hành động."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «It's too hot to drink.» có nghĩa là gì?",
+          "options": [
+            "Rửa tay trước khi ăn.",
+            "Nó quá nóng để uống.",
+            "Anh ấy đã bỏ hút thuốc."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_70",
+      "level": 2,
+      "title": "Enough",
+      "formula": "Adj + enough + to V",
+      "explanation": "Enough đứng sau tính từ để chỉ đủ mức.",
+      "examples": [
+        {
+          "text": "She's old enough to drive.",
+          "reading": "She's old enough to drive.",
+          "meaning": "Cô ấy đủ tuổi lái xe."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + enough + to V» trong bài «Enough»?",
+          "options": [
+            "Sau doesn't dùng động từ nguyên mẫu.",
+            "Enough đứng sau tính từ để chỉ đủ mức.",
+            "Mô tả hành động đang diễn ra tại thời điểm quá khứ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «She's old enough to drive.» có nghĩa là gì?",
+          "options": [
+            "Rửa tay trước khi ăn.",
+            "Cô ấy đủ tuổi lái xe.",
+            "Ngày mai tôi có hẹn gặp Lan."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_71",
+      "level": 2,
+      "title": "So sánh nhất",
+      "formula": "the + Adj-est",
+      "explanation": "Dùng the với dạng so sánh nhất của tính từ ngắn.",
+      "examples": [
+        {
+          "text": "This is the tallest building.",
+          "reading": "This is the tallest building.",
+          "meaning": "Đây là tòa nhà cao nhất."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «the + Adj-est» trong bài «So sánh nhất»?",
+          "options": [
+            "Was dùng với I và ngôi ba số ít, were với you và số nhiều.",
+            "Dùng the với dạng so sánh nhất của tính từ ngắn.",
+            "Diễn tả điều không được phép làm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «This is the tallest building.» có nghĩa là gì?",
+          "options": [
+            "Đây là tòa nhà cao nhất.",
+            "Nó quá nóng để uống.",
+            "Bạn nhắc lại được không?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_72",
+      "level": 2,
+      "title": "As…as",
+      "formula": "as + Adj + as",
+      "explanation": "So sánh hai đối tượng có mức độ ngang nhau.",
+      "examples": [
+        {
+          "text": "This bag is as heavy as that one.",
+          "reading": "This bag is as heavy as that one.",
+          "meaning": "Túi này nặng bằng túi kia."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «as + Adj + as» trong bài «As…as»?",
+          "options": [
+            "So sánh hai đối tượng có mức độ ngang nhau.",
+            "Diễn tả điều không được phép làm.",
+            "Sau doesn't dùng động từ nguyên mẫu."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «This bag is as heavy as that one.» có nghĩa là gì?",
+          "options": [
+            "Rửa tay trước khi ăn.",
+            "Ngày mai tôi có hẹn gặp Lan.",
+            "Túi này nặng bằng túi kia."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_73",
+      "level": 2,
+      "title": "More + tính từ dài",
+      "formula": "more + Adj + than",
+      "explanation": "Dùng more với nhiều tính từ dài.",
+      "examples": [
+        {
+          "text": "This book is more interesting than that one.",
+          "reading": "This book is more interesting than that one.",
+          "meaning": "Sách này thú vị hơn sách kia."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «more + Adj + than» trong bài «More + tính từ dài»?",
+          "options": [
+            "Sau doesn't dùng động từ nguyên mẫu.",
+            "Dùng more với nhiều tính từ dài.",
+            "Did mang dấu quá khứ, động từ sau nó giữ nguyên mẫu."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «This book is more interesting than that one.» có nghĩa là gì?",
+          "options": [
+            "Lúc sáu giờ tôi đang nấu ăn.",
+            "Tôi có vài người bạn ở đây.",
+            "Sách này thú vị hơn sách kia."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_74",
+      "level": 2,
+      "title": "Few và a few",
+      "formula": "a few + N số nhiều",
+      "explanation": "A few nghĩa là có một vài, few nhấn mạnh rất ít.",
+      "examples": [
+        {
+          "text": "I have a few friends here.",
+          "reading": "I have a few friends here.",
+          "meaning": "Tôi có vài người bạn ở đây."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «a few + N số nhiều» trong bài «Few và a few»?",
+          "options": [
+            "A few nghĩa là có một vài, few nhấn mạnh rất ít.",
+            "Did mang dấu quá khứ, động từ sau nó giữ nguyên mẫu.",
+            "Dùng more với nhiều tính từ dài."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I have a few friends here.» có nghĩa là gì?",
+          "options": [
+            "Rửa tay trước khi ăn.",
+            "Nó quá nóng để uống.",
+            "Tôi có vài người bạn ở đây."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_75",
+      "level": 2,
+      "title": "Little và a little",
+      "formula": "a little + N không đếm được",
+      "explanation": "A little là một chút, little nhấn mạnh hầu như không có.",
+      "examples": [
+        {
+          "text": "Add a little sugar.",
+          "reading": "Add a little sugar.",
+          "meaning": "Thêm một chút đường."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «a little + N không đếm được» trong bài «Little và a little»?",
+          "options": [
+            "A little là một chút, little nhấn mạnh hầu như không có.",
+            "Was dùng với I và ngôi ba số ít, were với you và số nhiều.",
+            "Diễn tả hành động xảy ra sau một sự kiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «Add a little sugar.» có nghĩa là gì?",
+          "options": [
+            "Tôi sẽ chờ tới sáu giờ.",
+            "Thêm một chút đường.",
+            "Tôi muốn gọi trà."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_76",
+      "level": 2,
+      "title": "Until",
+      "formula": "until + thời điểm/mệnh đề",
+      "explanation": "Diễn tả kéo dài tới một mốc.",
+      "examples": [
+        {
+          "text": "I'll wait until six.",
+          "reading": "I'll wait until six.",
+          "meaning": "Tôi sẽ chờ tới sáu giờ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «until + thời điểm/mệnh đề» trong bài «Until»?",
+          "options": [
+            "Dùng more với nhiều tính từ dài.",
+            "Diễn đạt lời khuyên.",
+            "Diễn tả kéo dài tới một mốc."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I'll wait until six.» có nghĩa là gì?",
+          "options": [
+            "Tôi sẽ chờ tới sáu giờ.",
+            "Tôi mở cửa sổ nhé?",
+            "Bạn đã gọi anh ấy chưa?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_77",
+      "level": 2,
+      "title": "Before",
+      "formula": "before + mệnh đề",
+      "explanation": "Diễn tả hành động xảy ra trước một hành động khác.",
+      "examples": [
+        {
+          "text": "Wash your hands before you eat.",
+          "reading": "Wash your hands before you eat.",
+          "meaning": "Rửa tay trước khi ăn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «before + mệnh đề» trong bài «Before»?",
+          "options": [
+            "Tính chất vượt quá mức cho phép thực hiện hành động.",
+            "Diễn tả hành động xảy ra trước một hành động khác.",
+            "Diễn đạt lời khuyên."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Wash your hands before you eat.» có nghĩa là gì?",
+          "options": [
+            "Rửa tay trước khi ăn.",
+            "Tôi có vài người bạn ở đây.",
+            "Bạn đã gọi anh ấy chưa?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_78",
+      "level": 2,
+      "title": "After",
+      "formula": "after + mệnh đề",
+      "explanation": "Diễn tả hành động xảy ra sau một sự kiện.",
+      "examples": [
+        {
+          "text": "We went home after the film ended.",
+          "reading": "We went home after the film ended.",
+          "meaning": "Chúng tôi về nhà sau khi phim kết thúc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «after + mệnh đề» trong bài «After»?",
+          "options": [
+            "Did mang dấu quá khứ, động từ sau nó giữ nguyên mẫu.",
+            "Diễn tả khả năng chưa chắc chắn.",
+            "Diễn tả hành động xảy ra sau một sự kiện."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «We went home after the film ended.» có nghĩa là gì?",
+          "options": [
+            "Chúng tôi định thăm Huế.",
+            "Chúng tôi về nhà sau khi phim kết thúc.",
+            "Cô ấy đủ tuổi lái xe."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_79",
+      "level": 3,
+      "title": "Since và for",
+      "formula": "have/has + V3 + since/for",
+      "explanation": "Since chỉ mốc bắt đầu, for chỉ khoảng thời gian.",
+      "examples": [
+        {
+          "text": "I've lived here since 2020.",
+          "reading": "I've lived here since 2020.",
+          "meaning": "Tôi sống ở đây từ năm 2020."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «have/has + V3 + since/for» trong bài «Since và for»?",
+          "options": [
+            "Diễn tả tương phản, theo sau là danh từ hoặc V-ing.",
+            "Diễn tả mong ước trái với hiện tại.",
+            "Since chỉ mốc bắt đầu, for chỉ khoảng thời gian."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I've lived here since 2020.» có nghĩa là gì?",
+          "options": [
+            "Tôi sống ở đây từ năm 2020.",
+            "Mặc dù trời mưa, chúng tôi vẫn tiếp tục.",
+            "Tôi đã học liên tục hai tiếng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_80",
+      "level": 3,
+      "title": "Yet trong câu hỏi",
+      "formula": "Have/Has + S + V3 + yet?",
+      "explanation": "Hỏi điều dự kiến đã xảy ra tính đến hiện tại chưa.",
+      "examples": [
+        {
+          "text": "Have you finished yet?",
+          "reading": "Have you finished yet?",
+          "meaning": "Bạn làm xong chưa?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Have/Has + S + V3 + yet?» trong bài «Yet trong câu hỏi»?",
+          "options": [
+            "Có thể lùi thì khi thuật lại lời nói ở quá khứ.",
+            "Giả định trái với sự thật quá khứ.",
+            "Hỏi điều dự kiến đã xảy ra tính đến hiện tại chưa."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «Have you finished yet?» có nghĩa là gì?",
+          "options": [
+            "Tôi sẽ làm xong trước thứ Sáu.",
+            "Bạn sẽ đến, đúng không?",
+            "Bạn làm xong chưa?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_81",
+      "level": 3,
+      "title": "Already",
+      "formula": "have/has + already + V3",
+      "explanation": "Nói hành động đã xảy ra, thường sớm hơn dự kiến.",
+      "examples": [
+        {
+          "text": "She's already left.",
+          "reading": "She's already left.",
+          "meaning": "Cô ấy đã rời đi rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «have/has + already + V3» trong bài «Already»?",
+          "options": [
+            "Who thay người làm chủ ngữ trong mệnh đề quan hệ.",
+            "Diễn tả mong ước trái với hiện tại.",
+            "Nói hành động đã xảy ra, thường sớm hơn dự kiến."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «She's already left.» có nghĩa là gì?",
+          "options": [
+            "Tôi đã học liên tục hai tiếng.",
+            "Cô ấy đã rời đi rồi.",
+            "Anh ấy hỏi tôi đã sẵn sàng chưa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_82",
+      "level": 3,
+      "title": "Hiện tại hoàn thành tiếp diễn",
+      "formula": "have/has been + V-ing",
+      "explanation": "Nhấn mạnh quá trình kéo dài đến hiện tại.",
+      "examples": [
+        {
+          "text": "I've been studying for two hours.",
+          "reading": "I've been studying for two hours.",
+          "meaning": "Tôi đã học liên tục hai tiếng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «have/has been + V-ing» trong bài «Hiện tại hoàn thành tiếp diễn»?",
+          "options": [
+            "Diễn tả việc hoàn tất trước một mốc quá khứ khác.",
+            "Nhấn mạnh quá trình kéo dài đến hiện tại.",
+            "Chỉ thói quen hoặc trạng thái quá khứ không còn đúng."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «I've been studying for two hours.» có nghĩa là gì?",
+          "options": [
+            "Anh ấy hỏi tôi đã sẵn sàng chưa.",
+            "Nếu đun nóng đá, nó tan.",
+            "Tôi đã học liên tục hai tiếng."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_83",
+      "level": 3,
+      "title": "Quá khứ hoàn thành",
+      "formula": "had + V3",
+      "explanation": "Diễn tả việc hoàn tất trước một mốc quá khứ khác.",
+      "examples": [
+        {
+          "text": "They had left before we arrived.",
+          "reading": "They had left before we arrived.",
+          "meaning": "Họ đã đi trước khi chúng tôi đến."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «had + V3» trong bài «Quá khứ hoàn thành»?",
+          "options": [
+            "Có thể lùi thì khi thuật lại lời nói ở quá khứ.",
+            "Diễn tả việc hoàn tất trước một mốc quá khứ khác.",
+            "Hỏi điều dự kiến đã xảy ra tính đến hiện tại chưa."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «They had left before we arrived.» có nghĩa là gì?",
+          "options": [
+            "Họ đã đi trước khi chúng tôi đến.",
+            "Tôi ước mình có thêm thời gian.",
+            "Tôi đã học liên tục hai tiếng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_84",
+      "level": 3,
+      "title": "Tương lai hoàn thành",
+      "formula": "will have + V3",
+      "explanation": "Diễn tả việc sẽ hoàn tất trước mốc tương lai.",
+      "examples": [
+        {
+          "text": "I'll have finished by Friday.",
+          "reading": "I'll have finished by Friday.",
+          "meaning": "Tôi sẽ làm xong trước thứ Sáu."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «will have + V3» trong bài «Tương lai hoàn thành»?",
+          "options": [
+            "Hỏi điều dự kiến đã xảy ra tính đến hiện tại chưa.",
+            "Whose biểu thị quan hệ sở hữu.",
+            "Diễn tả việc sẽ hoàn tất trước mốc tương lai."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I'll have finished by Friday.» có nghĩa là gì?",
+          "options": [
+            "Anh ấy hỏi tôi đã sẵn sàng chưa.",
+            "Tôi sẽ làm xong trước thứ Sáu.",
+            "Tôi biết một người có con trai là bác sĩ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_85",
+      "level": 3,
+      "title": "Điều kiện loại 0",
+      "formula": "If + hiện tại, hiện tại",
+      "explanation": "Diễn tả quy luật hoặc kết quả thường đúng.",
+      "examples": [
+        {
+          "text": "If you heat ice, it melts.",
+          "reading": "If you heat ice, it melts.",
+          "meaning": "Nếu đun nóng đá, nó tan."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «If + hiện tại, hiện tại» trong bài «Điều kiện loại 0»?",
+          "options": [
+            "Diễn tả việc hoàn tất trước một mốc quá khứ khác.",
+            "Thừa nhận một sự việc tương phản với mệnh đề chính.",
+            "Diễn tả quy luật hoặc kết quả thường đúng."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «If you heat ice, it melts.» có nghĩa là gì?",
+          "options": [
+            "Nếu đun nóng đá, nó tan.",
+            "Cô ấy đã rời đi rồi.",
+            "Nếu biết thì tôi đã giúp."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_86",
+      "level": 3,
+      "title": "Điều kiện loại 1",
+      "formula": "If + hiện tại, will + V",
+      "explanation": "Điều kiện có khả năng xảy ra trong tương lai.",
+      "examples": [
+        {
+          "text": "If it rains, we'll stay home.",
+          "reading": "If it rains, we'll stay home.",
+          "meaning": "Nếu trời mưa, chúng tôi sẽ ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «If + hiện tại, will + V» trong bài «Điều kiện loại 1»?",
+          "options": [
+            "Diễn tả mong ước trái với hiện tại.",
+            "Điều kiện có khả năng xảy ra trong tương lai.",
+            "Which dùng cho vật trong mệnh đề quan hệ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «If it rains, we'll stay home.» có nghĩa là gì?",
+          "options": [
+            "Nếu trời mưa, chúng tôi sẽ ở nhà.",
+            "Tôi ước mình có thêm thời gian.",
+            "Họ đã đi trước khi chúng tôi đến."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_87",
+      "level": 3,
+      "title": "Điều kiện loại 3",
+      "formula": "If + had V3, would have V3",
+      "explanation": "Giả định trái với sự thật quá khứ.",
+      "examples": [
+        {
+          "text": "If I'd known, I would have helped.",
+          "reading": "If I'd known, I would have helped.",
+          "meaning": "Nếu biết thì tôi đã giúp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «If + had V3, would have V3» trong bài «Điều kiện loại 3»?",
+          "options": [
+            "Diễn tả đã quen với điều gì.",
+            "Giả định trái với sự thật quá khứ.",
+            "Diễn tả mong ước trái với hiện tại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «If I'd known, I would have helped.» có nghĩa là gì?",
+          "options": [
+            "Mặc dù trời mưa, chúng tôi vẫn tiếp tục.",
+            "Tôi biết một người có con trai là bác sĩ.",
+            "Nếu biết thì tôi đã giúp."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_88",
+      "level": 3,
+      "title": "Unless",
+      "formula": "unless + mệnh đề",
+      "explanation": "Unless nghĩa là trừ khi hoặc nếu không.",
+      "examples": [
+        {
+          "text": "I'll go unless it rains.",
+          "reading": "I'll go unless it rains.",
+          "meaning": "Tôi sẽ đi trừ khi trời mưa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «unless + mệnh đề» trong bài «Unless»?",
+          "options": [
+            "Since chỉ mốc bắt đầu, for chỉ khoảng thời gian.",
+            "Điều kiện có khả năng xảy ra trong tương lai.",
+            "Unless nghĩa là trừ khi hoặc nếu không."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I'll go unless it rains.» có nghĩa là gì?",
+          "options": [
+            "Họ đã đi trước khi chúng tôi đến.",
+            "Tôi sẽ đi trừ khi trời mưa.",
+            "Anh ấy hỏi tôi đã sẵn sàng chưa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_89",
+      "level": 3,
+      "title": "Mệnh đề quan hệ who",
+      "formula": "N người + who + V",
+      "explanation": "Who thay người làm chủ ngữ trong mệnh đề quan hệ.",
+      "examples": [
+        {
+          "text": "I met a woman who speaks Thai.",
+          "reading": "I met a woman who speaks Thai.",
+          "meaning": "Tôi gặp một phụ nữ nói tiếng Thái."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N người + who + V» trong bài «Mệnh đề quan hệ who»?",
+          "options": [
+            "Since chỉ mốc bắt đầu, for chỉ khoảng thời gian.",
+            "Diễn tả việc hoàn tất trước một mốc quá khứ khác.",
+            "Who thay người làm chủ ngữ trong mệnh đề quan hệ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I met a woman who speaks Thai.» có nghĩa là gì?",
+          "options": [
+            "Mặc dù trời lạnh, chúng tôi vẫn ra ngoài.",
+            "Tôi gặp một phụ nữ nói tiếng Thái.",
+            "Nếu đun nóng đá, nó tan."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_90",
+      "level": 3,
+      "title": "Mệnh đề quan hệ which",
+      "formula": "N vật + which + mệnh đề",
+      "explanation": "Which dùng cho vật trong mệnh đề quan hệ.",
+      "examples": [
+        {
+          "text": "The book which you lent me is great.",
+          "reading": "The book which you lent me is great.",
+          "meaning": "Cuốn sách bạn cho tôi mượn rất hay."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N vật + which + mệnh đề» trong bài «Mệnh đề quan hệ which»?",
+          "options": [
+            "Diễn tả thuê hoặc nhờ người khác thực hiện việc gì.",
+            "Which dùng cho vật trong mệnh đề quan hệ.",
+            "Unless nghĩa là trừ khi hoặc nếu không."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «The book which you lent me is great.» có nghĩa là gì?",
+          "options": [
+            "Tôi sẽ làm xong trước thứ Sáu.",
+            "Cuốn sách bạn cho tôi mượn rất hay.",
+            "Tôi sẽ đi trừ khi trời mưa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_91",
+      "level": 3,
+      "title": "Mệnh đề quan hệ whose",
+      "formula": "N + whose + N",
+      "explanation": "Whose biểu thị quan hệ sở hữu.",
+      "examples": [
+        {
+          "text": "I know a man whose son is a doctor.",
+          "reading": "I know a man whose son is a doctor.",
+          "meaning": "Tôi biết một người có con trai là bác sĩ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + whose + N» trong bài «Mệnh đề quan hệ whose»?",
+          "options": [
+            "Diễn tả quy luật hoặc kết quả thường đúng.",
+            "Thừa nhận một sự việc tương phản với mệnh đề chính.",
+            "Whose biểu thị quan hệ sở hữu."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I know a man whose son is a doctor.» có nghĩa là gì?",
+          "options": [
+            "Tôi biết một người có con trai là bác sĩ.",
+            "Tôi ước mình có thêm thời gian.",
+            "Tôi gặp một phụ nữ nói tiếng Thái."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "en_92",
+      "level": 3,
+      "title": "Câu gián tiếp lời kể",
+      "formula": "said that + mệnh đề",
+      "explanation": "Có thể lùi thì khi thuật lại lời nói ở quá khứ.",
+      "examples": [
+        {
+          "text": "She said that she was tired.",
+          "reading": "She said that she was tired.",
+          "meaning": "Cô ấy nói rằng mình mệt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «said that + mệnh đề» trong bài «Câu gián tiếp lời kể»?",
+          "options": [
+            "Có thể lùi thì khi thuật lại lời nói ở quá khứ.",
+            "Diễn tả tương phản, theo sau là danh từ hoặc V-ing.",
+            "Diễn tả đã quen với điều gì."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «She said that she was tired.» có nghĩa là gì?",
+          "options": [
+            "Tôi sẽ làm xong trước thứ Sáu.",
+            "Cô ấy nói rằng mình mệt.",
+            "Trước đây tôi sống ở Cần Thơ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_93",
+      "level": 3,
+      "title": "Câu hỏi gián tiếp",
+      "formula": "asked if/whether + S + V",
+      "explanation": "Câu hỏi có/không gián tiếp dùng trật tự trần thuật.",
+      "examples": [
+        {
+          "text": "He asked if I was ready.",
+          "reading": "He asked if I was ready.",
+          "meaning": "Anh ấy hỏi tôi đã sẵn sàng chưa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «asked if/whether + S + V» trong bài «Câu hỏi gián tiếp»?",
+          "options": [
+            "Giả định trái với sự thật quá khứ.",
+            "Câu hỏi có/không gián tiếp dùng trật tự trần thuật.",
+            "Since chỉ mốc bắt đầu, for chỉ khoảng thời gian."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «He asked if I was ready.» có nghĩa là gì?",
+          "options": [
+            "Mặc dù trời mưa, chúng tôi vẫn tiếp tục.",
+            "Anh ấy hỏi tôi đã sẵn sàng chưa.",
+            "Mặc dù trời lạnh, chúng tôi vẫn ra ngoài."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_94",
+      "level": 3,
+      "title": "Câu hỏi đuôi",
+      "formula": "S + V, trợ động từ + đại từ?",
+      "explanation": "Đuôi phủ định thường đi sau câu khẳng định.",
+      "examples": [
+        {
+          "text": "You're coming, aren't you?",
+          "reading": "You're coming, aren't you?",
+          "meaning": "Bạn sẽ đến, đúng không?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + V, trợ động từ + đại từ?» trong bài «Câu hỏi đuôi»?",
+          "options": [
+            "Đuôi phủ định thường đi sau câu khẳng định.",
+            "Whose biểu thị quan hệ sở hữu.",
+            "Thừa nhận một sự việc tương phản với mệnh đề chính."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «You're coming, aren't you?» có nghĩa là gì?",
+          "options": [
+            "Tôi ước mình có thêm thời gian.",
+            "Bạn sẽ đến, đúng không?",
+            "Bạn làm xong chưa?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_95",
+      "level": 3,
+      "title": "Used to",
+      "formula": "used to + V",
+      "explanation": "Chỉ thói quen hoặc trạng thái quá khứ không còn đúng.",
+      "examples": [
+        {
+          "text": "I used to live in Can Tho.",
+          "reading": "I used to live in Can Tho.",
+          "meaning": "Trước đây tôi sống ở Cần Thơ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «used to + V» trong bài «Used to»?",
+          "options": [
+            "Câu hỏi có/không gián tiếp dùng trật tự trần thuật.",
+            "Which dùng cho vật trong mệnh đề quan hệ.",
+            "Chỉ thói quen hoặc trạng thái quá khứ không còn đúng."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I used to live in Can Tho.» có nghĩa là gì?",
+          "options": [
+            "Tôi đã đem xe đi rửa.",
+            "Mặc dù trời mưa, chúng tôi vẫn tiếp tục.",
+            "Trước đây tôi sống ở Cần Thơ."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_96",
+      "level": 3,
+      "title": "Be used to",
+      "formula": "be used to + N/V-ing",
+      "explanation": "Diễn tả đã quen với điều gì.",
+      "examples": [
+        {
+          "text": "I'm used to getting up early.",
+          "reading": "I'm used to getting up early.",
+          "meaning": "Tôi đã quen dậy sớm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «be used to + N/V-ing» trong bài «Be used to»?",
+          "options": [
+            "Diễn tả đã quen với điều gì.",
+            "Nhấn mạnh quá trình kéo dài đến hiện tại.",
+            "Unless nghĩa là trừ khi hoặc nếu không."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I'm used to getting up early.» có nghĩa là gì?",
+          "options": [
+            "Trước đây tôi sống ở Cần Thơ.",
+            "Tôi đã quen dậy sớm.",
+            "Tôi ước mình có thêm thời gian."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_97",
+      "level": 3,
+      "title": "Wish về hiện tại",
+      "formula": "wish + S + V2",
+      "explanation": "Diễn tả mong ước trái với hiện tại.",
+      "examples": [
+        {
+          "text": "I wish I had more time.",
+          "reading": "I wish I had more time.",
+          "meaning": "Tôi ước mình có thêm thời gian."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «wish + S + V2» trong bài «Wish về hiện tại»?",
+          "options": [
+            "Who thay người làm chủ ngữ trong mệnh đề quan hệ.",
+            "Since chỉ mốc bắt đầu, for chỉ khoảng thời gian.",
+            "Diễn tả mong ước trái với hiện tại."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «I wish I had more time.» có nghĩa là gì?",
+          "options": [
+            "Nếu đun nóng đá, nó tan.",
+            "Tôi ước mình có thêm thời gian.",
+            "Tôi đã học liên tục hai tiếng."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "en_98",
+      "level": 3,
+      "title": "Have something done",
+      "formula": "have + vật + V3",
+      "explanation": "Diễn tả thuê hoặc nhờ người khác thực hiện việc gì.",
+      "examples": [
+        {
+          "text": "I had my car washed.",
+          "reading": "I had my car washed.",
+          "meaning": "Tôi đã đem xe đi rửa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «have + vật + V3» trong bài «Have something done»?",
+          "options": [
+            "Diễn tả thuê hoặc nhờ người khác thực hiện việc gì.",
+            "Diễn tả mong ước trái với hiện tại.",
+            "Unless nghĩa là trừ khi hoặc nếu không."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «I had my car washed.» có nghĩa là gì?",
+          "options": [
+            "Tôi đã học liên tục hai tiếng.",
+            "Nếu đun nóng đá, nó tan.",
+            "Tôi đã đem xe đi rửa."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_99",
+      "level": 3,
+      "title": "Although",
+      "formula": "although + mệnh đề",
+      "explanation": "Thừa nhận một sự việc tương phản với mệnh đề chính.",
+      "examples": [
+        {
+          "text": "Although it was cold, we went out.",
+          "reading": "Although it was cold, we went out.",
+          "meaning": "Mặc dù trời lạnh, chúng tôi vẫn ra ngoài."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «although + mệnh đề» trong bài «Although»?",
+          "options": [
+            "Đuôi phủ định thường đi sau câu khẳng định.",
+            "Thừa nhận một sự việc tương phản với mệnh đề chính.",
+            "Chỉ thói quen hoặc trạng thái quá khứ không còn đúng."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «Although it was cold, we went out.» có nghĩa là gì?",
+          "options": [
+            "Tôi ước mình có thêm thời gian.",
+            "Bạn sẽ đến, đúng không?",
+            "Mặc dù trời lạnh, chúng tôi vẫn ra ngoài."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "en_100",
+      "level": 3,
+      "title": "Despite",
+      "formula": "despite + N/V-ing",
+      "explanation": "Diễn tả tương phản, theo sau là danh từ hoặc V-ing.",
+      "examples": [
+        {
+          "text": "Despite the rain, we continued.",
+          "reading": "Despite the rain, we continued.",
+          "meaning": "Mặc dù trời mưa, chúng tôi vẫn tiếp tục."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «despite + N/V-ing» trong bài «Despite»?",
+          "options": [
+            "Nói hành động đã xảy ra, thường sớm hơn dự kiến.",
+            "Which dùng cho vật trong mệnh đề quan hệ.",
+            "Diễn tả tương phản, theo sau là danh từ hoặc V-ing."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «Despite the rain, we continued.» có nghĩa là gì?",
+          "options": [
+            "Tôi đã quen dậy sớm.",
+            "Mặc dù trời mưa, chúng tôi vẫn tiếp tục.",
+            "Nếu biết thì tôi đã giúp."
+          ],
+          "answer": 1
         }
       ]
     }

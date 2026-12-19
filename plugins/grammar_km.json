@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "grammar_km",
   "language": "km",
-  "version": 1,
+  "version": 2,
   "lessons": [
     {
       "id": "km_01",
@@ -226,6 +226,3100 @@
             "ឬ"
           ],
           "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_10",
+      "level": 1,
+      "title": "Là với ជា",
+      "formula": "A + ជា + B",
+      "explanation": "Dùng ជា để nêu nghề nghiệp, danh tính hoặc phân loại.",
+      "examples": [
+        {
+          "text": "ខ្ញុំជាគ្រូបង្រៀន។",
+          "reading": "khnhom chea kru bangrien",
+          "meaning": "Tôi là giáo viên."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + ជា + B» trong bài «Là với ជា»?",
+          "options": [
+            "Dùng ជា để nêu nghề nghiệp, danh tính hoặc phân loại.",
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+            "កុំ đứng trước động từ trong câu mệnh lệnh phủ định."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ខ្ញុំជាគ្រូបង្រៀន។» có nghĩa là gì?",
+          "options": [
+            "Bạn muốn quyển sách nào?",
+            "Tôi là giáo viên.",
+            "Cái này giá bao nhiêu?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_11",
+      "level": 1,
+      "title": "Không phải với មិនមែន",
+      "formula": "មិនមែន + N + ទេ",
+      "explanation": "Dùng để phủ định danh tính hoặc loại sự vật.",
+      "examples": [
+        {
+          "text": "នេះមិនមែនជាផ្ទះខ្ញុំទេ។",
+          "reading": "nih min men chea pteah khnhom te",
+          "meaning": "Đây không phải nhà tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «មិនមែន + N + ទេ» trong bài «Không phải với មិនមែន»?",
+          "options": [
+            "អ្នកណា dùng để hỏi ai.",
+            "ខ្លាំង có thể nhấn mạnh cường độ.",
+            "Dùng để phủ định danh tính hoặc loại sự vật."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «នេះមិនមែនជាផ្ទះខ្ញុំទេ។» có nghĩa là gì?",
+          "options": [
+            "Đây không phải nhà tôi.",
+            "Tôi là giáo viên.",
+            "Ba học sinh."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_12",
+      "level": 1,
+      "title": "Có với មាន",
+      "formula": "S + មាន + N",
+      "explanation": "Dùng មាន để diễn tả sở hữu hoặc tồn tại.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមានឡាន។",
+          "reading": "khnhom mean lan",
+          "meaning": "Tôi có xe."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + មាន + N» trong bài «Có với មាន»?",
+          "options": [
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+            "អញ្ជើញ thể hiện sự mời lịch sự.",
+            "Dùng មាន để diễn tả sở hữu hoặc tồn tại."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំមានឡាន។» có nghĩa là gì?",
+          "options": [
+            "Mưa lớn.",
+            "Tôi có xe.",
+            "Nhà lớn."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_13",
+      "level": 1,
+      "title": "Không có với គ្មាន",
+      "formula": "គ្មាន + N",
+      "explanation": "គ្មាន biểu thị sự thiếu vắng.",
+      "examples": [
+        {
+          "text": "ខ្ញុំគ្មានលុយទេ។",
+          "reading": "khnhom kmean loy te",
+          "meaning": "Tôi không có tiền."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «គ្មាន + N» trong bài «Không có với គ្មាន»?",
+          "options": [
+            "បាទ thường được nam giới dùng đáp lời lịch sự.",
+            "គ្មាន biểu thị sự thiếu vắng.",
+            "ចាស thường được nữ giới dùng đáp lời lịch sự."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំគ្មានលុយទេ។» có nghĩa là gì?",
+          "options": [
+            "Tôi không có tiền.",
+            "Tại sao bạn khóc?",
+            "Ai đến?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_14",
+      "level": 1,
+      "title": "Ở với នៅ",
+      "formula": "S + នៅ + nơi",
+      "explanation": "នៅ đứng trước vị trí người/vật.",
+      "examples": [
+        {
+          "text": "គាត់នៅផ្ទះ។",
+          "reading": "koat nov pteah",
+          "meaning": "Anh ấy ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + នៅ + nơi» trong bài «Ở với នៅ»?",
+          "options": [
+            "នៅ đứng trước vị trí người/vật.",
+            "ហេតុអ្វី hỏi nguyên nhân.",
+            "នេះ chỉ sự vật hoặc người gần người nói."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «គាត់នៅផ្ទះ។» có nghĩa là gì?",
+          "options": [
+            "Một ngôi nhà.",
+            "Tôi thích đọc sách.",
+            "Anh ấy ở nhà."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_15",
+      "level": 1,
+      "title": "Tính từ làm vị ngữ",
+      "formula": "S + Adj",
+      "explanation": "Tính từ trực tiếp mô tả chủ ngữ, không cần động từ là.",
+      "examples": [
+        {
+          "text": "ផ្ទះធំ។",
+          "reading": "pteah thom",
+          "meaning": "Nhà lớn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + Adj» trong bài «Tính từ làm vị ngữ»?",
+          "options": [
+            "ខ្ញុំ là đại từ ngôi một lịch sự thông dụng.",
+            "ពេលណា hỏi khi nào.",
+            "Tính từ trực tiếp mô tả chủ ngữ, không cần động từ là."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ផ្ទះធំ។» có nghĩa là gì?",
+          "options": [
+            "Hôm nay rất nóng.",
+            "Bạn muốn quyển sách nào?",
+            "Nhà lớn."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_16",
+      "level": 1,
+      "title": "Tính từ sau danh từ",
+      "formula": "N + Adj",
+      "explanation": "Tính từ bổ nghĩa thường đứng sau danh từ.",
+      "examples": [
+        {
+          "text": "ខ្ញុំទិញសៀវភៅថ្មី។",
+          "reading": "khnhom tinh sievphov thmei",
+          "meaning": "Tôi mua sách mới."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + Adj» trong bài «Tính từ sau danh từ»?",
+          "options": [
+            "Tính từ trực tiếp mô tả chủ ngữ, không cần động từ là.",
+            "ណាស់ đứng sau tính từ để nhấn mạnh mức độ.",
+            "Tính từ bổ nghĩa thường đứng sau danh từ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំទិញសៀវភៅថ្មី។» có nghĩa là gì?",
+          "options": [
+            "Tôi mua sách mới.",
+            "Xin mời vào.",
+            "Đây là điện thoại."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_17",
+      "level": 1,
+      "title": "Đại từ tôi ខ្ញុំ",
+      "formula": "ខ្ញុំ + V",
+      "explanation": "ខ្ញុំ là đại từ ngôi một lịch sự thông dụng.",
+      "examples": [
+        {
+          "text": "ខ្ញុំផឹកទឹក។",
+          "reading": "khnhom phoek teuk",
+          "meaning": "Tôi uống nước."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ខ្ញុំ + V» trong bài «Đại từ tôi ខ្ញុំ»?",
+          "options": [
+            "ខ្ញុំ là đại từ ngôi một lịch sự thông dụng.",
+            "Cụm này hỏi cách thức thực hiện.",
+            "Cụm này hỏi giá trị bằng tiền."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ខ្ញុំផឹកទឹក។» có nghĩa là gì?",
+          "options": [
+            "Tôi muốn học tiếng Khmer.",
+            "Tôi uống nước.",
+            "Bạn muốn quyển sách nào?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_18",
+      "level": 1,
+      "title": "Đại từ người nghe អ្នក",
+      "formula": "អ្នក + V",
+      "explanation": "អ្នក dùng để gọi người nghe trong giao tiếp trung tính.",
+      "examples": [
+        {
+          "text": "អ្នកមកពីណា?",
+          "reading": "neak mok pi na?",
+          "meaning": "Bạn đến từ đâu?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «អ្នក + V» trong bài «Đại từ người nghe អ្នក»?",
+          "options": [
+            "អ្នក dùng để gọi người nghe trong giao tiếp trung tính.",
+            "ប៉ុន្មាន dùng để hỏi số lượng.",
+            "Dùng ជា để nêu nghề nghiệp, danh tính hoặc phân loại."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «អ្នកមកពីណា?» có nghĩa là gì?",
+          "options": [
+            "Bạn đến từ đâu?",
+            "Tôi thích đọc sách.",
+            "Ngôi nhà kia đẹp."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_19",
+      "level": 1,
+      "title": "Đại từ người thứ ba គាត់",
+      "formula": "គាត់ + V",
+      "explanation": "គាត់ dùng để nói về người khác một cách tương đối lịch sự.",
+      "examples": [
+        {
+          "text": "គាត់ធ្វើការ។",
+          "reading": "koat thveu ka",
+          "meaning": "Anh ấy làm việc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «គាត់ + V» trong bài «Đại từ người thứ ba គាត់»?",
+          "options": [
+            "គាត់ dùng để nói về người khác một cách tương đối lịch sự.",
+            "ខ្លាំង có thể nhấn mạnh cường độ.",
+            "ខ្នង là lượng từ dùng cho nhà."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «គាត់ធ្វើការ។» có nghĩa là gì?",
+          "options": [
+            "Tôi không có tiền.",
+            "Ba học sinh.",
+            "Anh ấy làm việc."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_20",
+      "level": 1,
+      "title": "Đại từ số nhiều ពួកយើង",
+      "formula": "ពួក + đại từ",
+      "explanation": "ពួក đứng trước đại từ để nhấn mạnh nhóm người.",
+      "examples": [
+        {
+          "text": "ពួកយើងទៅផ្សារ។",
+          "reading": "puok yeung tov phsa",
+          "meaning": "Chúng tôi đi chợ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ពួក + đại từ» trong bài «Đại từ số nhiều ពួកយើង»?",
+          "options": [
+            "គ្មាន biểu thị sự thiếu vắng.",
+            "ក្បាល được dùng như đơn vị đếm sách.",
+            "ពួក đứng trước đại từ để nhấn mạnh nhóm người."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ពួកយើងទៅផ្សារ។» có nghĩa là gì?",
+          "options": [
+            "Bạn muốn ăn gì?",
+            "Chúng tôi đi chợ.",
+            "Cuốn sách này hay."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_21",
+      "level": 1,
+      "title": "Chỉ định gần នេះ",
+      "formula": "N + នេះ",
+      "explanation": "នេះ chỉ sự vật hoặc người gần người nói.",
+      "examples": [
+        {
+          "text": "សៀវភៅនេះល្អ។",
+          "reading": "sievphov nih laor",
+          "meaning": "Cuốn sách này hay."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + នេះ» trong bài «Chỉ định gần នេះ»?",
+          "options": [
+            "អ្វី thay cho vật hoặc nội dung chưa biết.",
+            "Dùng để phủ định danh tính hoặc loại sự vật.",
+            "នេះ chỉ sự vật hoặc người gần người nói."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «សៀវភៅនេះល្អ។» có nghĩa là gì?",
+          "options": [
+            "Tôi thích đọc sách.",
+            "Làm như thế nào?",
+            "Cuốn sách này hay."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_22",
+      "level": 1,
+      "title": "Chỉ định xa នោះ",
+      "formula": "N + នោះ",
+      "explanation": "នោះ chỉ đối tượng ở xa hoặc đã nhắc đến.",
+      "examples": [
+        {
+          "text": "ផ្ទះនោះស្អាត។",
+          "reading": "pteah noh saat",
+          "meaning": "Ngôi nhà kia đẹp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + នោះ» trong bài «Chỉ định xa នោះ»?",
+          "options": [
+            "អ្នកណា dùng để hỏi ai.",
+            "នោះ chỉ đối tượng ở xa hoặc đã nhắc đến.",
+            "Dùng ជា để nêu nghề nghiệp, danh tính hoặc phân loại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ផ្ទះនោះស្អាត។» có nghĩa là gì?",
+          "options": [
+            "Đây là điện thoại.",
+            "Ngôi nhà kia đẹp.",
+            "Tôi có xe."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_23",
+      "level": 1,
+      "title": "Đại từ chỉ định នេះ",
+      "formula": "នេះ + ជា + N",
+      "explanation": "នេះ có thể đứng độc lập với nghĩa đây/cái này.",
+      "examples": [
+        {
+          "text": "នេះជាទូរសព្ទ។",
+          "reading": "nih chea tursap",
+          "meaning": "Đây là điện thoại."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «នេះ + ជា + N» trong bài «Đại từ chỉ định នេះ»?",
+          "options": [
+            "បន្តិច biểu thị mức độ nhỏ hoặc số lượng ít.",
+            "ណា sau từ chỉ vị trí để hỏi ở đâu.",
+            "នេះ có thể đứng độc lập với nghĩa đây/cái này."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «នេះជាទូរសព្ទ។» có nghĩa là gì?",
+          "options": [
+            "Khi nào bạn đến?",
+            "Anh ấy làm việc.",
+            "Đây là điện thoại."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_24",
+      "level": 1,
+      "title": "Hỏi vật អ្វី",
+      "formula": "V + អ្វី?",
+      "explanation": "អ្វី thay cho vật hoặc nội dung chưa biết.",
+      "examples": [
+        {
+          "text": "អ្នកចង់ញ៉ាំអ្វី?",
+          "reading": "neak chong nham avei?",
+          "meaning": "Bạn muốn ăn gì?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + អ្វី?» trong bài «Hỏi vật អ្វី»?",
+          "options": [
+            "Diễn tả sở thích.",
+            "អ្វី thay cho vật hoặc nội dung chưa biết.",
+            "ណាស់ đứng sau tính từ để nhấn mạnh mức độ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «អ្នកចង់ញ៉ាំអ្វី?» có nghĩa là gì?",
+          "options": [
+            "Tôi mua sách mới.",
+            "Bạn muốn ăn gì?",
+            "Tôi thích đọc sách."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_25",
+      "level": 1,
+      "title": "Hỏi người អ្នកណា",
+      "formula": "អ្នកណា + V?",
+      "explanation": "អ្នកណា dùng để hỏi ai.",
+      "examples": [
+        {
+          "text": "អ្នកណាមក?",
+          "reading": "neak na mok?",
+          "meaning": "Ai đến?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «អ្នកណា + V?» trong bài «Hỏi người អ្នកណា»?",
+          "options": [
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+            "អ្នកណា dùng để hỏi ai.",
+            "ហេតុអ្វី hỏi nguyên nhân."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «អ្នកណាមក?» có nghĩa là gì?",
+          "options": [
+            "Ai đến?",
+            "Đừng nói to.",
+            "Tôi muốn học tiếng Khmer."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_26",
+      "level": 1,
+      "title": "Hỏi nơi ណា",
+      "formula": "នៅ + ណា?",
+      "explanation": "ណា sau từ chỉ vị trí để hỏi ở đâu.",
+      "examples": [
+        {
+          "text": "អ្នកនៅឯណា?",
+          "reading": "neak nov ae na?",
+          "meaning": "Bạn ở đâu?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «នៅ + ណា?» trong bài «Hỏi nơi ណា»?",
+          "options": [
+            "អ្នក dùng để gọi người nghe trong giao tiếp trung tính.",
+            "ណា đứng sau danh từ để hỏi vật nào.",
+            "ណា sau từ chỉ vị trí để hỏi ở đâu."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «អ្នកនៅឯណា?» có nghĩa là gì?",
+          "options": [
+            "Hôm nay rất nóng.",
+            "Bạn ở đâu?",
+            "Đừng nói to."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_27",
+      "level": 1,
+      "title": "Hỏi thời điểm ពេលណា",
+      "formula": "V + ពេលណា?",
+      "explanation": "ពេលណា hỏi khi nào.",
+      "examples": [
+        {
+          "text": "អ្នកមកពេលណា?",
+          "reading": "neak mok pel na?",
+          "meaning": "Khi nào bạn đến?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ពេលណា?» trong bài «Hỏi thời điểm ពេលណា»?",
+          "options": [
+            "Tính từ bổ nghĩa thường đứng sau danh từ.",
+            "Dùng để phủ định danh tính hoặc loại sự vật.",
+            "ពេលណា hỏi khi nào."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «អ្នកមកពេលណា?» có nghĩa là gì?",
+          "options": [
+            "Vâng, tôi biết rồi.",
+            "Hai quyển sách.",
+            "Khi nào bạn đến?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_28",
+      "level": 1,
+      "title": "Hỏi lý do ហេតុអ្វី",
+      "formula": "ហេតុអ្វី + mệnh đề",
+      "explanation": "ហេតុអ្វី hỏi nguyên nhân.",
+      "examples": [
+        {
+          "text": "ហេតុអ្វីអ្នកយំ?",
+          "reading": "het avei neak yum?",
+          "meaning": "Tại sao bạn khóc?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ហេតុអ្វី + mệnh đề» trong bài «Hỏi lý do ហេតុអ្វី»?",
+          "options": [
+            "ហេតុអ្វី hỏi nguyên nhân.",
+            "ខ្នង là lượng từ dùng cho nhà.",
+            "នេះ chỉ sự vật hoặc người gần người nói."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ហេតុអ្វីអ្នកយំ?» có nghĩa là gì?",
+          "options": [
+            "Một ngôi nhà.",
+            "Tại sao bạn khóc?",
+            "Hai quyển sách."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_29",
+      "level": 1,
+      "title": "Hỏi cách យ៉ាងដូចម្តេច",
+      "formula": "V + យ៉ាងដូចម្តេច?",
+      "explanation": "Cụm này hỏi cách thức thực hiện.",
+      "examples": [
+        {
+          "text": "តើធ្វើយ៉ាងដូចម្តេច?",
+          "reading": "tae thveu yang doch mdech?",
+          "meaning": "Làm như thế nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + យ៉ាងដូចម្តេច?» trong bài «Hỏi cách យ៉ាងដូចម្តេច»?",
+          "options": [
+            "ចង់ diễn tả mong muốn thực hiện hành động.",
+            "Cụm này hỏi cách thức thực hiện.",
+            "នោះ chỉ đối tượng ở xa hoặc đã nhắc đến."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «តើធ្វើយ៉ាងដូចម្តេច?» có nghĩa là gì?",
+          "options": [
+            "Làm như thế nào?",
+            "Tôi không có tiền.",
+            "Bạn muốn quyển sách nào?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_30",
+      "level": 1,
+      "title": "Hỏi đối tượng nào ណា",
+      "formula": "N + ណា?",
+      "explanation": "ណា đứng sau danh từ để hỏi vật nào.",
+      "examples": [
+        {
+          "text": "អ្នកចង់បានសៀវភៅណា?",
+          "reading": "neak chong ban sievphov na?",
+          "meaning": "Bạn muốn quyển sách nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + ណា?» trong bài «Hỏi đối tượng nào ណា»?",
+          "options": [
+            "បាទ thường được nam giới dùng đáp lời lịch sự.",
+            "ណា sau từ chỉ vị trí để hỏi ở đâu.",
+            "ណា đứng sau danh từ để hỏi vật nào."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «អ្នកចង់បានសៀវភៅណា?» có nghĩa là gì?",
+          "options": [
+            "Bạn có mấy người con?",
+            "Bạn muốn quyển sách nào?",
+            "Hôm nay rất nóng."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_31",
+      "level": 1,
+      "title": "Hỏi số lượng ប៉ុន្មាន",
+      "formula": "N + ប៉ុន្មាន + lượng từ?",
+      "explanation": "ប៉ុន្មាន dùng để hỏi số lượng.",
+      "examples": [
+        {
+          "text": "អ្នកមានកូនប៉ុន្មាននាក់?",
+          "reading": "neak mean kon ponman neak?",
+          "meaning": "Bạn có mấy người con?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + ប៉ុន្មាន + lượng từ?» trong bài «Hỏi số lượng ប៉ុន្មាន»?",
+          "options": [
+            "ក្បាល được dùng như đơn vị đếm sách.",
+            "ប៉ុន្មាន dùng để hỏi số lượng.",
+            "ពេលណា hỏi khi nào."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «អ្នកមានកូនប៉ុន្មាននាក់?» có nghĩa là gì?",
+          "options": [
+            "Bạn có mấy người con?",
+            "Tôi có xe.",
+            "Xin mời vào."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_32",
+      "level": 1,
+      "title": "Hỏi giá តម្លៃប៉ុន្មាន",
+      "formula": "តម្លៃ + ប៉ុន្មាន?",
+      "explanation": "Cụm này hỏi giá trị bằng tiền.",
+      "examples": [
+        {
+          "text": "នេះតម្លៃប៉ុន្មាន?",
+          "reading": "nih tamlei ponman?",
+          "meaning": "Cái này giá bao nhiêu?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «តម្លៃ + ប៉ុន្មាន?» trong bài «Hỏi giá តម្លៃប៉ុន្មាន»?",
+          "options": [
+            "Cụm này hỏi giá trị bằng tiền.",
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+            "បន្តិច biểu thị mức độ nhỏ hoặc số lượng ít."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «នេះតម្លៃប៉ុន្មាន?» có nghĩa là gì?",
+          "options": [
+            "Cái này giá bao nhiêu?",
+            "Cuốn sách này hay.",
+            "Vâng, tôi biết rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_33",
+      "level": 1,
+      "title": "Hỏi tuổi អាយុ",
+      "formula": "អាយុ + ប៉ុន្មាន + ឆ្នាំ?",
+      "explanation": "Dùng អាយុ để hỏi tuổi.",
+      "examples": [
+        {
+          "text": "អ្នកអាយុប៉ុន្មានឆ្នាំ?",
+          "reading": "neak ayu ponman chhnam?",
+          "meaning": "Bạn bao nhiêu tuổi?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «អាយុ + ប៉ុន្មាន + ឆ្នាំ?» trong bài «Hỏi tuổi អាយុ»?",
+          "options": [
+            "ណា sau từ chỉ vị trí để hỏi ở đâu.",
+            "Dùng អាយុ để hỏi tuổi.",
+            "Diễn tả sở thích."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «អ្នកអាយុប៉ុន្មានឆ្នាំ?» có nghĩa là gì?",
+          "options": [
+            "Bạn bao nhiêu tuổi?",
+            "Xin mời ngồi.",
+            "Tôi hơi mệt."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_34",
+      "level": 1,
+      "title": "Lời yêu cầu សូម",
+      "formula": "សូម + V",
+      "explanation": "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+      "examples": [
+        {
+          "text": "សូមអង្គុយ។",
+          "reading": "som angkuy",
+          "meaning": "Xin mời ngồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «សូម + V» trong bài «Lời yêu cầu សូម»?",
+          "options": [
+            "ហេតុអ្វី hỏi nguyên nhân.",
+            "បន្តិច biểu thị mức độ nhỏ hoặc số lượng ít.",
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «សូមអង្គុយ។» có nghĩa là gì?",
+          "options": [
+            "Xin mời ngồi.",
+            "Cuốn sách này hay.",
+            "Vâng, tôi hiểu rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_35",
+      "level": 1,
+      "title": "Cấm với កុំ",
+      "formula": "កុំ + V",
+      "explanation": "កុំ đứng trước động từ trong câu mệnh lệnh phủ định.",
+      "examples": [
+        {
+          "text": "កុំនិយាយខ្លាំង។",
+          "reading": "kom niyeay khlang",
+          "meaning": "Đừng nói to."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «កុំ + V» trong bài «Cấm với កុំ»?",
+          "options": [
+            "ចង់ diễn tả mong muốn thực hiện hành động.",
+            "ខ្នង là lượng từ dùng cho nhà.",
+            "កុំ đứng trước động từ trong câu mệnh lệnh phủ định."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «កុំនិយាយខ្លាំង។» có nghĩa là gì?",
+          "options": [
+            "Đây không phải nhà tôi.",
+            "Ba học sinh.",
+            "Đừng nói to."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_36",
+      "level": 1,
+      "title": "Mời với អញ្ជើញ",
+      "formula": "អញ្ជើញ + V",
+      "explanation": "អញ្ជើញ thể hiện sự mời lịch sự.",
+      "examples": [
+        {
+          "text": "អញ្ជើញចូល។",
+          "reading": "anhcheun chol",
+          "meaning": "Xin mời vào."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «អញ្ជើញ + V» trong bài «Mời với អញ្ជើញ»?",
+          "options": [
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+            "អញ្ជើញ thể hiện sự mời lịch sự.",
+            "នាក់ dùng để đếm người."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «អញ្ជើញចូល។» có nghĩa là gì?",
+          "options": [
+            "Mưa lớn.",
+            "Làm như thế nào?",
+            "Xin mời vào."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_37",
+      "level": 1,
+      "title": "Vâng với បាទ",
+      "formula": "បាទ + câu",
+      "explanation": "បាទ thường được nam giới dùng đáp lời lịch sự.",
+      "examples": [
+        {
+          "text": "បាទ ខ្ញុំយល់ហើយ។",
+          "reading": "bat khnhom yol haey",
+          "meaning": "Vâng, tôi hiểu rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «បាទ + câu» trong bài «Vâng với បាទ»?",
+          "options": [
+            "ណា đứng sau danh từ để hỏi vật nào.",
+            "បាទ thường được nam giới dùng đáp lời lịch sự.",
+            "Cụm này hỏi cách thức thực hiện."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «បាទ ខ្ញុំយល់ហើយ។» có nghĩa là gì?",
+          "options": [
+            "Vâng, tôi hiểu rồi.",
+            "Tôi không có tiền.",
+            "Bạn bao nhiêu tuổi?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_38",
+      "level": 1,
+      "title": "Vâng với ចាស",
+      "formula": "ចាស + câu",
+      "explanation": "ចាស thường được nữ giới dùng đáp lời lịch sự.",
+      "examples": [
+        {
+          "text": "ចាស ខ្ញុំដឹងហើយ។",
+          "reading": "chas khnhom deng haey",
+          "meaning": "Vâng, tôi biết rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ចាស + câu» trong bài «Vâng với ចាស»?",
+          "options": [
+            "ក្បាល được dùng như đơn vị đếm sách.",
+            "ចាស thường được nữ giới dùng đáp lời lịch sự.",
+            "បន្តិច biểu thị mức độ nhỏ hoặc số lượng ít."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ចាស ខ្ញុំដឹងហើយ។» có nghĩa là gì?",
+          "options": [
+            "Tại sao bạn khóc?",
+            "Đừng nói to.",
+            "Vâng, tôi biết rồi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_39",
+      "level": 1,
+      "title": "Rất với ណាស់",
+      "formula": "Adj + ណាស់",
+      "explanation": "ណាស់ đứng sau tính từ để nhấn mạnh mức độ.",
+      "examples": [
+        {
+          "text": "ថ្ងៃនេះក្តៅណាស់។",
+          "reading": "thngai nih kdav nas",
+          "meaning": "Hôm nay rất nóng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + ណាស់» trong bài «Rất với ណាស់»?",
+          "options": [
+            "អ្នកណា dùng để hỏi ai.",
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+            "ណាស់ đứng sau tính từ để nhấn mạnh mức độ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ថ្ងៃនេះក្តៅណាស់។» có nghĩa là gì?",
+          "options": [
+            "Xin mời vào.",
+            "Hôm nay rất nóng.",
+            "Xin mời ngồi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_40",
+      "level": 1,
+      "title": "Hơi với បន្តិច",
+      "formula": "Adj + បន្តិច",
+      "explanation": "បន្តិច biểu thị mức độ nhỏ hoặc số lượng ít.",
+      "examples": [
+        {
+          "text": "ខ្ញុំហត់បន្តិច។",
+          "reading": "khnhom hot bantich",
+          "meaning": "Tôi hơi mệt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + បន្តិច» trong bài «Hơi với បន្តិច»?",
+          "options": [
+            "អញ្ជើញ thể hiện sự mời lịch sự.",
+            "សូម làm lời đề nghị hoặc yêu cầu lịch sự.",
+            "បន្តិច biểu thị mức độ nhỏ hoặc số lượng ít."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំហត់បន្តិច។» có nghĩa là gì?",
+          "options": [
+            "Tôi muốn học tiếng Khmer.",
+            "Hôm nay rất nóng.",
+            "Tôi hơi mệt."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_41",
+      "level": 1,
+      "title": "Rất với ខ្លាំង",
+      "formula": "V/Adj + ខ្លាំង",
+      "explanation": "ខ្លាំង có thể nhấn mạnh cường độ.",
+      "examples": [
+        {
+          "text": "ភ្លៀងខ្លាំង។",
+          "reading": "phlieng khlang",
+          "meaning": "Mưa lớn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V/Adj + ខ្លាំង» trong bài «Rất với ខ្លាំង»?",
+          "options": [
+            "ខ្លាំង có thể nhấn mạnh cường độ.",
+            "នេះ có thể đứng độc lập với nghĩa đây/cái này.",
+            "ណា đứng sau danh từ để hỏi vật nào."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ភ្លៀងខ្លាំង។» có nghĩa là gì?",
+          "options": [
+            "Tôi có xe.",
+            "Mưa lớn.",
+            "Xin mời vào."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_42",
+      "level": 1,
+      "title": "Đếm người នាក់",
+      "formula": "N + số + នាក់",
+      "explanation": "នាក់ dùng để đếm người.",
+      "examples": [
+        {
+          "text": "សិស្សបីនាក់។",
+          "reading": "ses bei neak",
+          "meaning": "Ba học sinh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + số + នាក់» trong bài «Đếm người នាក់»?",
+          "options": [
+            "ក្បាល được dùng như đơn vị đếm sách.",
+            "ចង់ diễn tả mong muốn thực hiện hành động.",
+            "នាក់ dùng để đếm người."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «សិស្សបីនាក់។» có nghĩa là gì?",
+          "options": [
+            "Bạn muốn quyển sách nào?",
+            "Làm như thế nào?",
+            "Ba học sinh."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_43",
+      "level": 1,
+      "title": "Đếm sách ក្បាល",
+      "formula": "សៀវភៅ + số + ក្បាល",
+      "explanation": "ក្បាល được dùng như đơn vị đếm sách.",
+      "examples": [
+        {
+          "text": "សៀវភៅពីរក្បាល។",
+          "reading": "sievphov pir kbal",
+          "meaning": "Hai quyển sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «សៀវភៅ + số + ក្បាល» trong bài «Đếm sách ក្បាល»?",
+          "options": [
+            "ពួក đứng trước đại từ để nhấn mạnh nhóm người.",
+            "ក្បាល được dùng như đơn vị đếm sách.",
+            "បាទ thường được nam giới dùng đáp lời lịch sự."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «សៀវភៅពីរក្បាល។» có nghĩa là gì?",
+          "options": [
+            "Đây là điện thoại.",
+            "Hai quyển sách.",
+            "Bạn có mấy người con?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_44",
+      "level": 1,
+      "title": "Đếm nhà ខ្នង",
+      "formula": "ផ្ទះ + số + ខ្នង",
+      "explanation": "ខ្នង là lượng từ dùng cho nhà.",
+      "examples": [
+        {
+          "text": "ផ្ទះមួយខ្នង។",
+          "reading": "pteah muoy khnang",
+          "meaning": "Một ngôi nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ផ្ទះ + số + ខ្នង» trong bài «Đếm nhà ខ្នង»?",
+          "options": [
+            "ខ្នង là lượng từ dùng cho nhà.",
+            "ណា sau từ chỉ vị trí để hỏi ở đâu.",
+            "នោះ chỉ đối tượng ở xa hoặc đã nhắc đến."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ផ្ទះមួយខ្នង។» có nghĩa là gì?",
+          "options": [
+            "Một ngôi nhà.",
+            "Tôi uống nước.",
+            "Bạn muốn ăn gì?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_45",
+      "level": 1,
+      "title": "Muốn với ចង់",
+      "formula": "ចង់ + V",
+      "explanation": "ចង់ diễn tả mong muốn thực hiện hành động.",
+      "examples": [
+        {
+          "text": "ខ្ញុំចង់រៀនភាសាខ្មែរ។",
+          "reading": "khnhom chong rien phiesa khmae",
+          "meaning": "Tôi muốn học tiếng Khmer."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ចង់ + V» trong bài «Muốn với ចង់»?",
+          "options": [
+            "អ្វី thay cho vật hoặc nội dung chưa biết.",
+            "បន្តិច biểu thị mức độ nhỏ hoặc số lượng ít.",
+            "ចង់ diễn tả mong muốn thực hiện hành động."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំចង់រៀនភាសាខ្មែរ។» có nghĩa là gì?",
+          "options": [
+            "Tôi có xe.",
+            "Tôi uống nước.",
+            "Tôi muốn học tiếng Khmer."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_46",
+      "level": 1,
+      "title": "Thích với ចូលចិត្ត",
+      "formula": "ចូលចិត្ត + N/V",
+      "explanation": "Diễn tả sở thích.",
+      "examples": [
+        {
+          "text": "ខ្ញុំចូលចិត្តអានសៀវភៅ។",
+          "reading": "khnhom chol chet an sievphov",
+          "meaning": "Tôi thích đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ចូលចិត្ត + N/V» trong bài «Thích với ចូលចិត្ត»?",
+          "options": [
+            "Diễn tả sở thích.",
+            "ណា đứng sau danh từ để hỏi vật nào.",
+            "ពេលណា hỏi khi nào."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ខ្ញុំចូលចិត្តអានសៀវភៅ។» có nghĩa là gì?",
+          "options": [
+            "Tôi thích đọc sách.",
+            "Cuốn sách này hay.",
+            "Mưa lớn."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_47",
+      "level": 2,
+      "title": "Hoàn tất với ហើយ",
+      "formula": "V + ហើយ",
+      "explanation": "ហើយ đứng cuối vị ngữ có thể biểu thị việc đã xong.",
+      "examples": [
+        {
+          "text": "ខ្ញុំញ៉ាំបាយហើយ។",
+          "reading": "khnhom nham bai haey",
+          "meaning": "Tôi ăn cơm rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ហើយ» trong bài «Hoàn tất với ហើយ»?",
+          "options": [
+            "លើ chỉ vị trí trên vật khác.",
+            "ហើយ đứng cuối vị ngữ có thể biểu thị việc đã xong.",
+            "Đánh dấu đích đến hoặc giới hạn."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំញ៉ាំបាយហើយ។» có nghĩa là gì?",
+          "options": [
+            "Không cần chờ đâu.",
+            "Tôi không biết lái xe.",
+            "Tôi ăn cơm rồi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_48",
+      "level": 2,
+      "title": "Chưa với មិនទាន់",
+      "formula": "មិនទាន់ + V + ទេ",
+      "explanation": "Diễn tả việc chưa xảy ra đến hiện tại.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមិនទាន់ញ៉ាំបាយទេ។",
+          "reading": "khnhom min toan nham bai te",
+          "meaning": "Tôi chưa ăn cơm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «មិនទាន់ + V + ទេ» trong bài «Chưa với មិនទាន់»?",
+          "options": [
+            "បាន có thể đánh dấu hành động đã được thực hiện.",
+            "Diễn tả việc chưa xảy ra đến hiện tại.",
+            "Diễn tả sự tiếp tục dù thời gian hoặc hoàn cảnh thay đổi."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំមិនទាន់ញ៉ាំបាយទេ។» có nghĩa là gì?",
+          "options": [
+            "Tôi chưa ăn cơm.",
+            "Tôi từng đi Siem Reap.",
+            "Tôi đi bằng xe hơi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_49",
+      "level": 2,
+      "title": "Vẫn với នៅតែ",
+      "formula": "នៅតែ + V/Adj",
+      "explanation": "Diễn tả sự tiếp tục dù thời gian hoặc hoàn cảnh thay đổi.",
+      "examples": [
+        {
+          "text": "គាត់នៅតែរង់ចាំ។",
+          "reading": "koat nov tae rong cham",
+          "meaning": "Anh ấy vẫn đang chờ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «នៅតែ + V/Adj» trong bài «Vẫn với នៅតែ»?",
+          "options": [
+            "ឱ្យ có thể biểu thị trao vật cho người nhận, dùng ដល់ để nêu người nhận rõ ràng.",
+            "Diễn tả sự tiếp tục dù thời gian hoặc hoàn cảnh thay đổi.",
+            "អាច diễn tả khả năng hoặc điều kiện cho phép."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «គាត់នៅតែរង់ចាំ។» có nghĩa là gì?",
+          "options": [
+            "Tôi sắp đến rồi.",
+            "Anh ấy vẫn đang chờ.",
+            "Tôi chưa ăn cơm."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_50",
+      "level": 2,
+      "title": "Từng với ធ្លាប់",
+      "formula": "ធ្លាប់ + V",
+      "explanation": "Diễn tả sự việc đã trải nghiệm trong quá khứ.",
+      "examples": [
+        {
+          "text": "ខ្ញុំធ្លាប់ទៅសៀមរាប។",
+          "reading": "khnhom thloab tov siem reap",
+          "meaning": "Tôi từng đi Siem Reap."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ធ្លាប់ + V» trong bài «Từng với ធ្លាប់»?",
+          "options": [
+            "Bao quát từng đơn vị thời gian hoặc thành viên.",
+            "Diễn tả sự việc đã trải nghiệm trong quá khứ.",
+            "Diễn tả hành động thường xuyên."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំធ្លាប់ទៅសៀមរាប។» có nghĩa là gì?",
+          "options": [
+            "Tôi từng đi Siem Reap.",
+            "Tôi không biết lái xe.",
+            "Tôi đến từ Campuchia."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_51",
+      "level": 2,
+      "title": "Chưa từng với មិនដែល",
+      "formula": "មិនដែល + V + ទេ",
+      "explanation": "Phủ định trải nghiệm.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមិនដែលទៅប្រទេសជប៉ុនទេ។",
+          "reading": "khnhom min dael tov prates japon te",
+          "meaning": "Tôi chưa từng đi Nhật Bản."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «មិនដែល + V + ទេ» trong bài «Chưa từng với មិនដែល»?",
+          "options": [
+            "Giới thiệu người cùng tham gia hành động.",
+            "បាន có thể đánh dấu hành động đã được thực hiện.",
+            "Phủ định trải nghiệm."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំមិនដែលទៅប្រទេសជប៉ុនទេ។» có nghĩa là gì?",
+          "options": [
+            "Tôi chưa từng đi Nhật Bản.",
+            "Đôi khi tôi đi chợ.",
+            "Nước ở trong cốc."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_52",
+      "level": 2,
+      "title": "Đã với បាន trước động từ",
+      "formula": "បាន + V",
+      "explanation": "បាន có thể đánh dấu hành động đã được thực hiện.",
+      "examples": [
+        {
+          "text": "ខ្ញុំបានទិញសៀវភៅ។",
+          "reading": "khnhom ban tinh sievphov",
+          "meaning": "Tôi đã mua sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «បាន + V» trong bài «Đã với បាន trước động từ»?",
+          "options": [
+            "បាន có thể đánh dấu hành động đã được thực hiện.",
+            "ត្រូវ diễn tả nghĩa vụ hoặc việc cần làm.",
+            "ដោយ giới thiệu cách hoặc phương tiện thực hiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ខ្ញុំបានទិញសៀវភៅ។» có nghĩa là gì?",
+          "options": [
+            "Sách ở trên bàn.",
+            "Tôi đã mua sách.",
+            "Tôi có thể đến ngày mai."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_53",
+      "level": 2,
+      "title": "Vừa với ទើប",
+      "formula": "ទើប + V",
+      "explanation": "ទើប biểu thị hành động mới xảy ra.",
+      "examples": [
+        {
+          "text": "គាត់ទើបមកដល់។",
+          "reading": "koat teub mok dol",
+          "meaning": "Anh ấy vừa đến."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ទើប + V» trong bài «Vừa với ទើប»?",
+          "options": [
+            "ទើប biểu thị hành động mới xảy ra.",
+            "Phủ định khả năng thực hiện hành động.",
+            "ហើយ đứng cuối vị ngữ có thể biểu thị việc đã xong."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «គាត់ទើបមកដល់។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy vừa đến.",
+            "Tôi đã mua sách.",
+            "Tôi biết bơi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_54",
+      "level": 2,
+      "title": "Sắp với ជិត",
+      "formula": "ជិត + V + ហើយ",
+      "explanation": "Diễn tả sự việc gần xảy ra.",
+      "examples": [
+        {
+          "text": "ខ្ញុំជិតដល់ហើយ។",
+          "reading": "khnhom chit dol haey",
+          "meaning": "Tôi sắp đến rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ជិត + V + ហើយ» trong bài «Sắp với ជិត»?",
+          "options": [
+            "Giới thiệu sự việc đã diễn ra trước việc chính.",
+            "Giới thiệu người cùng tham gia hành động.",
+            "Diễn tả sự việc gần xảy ra."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំជិតដល់ហើយ។» có nghĩa là gì?",
+          "options": [
+            "Tôi học mỗi ngày.",
+            "Tôi sắp đến rồi.",
+            "Mở cửa giúp với."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_55",
+      "level": 2,
+      "title": "Biết làm với ចេះ",
+      "formula": "ចេះ + V",
+      "explanation": "ចេះ biểu thị kỹ năng biết làm gì.",
+      "examples": [
+        {
+          "text": "ខ្ញុំចេះហែលទឹក។",
+          "reading": "khnhom cheh hael teuk",
+          "meaning": "Tôi biết bơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ចេះ + V» trong bài «Biết làm với ចេះ»?",
+          "options": [
+            "Diễn tả sự việc gần xảy ra.",
+            "ឱ្យ có thể biểu thị trao vật cho người nhận, dùng ដល់ để nêu người nhận rõ ràng.",
+            "ចេះ biểu thị kỹ năng biết làm gì."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំចេះហែលទឹក។» có nghĩa là gì?",
+          "options": [
+            "Tôi chưa từng đi Nhật Bản.",
+            "Tôi thường xuyên đọc sách.",
+            "Tôi biết bơi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_56",
+      "level": 2,
+      "title": "Không biết làm với មិនចេះ",
+      "formula": "មិនចេះ + V + ទេ",
+      "explanation": "Phủ định kỹ năng đã học.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមិនចេះបើកឡានទេ។",
+          "reading": "khnhom min cheh baek lan te",
+          "meaning": "Tôi không biết lái xe."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «មិនចេះ + V + ទេ» trong bài «Không biết làm với មិនចេះ»?",
+          "options": [
+            "Phủ định kỹ năng đã học.",
+            "Phủ định khả năng thực hiện hành động.",
+            "ជួយ cùng ផង làm lời nhờ giúp đỡ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ខ្ញុំមិនចេះបើកឡានទេ។» có nghĩa là gì?",
+          "options": [
+            "Nước ở trong cốc.",
+            "Tôi không biết lái xe.",
+            "Mèo ở dưới bàn."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_57",
+      "level": 2,
+      "title": "Có thể với អាច",
+      "formula": "អាច + V",
+      "explanation": "អាច diễn tả khả năng hoặc điều kiện cho phép.",
+      "examples": [
+        {
+          "text": "ខ្ញុំអាចមកថ្ងៃស្អែក។",
+          "reading": "khnhom ach mok thngai saek",
+          "meaning": "Tôi có thể đến ngày mai."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «អាច + V» trong bài «Có thể với អាច»?",
+          "options": [
+            "Giới thiệu người cùng tham gia hành động.",
+            "អាច diễn tả khả năng hoặc điều kiện cho phép.",
+            "Phủ định trải nghiệm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំអាចមកថ្ងៃស្អែក។» có nghĩa là gì?",
+          "options": [
+            "Tôi đã mua sách.",
+            "Tôi có thể đến ngày mai.",
+            "Tôi chưa ăn cơm."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_58",
+      "level": 2,
+      "title": "Làm được với បាន cuối vị ngữ",
+      "formula": "V + បាន",
+      "explanation": "បាន sau động từ có thể biểu thị khả năng đạt kết quả.",
+      "examples": [
+        {
+          "text": "ខ្ញុំអានភាសាខ្មែរបាន។",
+          "reading": "khnhom an phiesa khmae ban",
+          "meaning": "Tôi đọc được tiếng Khmer."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + បាន» trong bài «Làm được với បាន cuối vị ngữ»?",
+          "options": [
+            "ត្រូវ diễn tả nghĩa vụ hoặc việc cần làm.",
+            "គួរ dùng đưa lời khuyên.",
+            "បាន sau động từ có thể biểu thị khả năng đạt kết quả."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំអានភាសាខ្មែរបាន។» có nghĩa là gì?",
+          "options": [
+            "Tôi đọc được tiếng Khmer.",
+            "Anh ấy vẫn đang chờ.",
+            "Tôi từng đi Siem Reap."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_59",
+      "level": 2,
+      "title": "Không làm được với មិនបាន",
+      "formula": "V + មិនបាន",
+      "explanation": "Phủ định khả năng thực hiện hành động.",
+      "examples": [
+        {
+          "text": "ថ្ងៃនេះខ្ញុំទៅមិនបានទេ។",
+          "reading": "thngai nih khnhom tov min ban te",
+          "meaning": "Hôm nay tôi không đi được."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + មិនបាន» trong bài «Không làm được với មិនបាន»?",
+          "options": [
+            "គួរ dùng đưa lời khuyên.",
+            "Phủ định khả năng thực hiện hành động.",
+            "Đánh dấu đích đến hoặc giới hạn."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ថ្ងៃនេះខ្ញុំទៅមិនបានទេ។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy vẫn đang chờ.",
+            "Tôi đã mua sách.",
+            "Hôm nay tôi không đi được."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_60",
+      "level": 2,
+      "title": "Phải với ត្រូវ",
+      "formula": "ត្រូវ + V",
+      "explanation": "ត្រូវ diễn tả nghĩa vụ hoặc việc cần làm.",
+      "examples": [
+        {
+          "text": "ខ្ញុំត្រូវធ្វើការ។",
+          "reading": "khnhom trov thveu ka",
+          "meaning": "Tôi phải làm việc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ត្រូវ + V» trong bài «Phải với ត្រូវ»?",
+          "options": [
+            "ក្នុង chỉ vị trí trong một phạm vi.",
+            "Giới thiệu thời điểm trước hành động.",
+            "ត្រូវ diễn tả nghĩa vụ hoặc việc cần làm."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំត្រូវធ្វើការ។» có nghĩa là gì?",
+          "options": [
+            "Mở cửa giúp với.",
+            "Tôi phải làm việc.",
+            "Sau khi ăn cơm, tôi đọc sách."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_61",
+      "level": 2,
+      "title": "Nên với គួរ",
+      "formula": "គួរ + V",
+      "explanation": "គួរ dùng đưa lời khuyên.",
+      "examples": [
+        {
+          "text": "អ្នកគួរសម្រាក។",
+          "reading": "neak kuor samrak",
+          "meaning": "Bạn nên nghỉ ngơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «គួរ + V» trong bài «Nên với គួរ»?",
+          "options": [
+            "Phủ định kỹ năng đã học.",
+            "Diễn tả việc chưa xảy ra đến hiện tại.",
+            "គួរ dùng đưa lời khuyên."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «អ្នកគួរសម្រាក។» có nghĩa là gì?",
+          "options": [
+            "Bạn nên nghỉ ngơi.",
+            "Tôi đến từ Campuchia.",
+            "Tôi biết bơi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_62",
+      "level": 2,
+      "title": "Không cần với មិនបាច់",
+      "formula": "មិនបាច់ + V",
+      "explanation": "Diễn tả việc không cần thiết.",
+      "examples": [
+        {
+          "text": "មិនបាច់រង់ចាំទេ។",
+          "reading": "min bach rong cham te",
+          "meaning": "Không cần chờ đâu."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «មិនបាច់ + V» trong bài «Không cần với មិនបាច់»?",
+          "options": [
+            "បាន có thể đánh dấu hành động đã được thực hiện.",
+            "Diễn tả việc không cần thiết.",
+            "Đề nghị thử một hành động hoặc trải nghiệm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «មិនបាច់រង់ចាំទេ។» có nghĩa là gì?",
+          "options": [
+            "Mở cửa giúp với.",
+            "Tôi đã về đến nhà.",
+            "Không cần chờ đâu."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_63",
+      "level": 2,
+      "title": "Thử với សាកល្បង",
+      "formula": "សាកល្បង + V",
+      "explanation": "Đề nghị thử một hành động hoặc trải nghiệm.",
+      "examples": [
+        {
+          "text": "សាកល្បងញ៉ាំមើល។",
+          "reading": "sak lbang nham meul",
+          "meaning": "Hãy thử ăn xem."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «សាកល្បង + V» trong bài «Thử với សាកល្បង»?",
+          "options": [
+            "Giới thiệu thời điểm trước hành động.",
+            "Phủ định khả năng thực hiện hành động.",
+            "Đề nghị thử một hành động hoặc trải nghiệm."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «សាកល្បងញ៉ាំមើល។» có nghĩa là gì?",
+          "options": [
+            "Tôi có thể đến ngày mai.",
+            "Bạn nên nghỉ ngơi.",
+            "Hãy thử ăn xem."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_64",
+      "level": 2,
+      "title": "Nhờ với ជួយ",
+      "formula": "ជួយ + V + ផង",
+      "explanation": "ជួយ cùng ផង làm lời nhờ giúp đỡ.",
+      "examples": [
+        {
+          "text": "ជួយបើកទ្វារផង។",
+          "reading": "chuoy baek tvea phong",
+          "meaning": "Mở cửa giúp với."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ជួយ + V + ផង» trong bài «Nhờ với ជួយ»?",
+          "options": [
+            "ជួយ cùng ផង làm lời nhờ giúp đỡ.",
+            "ដោយ giới thiệu cách hoặc phương tiện thực hiện.",
+            "ហើយ đứng cuối vị ngữ có thể biểu thị việc đã xong."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ជួយបើកទ្វារផង។» có nghĩa là gì?",
+          "options": [
+            "Tôi chưa ăn cơm.",
+            "Mở cửa giúp với.",
+            "Tôi đã về đến nhà."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_65",
+      "level": 2,
+      "title": "Cho với ឱ្យ",
+      "formula": "ឱ្យ + vật + ដល់ + người",
+      "explanation": "ឱ្យ có thể biểu thị trao vật cho người nhận, dùng ដល់ để nêu người nhận rõ ràng.",
+      "examples": [
+        {
+          "text": "គាត់ឱ្យសៀវភៅមួយក្បាលដល់ខ្ញុំ។",
+          "reading": "koat aoy sievphov muoy kbal dol khnhom",
+          "meaning": "Anh ấy cho tôi một quyển sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ឱ្យ + vật + ដល់ + người» trong bài «Cho với ឱ្យ»?",
+          "options": [
+            "Bao quát từng đơn vị thời gian hoặc thành viên.",
+            "ចេះ biểu thị kỹ năng biết làm gì.",
+            "ឱ្យ có thể biểu thị trao vật cho người nhận, dùng ដល់ để nêu người nhận rõ ràng."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «គាត់ឱ្យសៀវភៅមួយក្បាលដល់ខ្ញុំ។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy cho tôi một quyển sách.",
+            "Bạn nên nghỉ ngơi.",
+            "Tôi ăn cơm rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_66",
+      "level": 2,
+      "title": "Cùng với ជាមួយ",
+      "formula": "V + ជាមួយ + người",
+      "explanation": "Giới thiệu người cùng tham gia hành động.",
+      "examples": [
+        {
+          "text": "ខ្ញុំទៅជាមួយមិត្តភក្តិ។",
+          "reading": "khnhom tov cheamuoy mittipheak",
+          "meaning": "Tôi đi cùng bạn bè."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ជាមួយ + người» trong bài «Cùng với ជាមួយ»?",
+          "options": [
+            "Giới thiệu người cùng tham gia hành động.",
+            "ក្រោម chỉ vị trí thấp hơn hoặc ở dưới vật.",
+            "Diễn tả sự việc đã trải nghiệm trong quá khứ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ខ្ញុំទៅជាមួយមិត្តភក្តិ។» có nghĩa là gì?",
+          "options": [
+            "Tôi từng đi Siem Reap.",
+            "Tôi biết bơi.",
+            "Tôi đi cùng bạn bè."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_67",
+      "level": 2,
+      "title": "Từ với ពី",
+      "formula": "ពី + nơi/thời gian",
+      "explanation": "Chỉ xuất xứ hoặc điểm bắt đầu.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមកពីកម្ពុជា។",
+          "reading": "khnhom mok pi kampuchea",
+          "meaning": "Tôi đến từ Campuchia."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ពី + nơi/thời gian» trong bài «Từ với ពី»?",
+          "options": [
+            "Giới thiệu người cùng tham gia hành động.",
+            "ទើប biểu thị hành động mới xảy ra.",
+            "Chỉ xuất xứ hoặc điểm bắt đầu."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំមកពីកម្ពុជា។» có nghĩa là gì?",
+          "options": [
+            "Tôi đến từ Campuchia.",
+            "Tôi chưa ăn cơm.",
+            "Mở cửa giúp với."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_68",
+      "level": 2,
+      "title": "Đến với ដល់",
+      "formula": "ដល់ + nơi/thời gian",
+      "explanation": "Đánh dấu đích đến hoặc giới hạn.",
+      "examples": [
+        {
+          "text": "ខ្ញុំមកដល់ផ្ទះហើយ។",
+          "reading": "khnhom mok dol pteah haey",
+          "meaning": "Tôi đã về đến nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ដល់ + nơi/thời gian» trong bài «Đến với ដល់»?",
+          "options": [
+            "ហើយ đứng cuối vị ngữ có thể biểu thị việc đã xong.",
+            "Diễn tả hành động thường xuyên.",
+            "Đánh dấu đích đến hoặc giới hạn."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំមកដល់ផ្ទះហើយ។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy vừa đến.",
+            "Tôi chưa từng đi Nhật Bản.",
+            "Tôi đã về đến nhà."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_69",
+      "level": 2,
+      "title": "Bằng phương tiện ដោយ",
+      "formula": "ដោយ + phương tiện",
+      "explanation": "ដោយ giới thiệu cách hoặc phương tiện thực hiện.",
+      "examples": [
+        {
+          "text": "ខ្ញុំធ្វើដំណើរដោយឡាន។",
+          "reading": "khnhom thveu damnaeu daoy lan",
+          "meaning": "Tôi đi bằng xe hơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ដោយ + phương tiện» trong bài «Bằng phương tiện ដោយ»?",
+          "options": [
+            "Phủ định kỹ năng đã học.",
+            "Diễn tả sự tiếp tục dù thời gian hoặc hoàn cảnh thay đổi.",
+            "ដោយ giới thiệu cách hoặc phương tiện thực hiện."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំធ្វើដំណើរដោយឡាន។» có nghĩa là gì?",
+          "options": [
+            "Nước ở trong cốc.",
+            "Tôi chưa từng đi Nhật Bản.",
+            "Tôi đi bằng xe hơi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_70",
+      "level": 2,
+      "title": "Bên trong ក្នុង",
+      "formula": "ក្នុង + N",
+      "explanation": "ក្នុង chỉ vị trí trong một phạm vi.",
+      "examples": [
+        {
+          "text": "ទឹកនៅក្នុងកែវ។",
+          "reading": "teuk nov knong kaev",
+          "meaning": "Nước ở trong cốc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ក្នុង + N» trong bài «Bên trong ក្នុង»?",
+          "options": [
+            "ទើប biểu thị hành động mới xảy ra.",
+            "ក្នុង chỉ vị trí trong một phạm vi.",
+            "ចេះ biểu thị kỹ năng biết làm gì."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ទឹកនៅក្នុងកែវ។» có nghĩa là gì?",
+          "options": [
+            "Nước ở trong cốc.",
+            "Chúng ta học cùng nhau.",
+            "Tôi sắp đến rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_71",
+      "level": 2,
+      "title": "Bên trên លើ",
+      "formula": "លើ + N",
+      "explanation": "លើ chỉ vị trí trên vật khác.",
+      "examples": [
+        {
+          "text": "សៀវភៅនៅលើតុ។",
+          "reading": "sievphov nov leu tok",
+          "meaning": "Sách ở trên bàn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «លើ + N» trong bài «Bên trên លើ»?",
+          "options": [
+            "ដោយ giới thiệu cách hoặc phương tiện thực hiện.",
+            "លើ chỉ vị trí trên vật khác.",
+            "Giới thiệu thời điểm trước hành động."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «សៀវភៅនៅលើតុ។» có nghĩa là gì?",
+          "options": [
+            "Tôi đã mua sách.",
+            "Anh ấy vẫn đang chờ.",
+            "Sách ở trên bàn."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_72",
+      "level": 2,
+      "title": "Bên dưới ក្រោម",
+      "formula": "ក្រោម + N",
+      "explanation": "ក្រោម chỉ vị trí thấp hơn hoặc ở dưới vật.",
+      "examples": [
+        {
+          "text": "ឆ្មានៅក្រោមតុ។",
+          "reading": "chhma nov kraom tok",
+          "meaning": "Mèo ở dưới bàn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ក្រោម + N» trong bài «Bên dưới ក្រោម»?",
+          "options": [
+            "ក្រោម chỉ vị trí thấp hơn hoặc ở dưới vật.",
+            "Diễn tả việc không cần thiết.",
+            "ដោយ giới thiệu cách hoặc phương tiện thực hiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ឆ្មានៅក្រោមតុ។» có nghĩa là gì?",
+          "options": [
+            "Mèo ở dưới bàn.",
+            "Tôi đến từ Campuchia.",
+            "Đôi khi tôi đi chợ."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_73",
+      "level": 2,
+      "title": "Trước khi មុនពេល",
+      "formula": "មុនពេល + V",
+      "explanation": "Giới thiệu thời điểm trước hành động.",
+      "examples": [
+        {
+          "text": "លាងដៃមុនពេលញ៉ាំបាយ។",
+          "reading": "leang dai mun pel nham bai",
+          "meaning": "Rửa tay trước khi ăn cơm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «មុនពេល + V» trong bài «Trước khi មុនពេល»?",
+          "options": [
+            "Giới thiệu thời điểm trước hành động.",
+            "Diễn tả sự việc gần xảy ra.",
+            "អាច diễn tả khả năng hoặc điều kiện cho phép."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «លាងដៃមុនពេលញ៉ាំបាយ។» có nghĩa là gì?",
+          "options": [
+            "Rửa tay trước khi ăn cơm.",
+            "Tôi không biết lái xe.",
+            "Chúng ta học cùng nhau."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_74",
+      "level": 2,
+      "title": "Sau khi បន្ទាប់ពី",
+      "formula": "បន្ទាប់ពី + mệnh đề",
+      "explanation": "Giới thiệu sự việc đã diễn ra trước việc chính.",
+      "examples": [
+        {
+          "text": "បន្ទាប់ពីញ៉ាំបាយ ខ្ញុំអានសៀវភៅ។",
+          "reading": "bantoap pi nham bai khnhom an sievphov",
+          "meaning": "Sau khi ăn cơm, tôi đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «បន្ទាប់ពី + mệnh đề» trong bài «Sau khi បន្ទាប់ពី»?",
+          "options": [
+            "Giới thiệu sự việc đã diễn ra trước việc chính.",
+            "Chỉ xuất xứ hoặc điểm bắt đầu.",
+            "Giới thiệu người cùng tham gia hành động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «បន្ទាប់ពីញ៉ាំបាយ ខ្ញុំអានសៀវភៅ។» có nghĩa là gì?",
+          "options": [
+            "Sau khi ăn cơm, tôi đọc sách.",
+            "Tôi có thể đến ngày mai.",
+            "Tôi đã về đến nhà."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_75",
+      "level": 2,
+      "title": "Mỗi với រាល់",
+      "formula": "រាល់ + N",
+      "explanation": "Bao quát từng đơn vị thời gian hoặc thành viên.",
+      "examples": [
+        {
+          "text": "ខ្ញុំរៀនរាល់ថ្ងៃ។",
+          "reading": "khnhom rien roal thngai",
+          "meaning": "Tôi học mỗi ngày."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «រាល់ + N» trong bài «Mỗi với រាល់»?",
+          "options": [
+            "Diễn tả hành động làm chung.",
+            "Bao quát từng đơn vị thời gian hoặc thành viên.",
+            "ឱ្យ có thể biểu thị trao vật cho người nhận, dùng ដល់ để nêu người nhận rõ ràng."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំរៀនរាល់ថ្ងៃ។» có nghĩa là gì?",
+          "options": [
+            "Tôi từng đi Siem Reap.",
+            "Tôi đã mua sách.",
+            "Tôi học mỗi ngày."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_76",
+      "level": 2,
+      "title": "Thường với ជាញឹកញាប់",
+      "formula": "V + ជាញឹកញាប់",
+      "explanation": "Diễn tả hành động thường xuyên.",
+      "examples": [
+        {
+          "text": "ខ្ញុំអានសៀវភៅជាញឹកញាប់។",
+          "reading": "khnhom an sievphov chea nheuk nhoap",
+          "meaning": "Tôi thường xuyên đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ជាញឹកញាប់» trong bài «Thường với ជាញឹកញាប់»?",
+          "options": [
+            "Diễn tả sự tiếp tục dù thời gian hoặc hoàn cảnh thay đổi.",
+            "Diễn tả hành động thường xuyên.",
+            "អាច diễn tả khả năng hoặc điều kiện cho phép."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំអានសៀវភៅជាញឹកញាប់។» có nghĩa là gì?",
+          "options": [
+            "Tôi từng đi Siem Reap.",
+            "Tôi thường xuyên đọc sách.",
+            "Anh ấy vẫn đang chờ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_77",
+      "level": 2,
+      "title": "Đôi khi ពេលខ្លះ",
+      "formula": "ពេលខ្លះ + mệnh đề",
+      "explanation": "Giới thiệu việc thỉnh thoảng xảy ra.",
+      "examples": [
+        {
+          "text": "ពេលខ្លះខ្ញុំទៅផ្សារ។",
+          "reading": "pel klah khnhom tov phsa",
+          "meaning": "Đôi khi tôi đi chợ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ពេលខ្លះ + mệnh đề» trong bài «Đôi khi ពេលខ្លះ»?",
+          "options": [
+            "Diễn tả sự việc đã trải nghiệm trong quá khứ.",
+            "ទើប biểu thị hành động mới xảy ra.",
+            "Giới thiệu việc thỉnh thoảng xảy ra."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ពេលខ្លះខ្ញុំទៅផ្សារ។» có nghĩa là gì?",
+          "options": [
+            "Tôi sắp đến rồi.",
+            "Tôi thường xuyên đọc sách.",
+            "Đôi khi tôi đi chợ."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_78",
+      "level": 2,
+      "title": "Cùng nhau ជាមួយគ្នា",
+      "formula": "V + ជាមួយគ្នា",
+      "explanation": "Diễn tả hành động làm chung.",
+      "examples": [
+        {
+          "text": "យើងរៀនជាមួយគ្នា។",
+          "reading": "yeung rien cheamuoy knea",
+          "meaning": "Chúng ta học cùng nhau."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ជាមួយគ្នា» trong bài «Cùng nhau ជាមួយគ្នា»?",
+          "options": [
+            "ក្រោម chỉ vị trí thấp hơn hoặc ở dưới vật.",
+            "Diễn tả hành động làm chung.",
+            "Giới thiệu sự việc đã diễn ra trước việc chính."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «យើងរៀនជាមួយគ្នា។» có nghĩa là gì?",
+          "options": [
+            "Tôi sắp đến rồi.",
+            "Anh ấy vẫn đang chờ.",
+            "Chúng ta học cùng nhau."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_79",
+      "level": 3,
+      "title": "So sánh nhất ជាងគេ",
+      "formula": "Adj + ជាងគេ",
+      "explanation": "Chỉ mức cao nhất trong phạm vi ngữ cảnh.",
+      "examples": [
+        {
+          "text": "គាត់ខ្ពស់ជាងគេ។",
+          "reading": "koat khpuoh cheang ke",
+          "meaning": "Anh ấy cao nhất."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + ជាងគេ» trong bài «So sánh nhất ជាងគេ»?",
+          "options": [
+            "Thuật lại lời bảo người khác làm việc gì.",
+            "Chỉ mức cao nhất trong phạm vi ngữ cảnh.",
+            "Biến hành động thành danh từ chỉ hoạt động."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «គាត់ខ្ពស់ជាងគេ។» có nghĩa là gì?",
+          "options": [
+            "Dù trời mưa, tôi vẫn đi.",
+            "Anh ấy cao nhất.",
+            "Giá giảm xuống."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_80",
+      "level": 3,
+      "title": "Ngang bằng ស្មើ",
+      "formula": "A + ស្មើ + B",
+      "explanation": "Diễn tả hai giá trị ngang nhau.",
+      "examples": [
+        {
+          "text": "មួយបូកមួយស្មើពីរ។",
+          "reading": "muoy bok muoy smae pir",
+          "meaning": "Một cộng một bằng hai."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + ស្មើ + B» trong bài «Ngang bằng ស្មើ»?",
+          "options": [
+            "Diễn tả hai giá trị ngang nhau.",
+            "Nêu trường hợp ngoại lệ.",
+            "Diễn tả sự việc gần xảy ra."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «មួយបូកមួយស្មើពីរ។» có nghĩa là gì?",
+          "options": [
+            "Một cộng một bằng hai.",
+            "Giá tăng lên.",
+            "Thời tiết ngày càng nóng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_81",
+      "level": 3,
+      "title": "Tăng với ឡើង",
+      "formula": "Adj + ឡើង",
+      "explanation": "Biểu thị thay đổi theo hướng tăng.",
+      "examples": [
+        {
+          "text": "តម្លៃកើនឡើង។",
+          "reading": "tamlei kaen laeung",
+          "meaning": "Giá tăng lên."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + ឡើង» trong bài «Tăng với ឡើង»?",
+          "options": [
+            "Biểu thị thay đổi theo hướng tăng.",
+            "Mức độ thay đổi theo thời gian.",
+            "Tạo danh từ trừu tượng trong một số tổ hợp cố định."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «តម្លៃកើនឡើង។» có nghĩa là gì?",
+          "options": [
+            "Thời tiết ngày càng nóng.",
+            "Giá tăng lên.",
+            "Anh ấy cao nhất."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_82",
+      "level": 3,
+      "title": "Giảm với ចុះ",
+      "formula": "V/Adj + ចុះ",
+      "explanation": "Biểu thị thay đổi theo hướng giảm.",
+      "examples": [
+        {
+          "text": "តម្លៃធ្លាក់ចុះ។",
+          "reading": "tamlei thleak choh",
+          "meaning": "Giá giảm xuống."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V/Adj + ចុះ» trong bài «Giảm với ចុះ»?",
+          "options": [
+            "Biểu thị thay đổi theo hướng giảm.",
+            "Bổ sung ý thứ hai vào ý đã nêu.",
+            "Bao gồm cả hai yếu tố."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «តម្លៃធ្លាក់ចុះ។» có nghĩa là gì?",
+          "options": [
+            "Giá giảm xuống.",
+            "Cuốn sách này đã được in.",
+            "Sự trung thực quan trọng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_83",
+      "level": 3,
+      "title": "Ngày càng với កាន់តែ",
+      "formula": "កាន់តែ + Adj",
+      "explanation": "Mức độ thay đổi theo thời gian.",
+      "examples": [
+        {
+          "text": "អាកាសធាតុកាន់តែក្តៅ។",
+          "reading": "akas theat kan tae kdav",
+          "meaning": "Thời tiết ngày càng nóng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «កាន់តែ + Adj» trong bài «Ngày càng với កាន់តែ»?",
+          "options": [
+            "Diễn tả hai giá trị ngang nhau.",
+            "Mức độ thay đổi theo thời gian.",
+            "Thuật lại lời bảo người khác làm việc gì."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «អាកាសធាតុកាន់តែក្តៅ។» có nghĩa là gì?",
+          "options": [
+            "Tôi mệt nhưng muốn học.",
+            "Thời tiết ngày càng nóng.",
+            "Giá giảm xuống."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_84",
+      "level": 3,
+      "title": "Mệnh đề bổ nghĩa ដែល",
+      "formula": "N + ដែល + mệnh đề",
+      "explanation": "ដែល nối danh từ với mệnh đề mô tả.",
+      "examples": [
+        {
+          "text": "មនុស្សដែលកំពុងអានគឺគ្រូខ្ញុំ។",
+          "reading": "monus dael kompong an kue kru khnhom",
+          "meaning": "Người đang đọc là giáo viên của tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + ដែល + mệnh đề» trong bài «Mệnh đề bổ nghĩa ដែល»?",
+          "options": [
+            "Nêu tác động khiến đối tượng thay đổi.",
+            "ដែល nối danh từ với mệnh đề mô tả.",
+            "Diễn tả kết quả vẫn đúng bất chấp điều kiện."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «មនុស្សដែលកំពុងអានគឺគ្រូខ្ញុំ។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy không chỉ thông minh mà còn nỗ lực.",
+            "Người đang đọc là giáo viên của tôi.",
+            "Anh ấy cao nhất."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_85",
+      "level": 3,
+      "title": "Danh từ hóa ការ",
+      "formula": "ការ + V",
+      "explanation": "Biến hành động thành danh từ chỉ hoạt động.",
+      "examples": [
+        {
+          "text": "ការអានមានប្រយោជន៍។",
+          "reading": "ka an mean prayoch",
+          "meaning": "Việc đọc có ích."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ការ + V» trong bài «Danh từ hóa ការ»?",
+          "options": [
+            "Diễn tả sự việc gần xảy ra.",
+            "Biến hành động thành danh từ chỉ hoạt động.",
+            "Chỉ mức cao nhất trong phạm vi ngữ cảnh."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ការអានមានប្រយោជន៍។» có nghĩa là gì?",
+          "options": [
+            "Tôi mệt nhưng muốn học.",
+            "Tôi suýt ngã.",
+            "Việc đọc có ích."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_86",
+      "level": 3,
+      "title": "Danh từ hóa ភាព",
+      "formula": "ភាព + Adj",
+      "explanation": "Tạo danh từ trừu tượng từ tính chất.",
+      "examples": [
+        {
+          "text": "ភាពស្មោះត្រង់សំខាន់។",
+          "reading": "pheap smoh trang samkhan",
+          "meaning": "Sự trung thực quan trọng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ភាព + Adj» trong bài «Danh từ hóa ភាព»?",
+          "options": [
+            "Tạo danh từ trừu tượng từ tính chất.",
+            "Biểu thị thay đổi theo hướng tăng.",
+            "ដែល nối danh từ với mệnh đề mô tả."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ភាពស្មោះត្រង់សំខាន់។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy cao nhất.",
+            "Dù trời mưa, tôi vẫn đi.",
+            "Sự trung thực quan trọng."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_87",
+      "level": 3,
+      "title": "Danh từ hóa សេចក្តី",
+      "formula": "សេចក្តី + trạng thái",
+      "explanation": "Tạo danh từ trừu tượng trong một số tổ hợp cố định.",
+      "examples": [
+        {
+          "text": "សេចក្តីស្រឡាញ់មានតម្លៃ។",
+          "reading": "sechdei sralanh mean tamlei",
+          "meaning": "Tình yêu có giá trị."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «សេចក្តី + trạng thái» trong bài «Danh từ hóa សេចក្តី»?",
+          "options": [
+            "Giới thiệu kết quả của sự việc đã nêu.",
+            "Tạo danh từ trừu tượng trong một số tổ hợp cố định.",
+            "Chỉ mức cao nhất trong phạm vi ngữ cảnh."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «សេចក្តីស្រឡាញ់មានតម្លៃ។» có nghĩa là gì?",
+          "options": [
+            "Tình yêu có giá trị.",
+            "Anh ấy không chỉ thông minh mà còn nỗ lực.",
+            "Người đang đọc là giáo viên của tôi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_88",
+      "level": 3,
+      "title": "Bị động với ត្រូវបាន",
+      "formula": "S + ត្រូវបាន + V",
+      "explanation": "Mẫu bị động thường gặp trong văn viết.",
+      "examples": [
+        {
+          "text": "សៀវភៅនេះត្រូវបានបោះពុម្ព។",
+          "reading": "sievphov nih trov ban boh pum",
+          "meaning": "Cuốn sách này đã được in."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + ត្រូវបាន + V» trong bài «Bị động với ត្រូវបាន»?",
+          "options": [
+            "Mẫu bị động thường gặp trong văn viết.",
+            "Tạo danh từ trừu tượng trong một số tổ hợp cố định.",
+            "Chỉ mức cao nhất trong phạm vi ngữ cảnh."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «សៀវភៅនេះត្រូវបានបោះពុម្ព។» có nghĩa là gì?",
+          "options": [
+            "Tình yêu có giá trị.",
+            "Cuốn sách này đã được in.",
+            "Một cộng một bằng hai."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_89",
+      "level": 3,
+      "title": "Tác động khiến ធ្វើឱ្យ",
+      "formula": "A + ធ្វើឱ្យ + B + V/Adj",
+      "explanation": "Nêu tác động khiến đối tượng thay đổi.",
+      "examples": [
+        {
+          "text": "ដំណឹងនេះធ្វើឱ្យខ្ញុំសប្បាយចិត្ត។",
+          "reading": "damneung nih thveu aoy khnhom sabbay chet",
+          "meaning": "Tin này khiến tôi vui."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + ធ្វើឱ្យ + B + V/Adj» trong bài «Tác động khiến ធ្វើឱ្យ»?",
+          "options": [
+            "ដែល nối danh từ với mệnh đề mô tả.",
+            "Nêu tác động khiến đối tượng thay đổi.",
+            "Bổ sung ý thứ hai vào ý đã nêu."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ដំណឹងនេះធ្វើឱ្យខ្ញុំសប្បាយចិត្ត។» có nghĩa là gì?",
+          "options": [
+            "Tin này khiến tôi vui.",
+            "Nếu không nhanh lên, chúng ta sẽ muộn.",
+            "Tôi mệt nhưng muốn học."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_90",
+      "level": 3,
+      "title": "Yêu cầu gián tiếp ប្រាប់ឱ្យ",
+      "formula": "ប្រាប់ + người + ឱ្យ + V",
+      "explanation": "Thuật lại lời bảo người khác làm việc gì.",
+      "examples": [
+        {
+          "text": "គ្រូប្រាប់សិស្សឱ្យអានសៀវភៅ។",
+          "reading": "kru prap ses aoy an sievphov",
+          "meaning": "Giáo viên bảo học sinh đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ប្រាប់ + người + ឱ្យ + V» trong bài «Yêu cầu gián tiếp ប្រាប់ឱ្យ»?",
+          "options": [
+            "Nêu tác động khiến đối tượng thay đổi.",
+            "Thuật lại lời bảo người khác làm việc gì.",
+            "ដែល nối danh từ với mệnh đề mô tả."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «គ្រូប្រាប់សិស្សឱ្យអានសៀវភៅ។» có nghĩa là gì?",
+          "options": [
+            "Tình yêu có giá trị.",
+            "Giáo viên bảo học sinh đọc sách.",
+            "Người đang đọc là giáo viên của tôi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_91",
+      "level": 3,
+      "title": "Mục đích ដើម្បី",
+      "formula": "ដើម្បី + V/N",
+      "explanation": "Giới thiệu mục đích của hành động.",
+      "examples": [
+        {
+          "text": "ខ្ញុំរៀនដើម្បីរកការងារ។",
+          "reading": "khnhom rien daembei rok kangear",
+          "meaning": "Tôi học để tìm việc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ដើម្បី + V/N» trong bài «Mục đích ដើម្បី»?",
+          "options": [
+            "Giới thiệu mục đích của hành động.",
+            "Bao gồm cả hai yếu tố.",
+            "Diễn tả kết quả vẫn đúng bất chấp điều kiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ខ្ញុំរៀនដើម្បីរកការងារ។» có nghĩa là gì?",
+          "options": [
+            "Một cộng một bằng hai.",
+            "Sự trung thực quan trọng.",
+            "Tôi học để tìm việc."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_92",
+      "level": 3,
+      "title": "Mặc dù ទោះបីជា",
+      "formula": "ទោះបីជា + A + ក៏ + B",
+      "explanation": "Diễn tả kết quả vẫn đúng bất chấp điều kiện.",
+      "examples": [
+        {
+          "text": "ទោះបីជាភ្លៀង ខ្ញុំក៏ទៅដែរ។",
+          "reading": "tuoh bei chea phlieng khnhom ko tov dae",
+          "meaning": "Dù trời mưa, tôi vẫn đi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ទោះបីជា + A + ក៏ + B» trong bài «Mặc dù ទោះបីជា»?",
+          "options": [
+            "Diễn tả kết quả vẫn đúng bất chấp điều kiện.",
+            "Mức độ thay đổi theo thời gian.",
+            "Biến hành động thành danh từ chỉ hoạt động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ទោះបីជាភ្លៀង ខ្ញុំក៏ទៅដែរ។» có nghĩa là gì?",
+          "options": [
+            "Người đang đọc là giáo viên của tôi.",
+            "Tình yêu có giá trị.",
+            "Dù trời mưa, tôi vẫn đi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_93",
+      "level": 3,
+      "title": "Tương phản ប៉ុន្តែ",
+      "formula": "A + ប៉ុន្តែ + B",
+      "explanation": "Nối hai ý tương phản.",
+      "examples": [
+        {
+          "text": "ខ្ញុំហត់ ប៉ុន្តែខ្ញុំចង់រៀន។",
+          "reading": "khnhom hot pontae khnhom chong rien",
+          "meaning": "Tôi mệt nhưng muốn học."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + ប៉ុន្តែ + B» trong bài «Tương phản ប៉ុន្តែ»?",
+          "options": [
+            "Bổ sung ý thứ hai vào ý đã nêu.",
+            "Biểu thị thay đổi theo hướng giảm.",
+            "Nối hai ý tương phản."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំហត់ ប៉ុន្តែខ្ញុំចង់រៀន។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy cao nhất.",
+            "Mọi người đều đến trừ anh ấy.",
+            "Tôi mệt nhưng muốn học."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "km_94",
+      "level": 3,
+      "title": "Kết quả ដូច្នេះ",
+      "formula": "A + ដូច្នេះ + B",
+      "explanation": "Giới thiệu kết quả của sự việc đã nêu.",
+      "examples": [
+        {
+          "text": "ភ្លៀងធ្លាក់ ដូច្នេះយើងនៅផ្ទះ។",
+          "reading": "phlieng thleak dochneh yeung nov pteah",
+          "meaning": "Trời mưa, vì vậy chúng ta ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + ដូច្នេះ + B» trong bài «Kết quả ដូច្នេះ»?",
+          "options": [
+            "Mẫu bị động thường gặp trong văn viết.",
+            "Chỉ mức cao nhất trong phạm vi ngữ cảnh.",
+            "Giới thiệu kết quả của sự việc đã nêu."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ភ្លៀងធ្លាក់ ដូច្នេះយើងនៅផ្ទះ។» có nghĩa là gì?",
+          "options": [
+            "Việc đọc có ích.",
+            "Trời mưa, vì vậy chúng ta ở nhà.",
+            "Tôi suýt ngã."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_95",
+      "level": 3,
+      "title": "Nếu không បើមិន…ទេ",
+      "formula": "បើមិន + V + ទេ + kết quả",
+      "explanation": "Diễn tả hậu quả khi điều kiện không được thực hiện.",
+      "examples": [
+        {
+          "text": "បើមិនប្រញាប់ទេ យើងនឹងយឺត។",
+          "reading": "bae min pronyap te yeung neng yeut",
+          "meaning": "Nếu không nhanh lên, chúng ta sẽ muộn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «បើមិន + V + ទេ + kết quả» trong bài «Nếu không បើមិន…ទេ»?",
+          "options": [
+            "Bao gồm cả hai yếu tố.",
+            "Diễn tả hậu quả khi điều kiện không được thực hiện.",
+            "Mẫu bị động thường gặp trong văn viết."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «បើមិនប្រញាប់ទេ យើងនឹងយឺត។» có nghĩa là gì?",
+          "options": [
+            "Nếu không nhanh lên, chúng ta sẽ muộn.",
+            "Anh ấy không chỉ thông minh mà còn nỗ lực.",
+            "Thời tiết ngày càng nóng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_96",
+      "level": 3,
+      "title": "Ngoại trừ លើកលែងតែ",
+      "formula": "លើកលែងតែ + N/mệnh đề",
+      "explanation": "Nêu trường hợp ngoại lệ.",
+      "examples": [
+        {
+          "text": "គ្រប់គ្នាមក លើកលែងតែគាត់។",
+          "reading": "krop knea mok leuk laeng tae koat",
+          "meaning": "Mọi người đều đến trừ anh ấy."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «លើកលែងតែ + N/mệnh đề» trong bài «Ngoại trừ លើកលែងតែ»?",
+          "options": [
+            "Giới thiệu mục đích của hành động.",
+            "Diễn tả sự việc gần xảy ra.",
+            "Nêu trường hợp ngoại lệ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «គ្រប់គ្នាមក លើកលែងតែគាត់។» có nghĩa là gì?",
+          "options": [
+            "Nếu không nhanh lên, chúng ta sẽ muộn.",
+            "Mọi người đều đến trừ anh ấy.",
+            "Anh ấy cao nhất."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_97",
+      "level": 3,
+      "title": "Không chỉ មិនត្រឹមតែ…ប៉ុណ្ណោះទេ",
+      "formula": "មិនត្រឹមតែ + A + ប៉ុណ្ណោះទេ ថែមទាំង + B",
+      "explanation": "Bổ sung ý thứ hai vào ý đã nêu.",
+      "examples": [
+        {
+          "text": "គាត់មិនត្រឹមតែឆ្លាតប៉ុណ្ណោះទេ ថែមទាំងខិតខំ។",
+          "reading": "koat min trem tae chhlat ponnoh te thaem teang khet khom",
+          "meaning": "Anh ấy không chỉ thông minh mà còn nỗ lực."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «មិនត្រឹមតែ + A + ប៉ុណ្ណោះទេ ថែមទាំង + B» trong bài «Không chỉ មិនត្រឹមតែ…ប៉ុណ្ណោះទេ»?",
+          "options": [
+            "Bổ sung ý thứ hai vào ý đã nêu.",
+            "Diễn tả hậu quả khi điều kiện không được thực hiện.",
+            "Diễn tả hai giá trị ngang nhau."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «គាត់មិនត្រឹមតែឆ្លាតប៉ុណ្ណោះទេ ថែមទាំងខិតខំ។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy không chỉ thông minh mà còn nỗ lực.",
+            "Giá giảm xuống.",
+            "Việc đọc có ích."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_98",
+      "level": 3,
+      "title": "Cả…và ទាំង…និង",
+      "formula": "ទាំង + A + និង + B",
+      "explanation": "Bao gồm cả hai yếu tố.",
+      "examples": [
+        {
+          "text": "ខ្ញុំចូលចិត្តទាំងតែ និងកាហ្វេ។",
+          "reading": "khnhom chol chet teang tae neng kafe",
+          "meaning": "Tôi thích cả trà và cà phê."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ទាំង + A + និង + B» trong bài «Cả…và ទាំង…និង»?",
+          "options": [
+            "Tạo danh từ trừu tượng trong một số tổ hợp cố định.",
+            "Bổ sung ý thứ hai vào ý đã nêu.",
+            "Bao gồm cả hai yếu tố."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ខ្ញុំចូលចិត្តទាំងតែ និងកាហ្វេ។» có nghĩa là gì?",
+          "options": [
+            "Tôi suýt ngã.",
+            "Tôi thích cả trà và cà phê.",
+            "Trời mưa, vì vậy chúng ta ở nhà."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "km_99",
+      "level": 3,
+      "title": "Lời kể với ថា",
+      "formula": "និយាយ/ប្រាប់ + ថា + mệnh đề",
+      "explanation": "ថា giới thiệu nội dung lời nói.",
+      "examples": [
+        {
+          "text": "គាត់និយាយថាគាត់នឹងមក។",
+          "reading": "koat niyeay tha koat neng mok",
+          "meaning": "Anh ấy nói rằng sẽ đến."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «និយាយ/ប្រាប់ + ថា + mệnh đề» trong bài «Lời kể với ថា»?",
+          "options": [
+            "Tạo danh từ trừu tượng trong một số tổ hợp cố định.",
+            "Mẫu bị động thường gặp trong văn viết.",
+            "ថា giới thiệu nội dung lời nói."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «គាត់និយាយថាគាត់នឹងមក។» có nghĩa là gì?",
+          "options": [
+            "Anh ấy nói rằng sẽ đến.",
+            "Việc đọc có ích.",
+            "Người đang đọc là giáo viên của tôi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "km_100",
+      "level": 3,
+      "title": "Suýt với ស្ទើរតែ",
+      "formula": "ស្ទើរតែ + V",
+      "explanation": "Diễn tả sự việc gần xảy ra.",
+      "examples": [
+        {
+          "text": "ខ្ញុំស្ទើរតែដួល។",
+          "reading": "khnhom steu tae duol",
+          "meaning": "Tôi suýt ngã."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ស្ទើរតែ + V» trong bài «Suýt với ស្ទើរតែ»?",
+          "options": [
+            "Nêu tác động khiến đối tượng thay đổi.",
+            "Diễn tả sự việc gần xảy ra.",
+            "Bổ sung ý thứ hai vào ý đã nêu."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ខ្ញុំស្ទើរតែដួល។» có nghĩa là gì?",
+          "options": [
+            "Tình yêu có giá trị.",
+            "Anh ấy cao nhất.",
+            "Tôi suýt ngã."
+          ],
+          "answer": 2
         }
       ]
     }

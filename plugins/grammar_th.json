@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "grammar_th",
   "language": "th",
-  "version": 1,
+  "version": 2,
   "lessons": [
     {
       "id": "th_01",
@@ -226,6 +226,3100 @@
             "และ"
           ],
           "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_10",
+      "level": 1,
+      "title": "Là với เป็น",
+      "formula": "A + เป็น + B",
+      "explanation": "Dùng เป็น cho nghề nghiệp, vai trò hoặc phân loại.",
+      "examples": [
+        {
+          "text": "เขาเป็นครู",
+          "reading": "khao pen khru",
+          "meaning": "Anh ấy là giáo viên."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + เป็น + B» trong bài «Là với เป็น»?",
+          "options": [
+            "Diễn tả sở hữu hoặc sự tồn tại.",
+            "Dùng เป็น cho nghề nghiệp, vai trò hoặc phân loại.",
+            "เท่าไหร่ hỏi giá hoặc lượng."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «เขาเป็นครู» có nghĩa là gì?",
+          "options": [
+            "Hôm nay không có buổi học.",
+            "Anh ấy là giáo viên.",
+            "Giá bao nhiêu?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_11",
+      "level": 1,
+      "title": "Xác định với คือ",
+      "formula": "A + คือ + B",
+      "explanation": "คือ xác định danh tính hoặc giải thích một sự vật.",
+      "examples": [
+        {
+          "text": "นี่คือโรงเรียนของฉัน",
+          "reading": "ni khue rongrian khong chan",
+          "meaning": "Đây là trường của tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + คือ + B» trong bài «Xác định với คือ»?",
+          "options": [
+            "คือ xác định danh tính hoặc giải thích một sự vật.",
+            "เล่ม dùng đếm sách và một số vật có dạng quyển.",
+            "ฉัน thường dùng trong lời nói thân mật, ผม thường là đại từ lịch sự của nam."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «นี่คือโรงเรียนของฉัน» có nghĩa là gì?",
+          "options": [
+            "Đây là trường của tôi.",
+            "Đi bằng cách nào?",
+            "Tôi cũng thích trà."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_12",
+      "level": 1,
+      "title": "Có với มี",
+      "formula": "S + มี + N",
+      "explanation": "Diễn tả sở hữu hoặc sự tồn tại.",
+      "examples": [
+        {
+          "text": "ฉันมีรถ",
+          "reading": "chan mi rot",
+          "meaning": "Tôi có xe."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + มี + N» trong bài «Có với มี»?",
+          "options": [
+            "Diễn tả sở hữu hoặc sự tồn tại.",
+            "อัน là lượng từ phổ biến cho nhiều vật nhỏ.",
+            "นั้น chỉ vật hoặc người xa hoặc đã nhắc."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ฉันมีรถ» có nghĩa là gì?",
+          "options": [
+            "Tôi khỏe ạ.",
+            "Tôi có xe.",
+            "Tôi muốn học tiếng Thái."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_13",
+      "level": 1,
+      "title": "Không có với ไม่มี",
+      "formula": "ไม่มี + N",
+      "explanation": "Phủ định sự sở hữu hoặc tồn tại.",
+      "examples": [
+        {
+          "text": "วันนี้ไม่มีเรียน",
+          "reading": "wan ni mai mi rian",
+          "meaning": "Hôm nay không có buổi học."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ไม่มี + N» trong bài «Không có với ไม่มี»?",
+          "options": [
+            "Tính từ mô tả thường đứng sau danh từ.",
+            "Phủ định sự sở hữu hoặc tồn tại.",
+            "เท่าไหร่ hỏi giá hoặc lượng."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «วันนี้ไม่มีเรียน» có nghĩa là gì?",
+          "options": [
+            "Hôm nay không có buổi học.",
+            "Anh ấy ăn cơm.",
+            "Tôi cũng thích trà."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_14",
+      "level": 1,
+      "title": "Ở với อยู่",
+      "formula": "S + อยู่ + nơi",
+      "explanation": "Dùng อยู่ diễn tả vị trí hiện tại.",
+      "examples": [
+        {
+          "text": "เขาอยู่บ้าน",
+          "reading": "khao yu ban",
+          "meaning": "Anh ấy ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + อยู่ + nơi» trong bài «Ở với อยู่»?",
+          "options": [
+            "พวก có thể biểu thị nhóm người.",
+            "Dùng อยู่ diễn tả vị trí hiện tại.",
+            "กี่ đứng trước đơn vị đếm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «เขาอยู่บ้าน» có nghĩa là gì?",
+          "options": [
+            "Anh ấy ở nhà.",
+            "Tôi khỏe ạ.",
+            "Công việc thế nào?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_15",
+      "level": 1,
+      "title": "Tính từ làm vị ngữ",
+      "formula": "S + Adj",
+      "explanation": "Tính từ có thể trực tiếp làm vị ngữ, không cần เป็น.",
+      "examples": [
+        {
+          "text": "บ้านสวย",
+          "reading": "ban suai",
+          "meaning": "Nhà đẹp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + Adj» trong bài «Tính từ làm vị ngữ»?",
+          "options": [
+            "Tính từ có thể trực tiếp làm vị ngữ, không cần เป็น.",
+            "นั้น chỉ vật hoặc người xa hoặc đã nhắc.",
+            "Tính từ mô tả thường đứng sau danh từ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «บ้านสวย» có nghĩa là gì?",
+          "options": [
+            "Anh ấy là giáo viên.",
+            "Bạn đi đâu ạ?",
+            "Nhà đẹp."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_16",
+      "level": 1,
+      "title": "Tính từ sau danh từ",
+      "formula": "N + Adj",
+      "explanation": "Tính từ mô tả thường đứng sau danh từ.",
+      "examples": [
+        {
+          "text": "ฉันซื้อเสื้อใหม่",
+          "reading": "chan sue suea mai",
+          "meaning": "Tôi mua áo mới."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + Adj» trong bài «Tính từ sau danh từ»?",
+          "options": [
+            "ครับ thường được nam giới dùng để thể hiện lịch sự.",
+            "Tính từ mô tả thường đứng sau danh từ.",
+            "อย่างไร hỏi cách thức, khẩu ngữ thường dùng ยังไง."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ฉันซื้อเสื้อใหม่» có nghĩa là gì?",
+          "options": [
+            "Hai quyển sách.",
+            "Anh ấy ăn cơm.",
+            "Tôi mua áo mới."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_17",
+      "level": 1,
+      "title": "Đại từ tôi ฉัน/ผม",
+      "formula": "ฉัน/ผม + V",
+      "explanation": "ฉัน thường dùng trong lời nói thân mật, ผม thường là đại từ lịch sự của nam.",
+      "examples": [
+        {
+          "text": "ผมเรียนภาษาไทย",
+          "reading": "phom rian phasa thai",
+          "meaning": "Tôi học tiếng Thái."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ฉัน/ผม + V» trong bài «Đại từ tôi ฉัน/ผม»?",
+          "options": [
+            "เถอะ làm nhẹ lời khuyên hoặc đề nghị.",
+            "ใคร hỏi người chưa biết.",
+            "ฉัน thường dùng trong lời nói thân mật, ผม thường là đại từ lịch sự của nam."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ผมเรียนภาษาไทย» có nghĩa là gì?",
+          "options": [
+            "Tôi học tiếng Thái.",
+            "Tôi khỏe ạ.",
+            "Cuốn sách này hay."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_18",
+      "level": 1,
+      "title": "Đại từ ngôi ba เขา",
+      "formula": "เขา + V",
+      "explanation": "เขา có thể chỉ anh ấy, cô ấy hoặc họ tùy ngữ cảnh.",
+      "examples": [
+        {
+          "text": "เขากินข้าว",
+          "reading": "khao kin khao",
+          "meaning": "Anh ấy ăn cơm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «เขา + V» trong bài «Đại từ ngôi ba เขา»?",
+          "options": [
+            "เขา có thể chỉ anh ấy, cô ấy hoặc họ tùy ngữ cảnh.",
+            "ทำไม hỏi nguyên nhân.",
+            "ฉัน thường dùng trong lời nói thân mật, ผม thường là đại từ lịch sự của nam."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «เขากินข้าว» có nghĩa là gì?",
+          "options": [
+            "Anh ấy ăn cơm.",
+            "Tôi hơi mệt.",
+            "Đây là trường của tôi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_19",
+      "level": 1,
+      "title": "Số nhiều พวก",
+      "formula": "พวก + đại từ",
+      "explanation": "พวก có thể biểu thị nhóm người.",
+      "examples": [
+        {
+          "text": "พวกเราไปโรงเรียน",
+          "reading": "phuak rao pai rongrian",
+          "meaning": "Chúng tôi đi học."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «พวก + đại từ» trong bài «Số nhiều พวก»?",
+          "options": [
+            "พวก có thể biểu thị nhóm người.",
+            "นี้ đứng sau danh từ hoặc cụm danh từ để chỉ vật gần.",
+            "เท่าไหร่ hỏi giá hoặc lượng."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «พวกเราไปโรงเรียน» có nghĩa là gì?",
+          "options": [
+            "Hai quyển sách.",
+            "Anh ấy là giáo viên.",
+            "Chúng tôi đi học."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_20",
+      "level": 1,
+      "title": "Chỉ định gần นี้",
+      "formula": "N + lượng từ + นี้",
+      "explanation": "นี้ đứng sau danh từ hoặc cụm danh từ để chỉ vật gần.",
+      "examples": [
+        {
+          "text": "หนังสือเล่มนี้ดี",
+          "reading": "nangsue lem ni di",
+          "meaning": "Cuốn sách này hay."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + lượng từ + นี้» trong bài «Chỉ định gần นี้»?",
+          "options": [
+            "อย่างไร hỏi cách thức, khẩu ngữ thường dùng ยังไง.",
+            "พวก có thể biểu thị nhóm người.",
+            "นี้ đứng sau danh từ hoặc cụm danh từ để chỉ vật gần."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «หนังสือเล่มนี้ดี» có nghĩa là gì?",
+          "options": [
+            "Vui lòng chờ một lát.",
+            "Bạn có mấy anh chị em?",
+            "Cuốn sách này hay."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_21",
+      "level": 1,
+      "title": "Chỉ định xa นั้น",
+      "formula": "N + lượng từ + นั้น",
+      "explanation": "นั้น chỉ vật hoặc người xa hoặc đã nhắc.",
+      "examples": [
+        {
+          "text": "บ้านหลังนั้นใหญ่",
+          "reading": "ban lang nan yai",
+          "meaning": "Ngôi nhà kia lớn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + lượng từ + นั้น» trong bài «Chỉ định xa นั้น»?",
+          "options": [
+            "เท่าไหร่ hỏi giá hoặc lượng.",
+            "ค่ะ thường dùng trong câu kể lịch sự của nữ.",
+            "นั้น chỉ vật hoặc người xa hoặc đã nhắc."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «บ้านหลังนั้นใหญ่» có nghĩa là gì?",
+          "options": [
+            "Khi nào bạn đến?",
+            "Ngôi nhà kia lớn.",
+            "Ai đến?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_22",
+      "level": 1,
+      "title": "Chỉ định độc lập นี่",
+      "formula": "นี่ + คือ + N",
+      "explanation": "นี่ có thể đứng độc lập nghĩa là cái này/đây.",
+      "examples": [
+        {
+          "text": "นี่คือกระเป๋า",
+          "reading": "ni khue krapao",
+          "meaning": "Đây là cái túi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «นี่ + คือ + N» trong bài «Chỉ định độc lập นี่»?",
+          "options": [
+            "นี่ có thể đứng độc lập nghĩa là cái này/đây.",
+            "พวก có thể biểu thị nhóm người.",
+            "Diễn tả mong muốn làm gì."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «นี่คือกระเป๋า» có nghĩa là gì?",
+          "options": [
+            "Tôi cũng thích trà.",
+            "Ai đến?",
+            "Đây là cái túi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_23",
+      "level": 1,
+      "title": "Hỏi vật อะไร",
+      "formula": "V + อะไร",
+      "explanation": "อะไร hỏi sự vật hoặc hoạt động.",
+      "examples": [
+        {
+          "text": "คุณกินอะไร",
+          "reading": "khun kin arai",
+          "meaning": "Bạn ăn gì?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + อะไร» trong bài «Hỏi vật อะไร»?",
+          "options": [
+            "Dùng để hỏi tình hình hoặc nhận xét.",
+            "อัน là lượng từ phổ biến cho nhiều vật nhỏ.",
+            "อะไร hỏi sự vật hoặc hoạt động."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «คุณกินอะไร» có nghĩa là gì?",
+          "options": [
+            "Nhà đẹp.",
+            "Bạn ăn gì?",
+            "Bạn đi đâu ạ?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_24",
+      "level": 1,
+      "title": "Hỏi người ใคร",
+      "formula": "ใคร + V",
+      "explanation": "ใคร hỏi người chưa biết.",
+      "examples": [
+        {
+          "text": "ใครมา",
+          "reading": "khrai ma",
+          "meaning": "Ai đến?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ใคร + V» trong bài «Hỏi người ใคร»?",
+          "options": [
+            "ก็ có thể biểu thị cũng trong ngữ cảnh tương ứng.",
+            "กี่ đứng trước đơn vị đếm.",
+            "ใคร hỏi người chưa biết."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ใครมา» có nghĩa là gì?",
+          "options": [
+            "Bạn thích quyển nào?",
+            "Ai đến?",
+            "Nhà đẹp."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_25",
+      "level": 1,
+      "title": "Hỏi nơi ที่ไหน",
+      "formula": "V + ที่ไหน",
+      "explanation": "ที่ไหน hỏi nơi chốn.",
+      "examples": [
+        {
+          "text": "คุณอยู่ที่ไหน",
+          "reading": "khun yu thi nai",
+          "meaning": "Bạn ở đâu?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ที่ไหน» trong bài «Hỏi nơi ที่ไหน»?",
+          "options": [
+            "เท่าไหร่ hỏi giá hoặc lượng.",
+            "มาก đứng sau từ cần nhấn mạnh mức độ.",
+            "ที่ไหน hỏi nơi chốn."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «คุณอยู่ที่ไหน» có nghĩa là gì?",
+          "options": [
+            "Bạn ở đâu?",
+            "Vui lòng chờ một lát.",
+            "Đừng nói to."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_26",
+      "level": 1,
+      "title": "Hỏi lúc เมื่อไหร่",
+      "formula": "V + เมื่อไหร่",
+      "explanation": "เมื่อไหร่ hỏi thời điểm.",
+      "examples": [
+        {
+          "text": "คุณจะมาเมื่อไหร่",
+          "reading": "khun cha ma muea rai",
+          "meaning": "Khi nào bạn đến?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + เมื่อไหร่» trong bài «Hỏi lúc เมื่อไหร่»?",
+          "options": [
+            "กี่ đứng trước đơn vị đếm.",
+            "ฉัน thường dùng trong lời nói thân mật, ผม thường là đại từ lịch sự của nam.",
+            "เมื่อไหร่ hỏi thời điểm."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «คุณจะมาเมื่อไหร่» có nghĩa là gì?",
+          "options": [
+            "Tôi muốn học tiếng Thái.",
+            "Khi nào bạn đến?",
+            "Bạn thích quyển nào?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_27",
+      "level": 1,
+      "title": "Hỏi lý do ทำไม",
+      "formula": "ทำไม + S + V",
+      "explanation": "ทำไม hỏi nguyên nhân.",
+      "examples": [
+        {
+          "text": "ทำไมคุณหัวเราะ",
+          "reading": "thammai khun huaro",
+          "meaning": "Tại sao bạn cười?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ทำไม + S + V» trong bài «Hỏi lý do ทำไม»?",
+          "options": [
+            "ทำไม hỏi nguyên nhân.",
+            "ครับ thường được nam giới dùng để thể hiện lịch sự.",
+            "Phủ định sự sở hữu hoặc tồn tại."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ทำไมคุณหัวเราะ» có nghĩa là gì?",
+          "options": [
+            "Tại sao bạn cười?",
+            "Hôm nay rất nóng.",
+            "Đây là trường của tôi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_28",
+      "level": 1,
+      "title": "Hỏi cách อย่างไร",
+      "formula": "V + อย่างไร",
+      "explanation": "อย่างไร hỏi cách thức, khẩu ngữ thường dùng ยังไง.",
+      "examples": [
+        {
+          "text": "ไปอย่างไร",
+          "reading": "pai yangrai",
+          "meaning": "Đi bằng cách nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + อย่างไร» trong bài «Hỏi cách อย่างไร»?",
+          "options": [
+            "อัน là lượng từ phổ biến cho nhiều vật nhỏ.",
+            "อย่างไร hỏi cách thức, khẩu ngữ thường dùng ยังไง.",
+            "Dùng อยู่ diễn tả vị trí hiện tại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ไปอย่างไร» có nghĩa là gì?",
+          "options": [
+            "Cuốn sách này hay.",
+            "Nhà đẹp.",
+            "Đi bằng cách nào?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_29",
+      "level": 1,
+      "title": "Hỏi loại ไหน",
+      "formula": "N + lượng từ + ไหน",
+      "explanation": "ไหน hỏi vật nào.",
+      "examples": [
+        {
+          "text": "คุณชอบเล่มไหน",
+          "reading": "khun chop lem nai",
+          "meaning": "Bạn thích quyển nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + lượng từ + ไหน» trong bài «Hỏi loại ไหน»?",
+          "options": [
+            "ค่ะ thường dùng trong câu kể lịch sự của nữ.",
+            "ไหน hỏi vật nào.",
+            "คือ xác định danh tính hoặc giải thích một sự vật."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «คุณชอบเล่มไหน» có nghĩa là gì?",
+          "options": [
+            "Bạn có mấy anh chị em?",
+            "Bạn thích quyển nào?",
+            "Anh ấy ở nhà."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_30",
+      "level": 1,
+      "title": "Hỏi số กี่",
+      "formula": "กี่ + lượng từ",
+      "explanation": "กี่ đứng trước đơn vị đếm.",
+      "examples": [
+        {
+          "text": "คุณมีพี่น้องกี่คน",
+          "reading": "khun mi phi nong ki khon",
+          "meaning": "Bạn có mấy anh chị em?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «กี่ + lượng từ» trong bài «Hỏi số กี่»?",
+          "options": [
+            "กี่ đứng trước đơn vị đếm.",
+            "Diễn tả sở hữu hoặc sự tồn tại.",
+            "ครับ thường được nam giới dùng để thể hiện lịch sự."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «คุณมีพี่น้องกี่คน» có nghĩa là gì?",
+          "options": [
+            "Tại sao bạn cười?",
+            "Bạn có mấy anh chị em?",
+            "Đừng nói to."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_31",
+      "level": 1,
+      "title": "Hỏi giá เท่าไหร่",
+      "formula": "ราคา + เท่าไหร่",
+      "explanation": "เท่าไหร่ hỏi giá hoặc lượng.",
+      "examples": [
+        {
+          "text": "ราคาเท่าไหร่",
+          "reading": "rakha thao rai",
+          "meaning": "Giá bao nhiêu?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ราคา + เท่าไหร่» trong bài «Hỏi giá เท่าไหร่»?",
+          "options": [
+            "มาก đứng sau từ cần nhấn mạnh mức độ.",
+            "Dùng อยู่ diễn tả vị trí hiện tại.",
+            "เท่าไหร่ hỏi giá hoặc lượng."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ราคาเท่าไหร่» có nghĩa là gì?",
+          "options": [
+            "Giá bao nhiêu?",
+            "Bạn ăn gì?",
+            "Vui lòng chờ một lát."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_32",
+      "level": 1,
+      "title": "Hỏi đánh giá เป็นอย่างไร",
+      "formula": "S + เป็นอย่างไร",
+      "explanation": "Dùng để hỏi tình hình hoặc nhận xét.",
+      "examples": [
+        {
+          "text": "งานเป็นอย่างไร",
+          "reading": "ngan pen yangrai",
+          "meaning": "Công việc thế nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + เป็นอย่างไร» trong bài «Hỏi đánh giá เป็นอย่างไร»?",
+          "options": [
+            "Dùng để hỏi tình hình hoặc nhận xét.",
+            "นั้น chỉ vật hoặc người xa hoặc đã nhắc.",
+            "อะไร hỏi sự vật hoặc hoạt động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «งานเป็นอย่างไร» có nghĩa là gì?",
+          "options": [
+            "Cuốn sách này hay.",
+            "Công việc thế nào?",
+            "Hôm nay rất nóng."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_33",
+      "level": 1,
+      "title": "Tiểu từ lịch sự ครับ",
+      "formula": "Câu + ครับ",
+      "explanation": "ครับ thường được nam giới dùng để thể hiện lịch sự.",
+      "examples": [
+        {
+          "text": "ขอบคุณครับ",
+          "reading": "khop khun khrap",
+          "meaning": "Cảm ơn ạ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Câu + ครับ» trong bài «Tiểu từ lịch sự ครับ»?",
+          "options": [
+            "เล่ม dùng đếm sách và một số vật có dạng quyển.",
+            "Diễn tả sở hữu hoặc sự tồn tại.",
+            "ครับ thường được nam giới dùng để thể hiện lịch sự."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ขอบคุณครับ» có nghĩa là gì?",
+          "options": [
+            "Hôm nay không có buổi học.",
+            "Bạn có mấy anh chị em?",
+            "Cảm ơn ạ."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_34",
+      "level": 1,
+      "title": "Tiểu từ lịch sự ค่ะ",
+      "formula": "Câu kể + ค่ะ",
+      "explanation": "ค่ะ thường dùng trong câu kể lịch sự của nữ.",
+      "examples": [
+        {
+          "text": "สบายดีค่ะ",
+          "reading": "sabai di kha",
+          "meaning": "Tôi khỏe ạ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Câu kể + ค่ะ» trong bài «Tiểu từ lịch sự ค่ะ»?",
+          "options": [
+            "ค่ะ thường dùng trong câu kể lịch sự của nữ.",
+            "ใคร hỏi người chưa biết.",
+            "Dùng để hỏi tình hình hoặc nhận xét."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «สบายดีค่ะ» có nghĩa là gì?",
+          "options": [
+            "Tôi khỏe ạ.",
+            "Vui lòng chờ một lát.",
+            "Khi nào bạn đến?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_35",
+      "level": 1,
+      "title": "Tiểu từ hỏi คะ",
+      "formula": "Câu hỏi + คะ",
+      "explanation": "คะ thường dùng cuối câu hỏi lịch sự của nữ.",
+      "examples": [
+        {
+          "text": "ไปไหนคะ",
+          "reading": "pai nai kha?",
+          "meaning": "Bạn đi đâu ạ?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Câu hỏi + คะ» trong bài «Tiểu từ hỏi คะ»?",
+          "options": [
+            "อัน là lượng từ phổ biến cho nhiều vật nhỏ.",
+            "คะ thường dùng cuối câu hỏi lịch sự của nữ.",
+            "กี่ đứng trước đơn vị đếm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ไปไหนคะ» có nghĩa là gì?",
+          "options": [
+            "Về nhà thôi.",
+            "Bạn đi đâu ạ?",
+            "Đây là trường của tôi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_36",
+      "level": 1,
+      "title": "Lời nhờ กรุณา",
+      "formula": "กรุณา + V",
+      "explanation": "กรุณา mở đầu yêu cầu lịch sự, tương đối trang trọng.",
+      "examples": [
+        {
+          "text": "กรุณารอสักครู่",
+          "reading": "karuna ro sak khru",
+          "meaning": "Vui lòng chờ một lát."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «กรุณา + V» trong bài «Lời nhờ กรุณา»?",
+          "options": [
+            "คือ xác định danh tính hoặc giải thích một sự vật.",
+            "พวก có thể biểu thị nhóm người.",
+            "กรุณา mở đầu yêu cầu lịch sự, tương đối trang trọng."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «กรุณารอสักครู่» có nghĩa là gì?",
+          "options": [
+            "Bạn thích quyển nào?",
+            "Bạn đi đâu ạ?",
+            "Vui lòng chờ một lát."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_37",
+      "level": 1,
+      "title": "Đừng với อย่า",
+      "formula": "อย่า + V",
+      "explanation": "อย่า dùng trong mệnh lệnh phủ định.",
+      "examples": [
+        {
+          "text": "อย่าพูดเสียงดัง",
+          "reading": "ya phut siang dang",
+          "meaning": "Đừng nói to."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «อย่า + V» trong bài «Đừng với อย่า»?",
+          "options": [
+            "อย่า dùng trong mệnh lệnh phủ định.",
+            "Dùng อยู่ diễn tả vị trí hiện tại.",
+            "Dùng để hỏi tình hình hoặc nhận xét."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «อย่าพูดเสียงดัง» có nghĩa là gì?",
+          "options": [
+            "Tôi khỏe ạ.",
+            "Đừng nói to.",
+            "Khi nào bạn đến?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_38",
+      "level": 1,
+      "title": "Đề nghị เถอะ",
+      "formula": "V + เถอะ",
+      "explanation": "เถอะ làm nhẹ lời khuyên hoặc đề nghị.",
+      "examples": [
+        {
+          "text": "กลับบ้านเถอะ",
+          "reading": "klap ban thoe",
+          "meaning": "Về nhà thôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + เถอะ» trong bài «Đề nghị เถอะ»?",
+          "options": [
+            "เท่าไหร่ hỏi giá hoặc lượng.",
+            "นั้น chỉ vật hoặc người xa hoặc đã nhắc.",
+            "เถอะ làm nhẹ lời khuyên hoặc đề nghị."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «กลับบ้านเถอะ» có nghĩa là gì?",
+          "options": [
+            "Về nhà thôi.",
+            "Tôi khỏe ạ.",
+            "Tôi phải làm việc."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_39",
+      "level": 1,
+      "title": "Cũng với ก็",
+      "formula": "S + ก็ + V",
+      "explanation": "ก็ có thể biểu thị cũng trong ngữ cảnh tương ứng.",
+      "examples": [
+        {
+          "text": "ฉันก็ชอบชา",
+          "reading": "chan ko chop cha",
+          "meaning": "Tôi cũng thích trà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + ก็ + V» trong bài «Cũng với ก็»?",
+          "options": [
+            "คะ thường dùng cuối câu hỏi lịch sự của nữ.",
+            "Tính từ mô tả thường đứng sau danh từ.",
+            "ก็ có thể biểu thị cũng trong ngữ cảnh tương ứng."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันก็ชอบชา» có nghĩa là gì?",
+          "options": [
+            "Bạn đi đâu ạ?",
+            "Công việc thế nào?",
+            "Tôi cũng thích trà."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_40",
+      "level": 1,
+      "title": "Rất với มาก",
+      "formula": "Adj/V + มาก",
+      "explanation": "มาก đứng sau từ cần nhấn mạnh mức độ.",
+      "examples": [
+        {
+          "text": "วันนี้ร้อนมาก",
+          "reading": "wan ni ron mak",
+          "meaning": "Hôm nay rất nóng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj/V + มาก» trong bài «Rất với มาก»?",
+          "options": [
+            "Tính từ mô tả thường đứng sau danh từ.",
+            "มาก đứng sau từ cần nhấn mạnh mức độ.",
+            "เล่ม dùng đếm sách và một số vật có dạng quyển."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «วันนี้ร้อนมาก» có nghĩa là gì?",
+          "options": [
+            "Đây là trường của tôi.",
+            "Hôm nay rất nóng.",
+            "Bạn đi đâu ạ?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_41",
+      "level": 1,
+      "title": "Hơi với นิดหน่อย",
+      "formula": "Adj + นิดหน่อย",
+      "explanation": "นิดหน่อย diễn tả một mức độ nhỏ.",
+      "examples": [
+        {
+          "text": "ฉันเหนื่อยนิดหน่อย",
+          "reading": "chan nueai nit noi",
+          "meaning": "Tôi hơi mệt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + นิดหน่อย» trong bài «Hơi với นิดหน่อย»?",
+          "options": [
+            "นี่ có thể đứng độc lập nghĩa là cái này/đây.",
+            "อะไร hỏi sự vật hoặc hoạt động.",
+            "นิดหน่อย diễn tả một mức độ nhỏ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันเหนื่อยนิดหน่อย» có nghĩa là gì?",
+          "options": [
+            "Tôi hơi mệt.",
+            "Đây là cái túi.",
+            "Về nhà thôi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_42",
+      "level": 1,
+      "title": "Đếm người คน",
+      "formula": "N + số + คน",
+      "explanation": "คน là lượng từ đếm người.",
+      "examples": [
+        {
+          "text": "นักเรียนสามคน",
+          "reading": "nakrian sam khon",
+          "meaning": "Ba học sinh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + số + คน» trong bài «Đếm người คน»?",
+          "options": [
+            "มาก đứng sau từ cần nhấn mạnh mức độ.",
+            "คน là lượng từ đếm người.",
+            "ก็ có thể biểu thị cũng trong ngữ cảnh tương ứng."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «นักเรียนสามคน» có nghĩa là gì?",
+          "options": [
+            "Ba học sinh.",
+            "Đây là cái túi.",
+            "Tại sao bạn cười?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_43",
+      "level": 1,
+      "title": "Đếm sách เล่ม",
+      "formula": "N + số + เล่ม",
+      "explanation": "เล่ม dùng đếm sách và một số vật có dạng quyển.",
+      "examples": [
+        {
+          "text": "หนังสือสองเล่ม",
+          "reading": "nangsue song lem",
+          "meaning": "Hai quyển sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + số + เล่ม» trong bài «Đếm sách เล่ม»?",
+          "options": [
+            "เล่ม dùng đếm sách và một số vật có dạng quyển.",
+            "Diễn tả mong muốn làm gì.",
+            "อย่า dùng trong mệnh lệnh phủ định."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «หนังสือสองเล่ม» có nghĩa là gì?",
+          "options": [
+            "Tôi phải làm việc.",
+            "Tôi hơi mệt.",
+            "Hai quyển sách."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_44",
+      "level": 1,
+      "title": "Đếm vật อัน",
+      "formula": "N + số + อัน",
+      "explanation": "อัน là lượng từ phổ biến cho nhiều vật nhỏ.",
+      "examples": [
+        {
+          "text": "ของเล่นสองอัน",
+          "reading": "khong len song an",
+          "meaning": "Hai món đồ chơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + số + อัน» trong bài «Đếm vật อัน»?",
+          "options": [
+            "พวก có thể biểu thị nhóm người.",
+            "อัน là lượng từ phổ biến cho nhiều vật nhỏ.",
+            "อะไร hỏi sự vật hoặc hoạt động."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ของเล่นสองอัน» có nghĩa là gì?",
+          "options": [
+            "Đây là cái túi.",
+            "Hai món đồ chơi.",
+            "Tôi có xe."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_45",
+      "level": 1,
+      "title": "Muốn với อยาก",
+      "formula": "อยาก + V",
+      "explanation": "Diễn tả mong muốn làm gì.",
+      "examples": [
+        {
+          "text": "ฉันอยากเรียนภาษาไทย",
+          "reading": "chan yak rian phasa thai",
+          "meaning": "Tôi muốn học tiếng Thái."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «อยาก + V» trong bài «Muốn với อยาก»?",
+          "options": [
+            "Diễn tả mong muốn làm gì.",
+            "คือ xác định danh tính hoặc giải thích một sự vật.",
+            "เท่าไหร่ hỏi giá hoặc lượng."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ฉันอยากเรียนภาษาไทย» có nghĩa là gì?",
+          "options": [
+            "Tôi muốn học tiếng Thái.",
+            "Chúng tôi đi học.",
+            "Hôm nay rất nóng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_46",
+      "level": 1,
+      "title": "Cần với ต้อง",
+      "formula": "ต้อง + V",
+      "explanation": "Diễn tả việc cần thiết hoặc nghĩa vụ.",
+      "examples": [
+        {
+          "text": "ฉันต้องทำงาน",
+          "reading": "chan tong tham ngan",
+          "meaning": "Tôi phải làm việc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ต้อง + V» trong bài «Cần với ต้อง»?",
+          "options": [
+            "ทำไม hỏi nguyên nhân.",
+            "นี้ đứng sau danh từ hoặc cụm danh từ để chỉ vật gần.",
+            "Diễn tả việc cần thiết hoặc nghĩa vụ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันต้องทำงาน» có nghĩa là gì?",
+          "options": [
+            "Tôi phải làm việc.",
+            "Cuốn sách này hay.",
+            "Đừng nói to."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_47",
+      "level": 2,
+      "title": "Hoàn tất với แล้ว",
+      "formula": "V + แล้ว",
+      "explanation": "แล้ว có thể chỉ hành động đã hoàn tất.",
+      "examples": [
+        {
+          "text": "ฉันกินข้าวแล้ว",
+          "reading": "chan kin khao laeo",
+          "meaning": "Tôi ăn cơm rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + แล้ว» trong bài «Hoàn tất với แล้ว»?",
+          "options": [
+            "Giới thiệu sự kiện xảy ra trước hành động chính.",
+            "แล้ว có thể chỉ hành động đã hoàn tất.",
+            "ถึง chỉ đạt tới một địa điểm hoặc mốc."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ฉันกินข้าวแล้ว» có nghĩa là gì?",
+          "options": [
+            "Tôi ăn cơm rồi.",
+            "Chúng tôi học cùng nhau.",
+            "Tôi đến từ Việt Nam."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_48",
+      "level": 2,
+      "title": "Chưa với ยังไม่",
+      "formula": "ยังไม่ + V",
+      "explanation": "Nói hành động dự kiến chưa xảy ra.",
+      "examples": [
+        {
+          "text": "เขายังไม่มา",
+          "reading": "khao yang mai ma",
+          "meaning": "Anh ấy vẫn chưa đến."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ยังไม่ + V» trong bài «Chưa với ยังไม่»?",
+          "options": [
+            "Diễn tả sự kiện sắp xảy ra.",
+            "Nói hành động dự kiến chưa xảy ra.",
+            "Giới thiệu sự kiện xảy ra trước hành động chính."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «เขายังไม่มา» có nghĩa là gì?",
+          "options": [
+            "Anh ấy vẫn chưa đến.",
+            "Đôi khi tôi đi chợ.",
+            "Làm việc đến sáu giờ."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_49",
+      "level": 2,
+      "title": "Vẫn còn với ยัง",
+      "formula": "ยัง + V/Adj",
+      "explanation": "Chỉ tình trạng tiếp tục đến hiện tại.",
+      "examples": [
+        {
+          "text": "ฉันยังอยู่บ้าน",
+          "reading": "chan yang yu ban",
+          "meaning": "Tôi vẫn ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ยัง + V/Adj» trong bài «Vẫn còn với ยัง»?",
+          "options": [
+            "ช่วย cùng หน่อย tạo lời nhờ lịch sự.",
+            "Diễn tả không cần thiết.",
+            "Chỉ tình trạng tiếp tục đến hiện tại."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันยังอยู่บ้าน» có nghĩa là gì?",
+          "options": [
+            "Tôi vẫn ở nhà.",
+            "Tôi tập thể dục mỗi ngày.",
+            "Chúng tôi học cùng nhau."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_50",
+      "level": 2,
+      "title": "Từng với เคย",
+      "formula": "เคย + V",
+      "explanation": "Diễn tả trải nghiệm đã từng có.",
+      "examples": [
+        {
+          "text": "ฉันเคยไปกรุงเทพฯ",
+          "reading": "chan khoei pai krungthep",
+          "meaning": "Tôi từng đi Bangkok."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «เคย + V» trong bài «Từng với เคย»?",
+          "options": [
+            "Diễn tả nhiều người cùng hoặc tương tác với nhau.",
+            "ใต้ chỉ vị trí phía dưới.",
+            "Diễn tả trải nghiệm đã từng có."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันเคยไปกรุงเทพฯ» có nghĩa là gì?",
+          "options": [
+            "Tôi từng đi Bangkok.",
+            "Anh ấy vẫn chưa đến.",
+            "Sắp đến rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_51",
+      "level": 2,
+      "title": "Chưa từng với ไม่เคย",
+      "formula": "ไม่เคย + V",
+      "explanation": "Phủ định trải nghiệm.",
+      "examples": [
+        {
+          "text": "ฉันไม่เคยไปญี่ปุ่น",
+          "reading": "chan mai khoei pai yipun",
+          "meaning": "Tôi chưa từng đi Nhật."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ไม่เคย + V» trong bài «Chưa từng với ไม่เคย»?",
+          "options": [
+            "Phủ định trải nghiệm.",
+            "Nêu hành động hoặc thời điểm xảy ra trước.",
+            "Đề xuất thử một hành động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ฉันไม่เคยไปญี่ปุ่น» có nghĩa là gì?",
+          "options": [
+            "Mở cửa giúp tôi với.",
+            "Tôi chưa từng đi Nhật.",
+            "Anh ấy trao giải cho học sinh."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_52",
+      "level": 2,
+      "title": "Vừa mới với เพิ่ง",
+      "formula": "เพิ่ง + V",
+      "explanation": "Nói sự kiện mới xảy ra gần đây.",
+      "examples": [
+        {
+          "text": "เขาเพิ่งกลับมา",
+          "reading": "khao phoeng klap ma",
+          "meaning": "Anh ấy vừa về."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «เพิ่ง + V» trong bài «Vừa mới với เพิ่ง»?",
+          "options": [
+            "ใน giới thiệu vị trí bên trong.",
+            "เป็น sau động từ biểu thị kỹ năng.",
+            "Nói sự kiện mới xảy ra gần đây."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «เขาเพิ่งกลับมา» có nghĩa là gì?",
+          "options": [
+            "Tôi đi cùng bạn.",
+            "Anh ấy vừa về.",
+            "Thử nếm xem."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_53",
+      "level": 2,
+      "title": "Sắp với ใกล้จะ",
+      "formula": "ใกล้จะ + V",
+      "explanation": "Diễn tả sự kiện sắp xảy ra.",
+      "examples": [
+        {
+          "text": "ใกล้จะถึงแล้ว",
+          "reading": "klai cha thueng laeo",
+          "meaning": "Sắp đến rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ใกล้จะ + V» trong bài «Sắp với ใกล้จะ»?",
+          "options": [
+            "Diễn tả không cần thiết.",
+            "Diễn tả sự kiện sắp xảy ra.",
+            "Chỉ tình trạng tiếp tục đến hiện tại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ใกล้จะถึงแล้ว» có nghĩa là gì?",
+          "options": [
+            "Hôm nay không đi được.",
+            "Sắp đến rồi.",
+            "Tôi từng đi Bangkok."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_54",
+      "level": 2,
+      "title": "Đang với อยู่ cuối câu",
+      "formula": "V + อยู่",
+      "explanation": "อยู่ sau động từ đánh dấu hành động tiếp diễn.",
+      "examples": [
+        {
+          "text": "ฉันอ่านหนังสืออยู่",
+          "reading": "chan an nangsue yu",
+          "meaning": "Tôi đang đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + อยู่» trong bài «Đang với อยู่ cuối câu»?",
+          "options": [
+            "ถึง chỉ đạt tới một địa điểm hoặc mốc.",
+            "อยู่ sau động từ đánh dấu hành động tiếp diễn.",
+            "Diễn tả khả năng chưa chắc chắn."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ฉันอ่านหนังสืออยู่» có nghĩa là gì?",
+          "options": [
+            "Tôi đang đọc sách.",
+            "Mở cửa giúp tôi với.",
+            "Rửa tay trước khi ăn."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_55",
+      "level": 2,
+      "title": "Biết làm với เป็น",
+      "formula": "V + เป็น",
+      "explanation": "เป็น sau động từ biểu thị kỹ năng.",
+      "examples": [
+        {
+          "text": "ฉันว่ายน้ำเป็น",
+          "reading": "chan wai nam pen",
+          "meaning": "Tôi biết bơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + เป็น» trong bài «Biết làm với เป็น»?",
+          "options": [
+            "เป็น sau động từ biểu thị kỹ năng.",
+            "ถึง chỉ đạt tới một địa điểm hoặc mốc.",
+            "โดย giới thiệu phương thức hoặc phương tiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ฉันว่ายน้ำเป็น» có nghĩa là gì?",
+          "options": [
+            "Anh ấy vừa về.",
+            "Tôi biết bơi.",
+            "Chúng tôi thường gặp nhau."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_56",
+      "level": 2,
+      "title": "Làm được với ได้",
+      "formula": "V + ได้",
+      "explanation": "ได้ sau động từ biểu thị khả năng hoặc điều kiện cho phép.",
+      "examples": [
+        {
+          "text": "ฉันพูดไทยได้",
+          "reading": "chan phut thai dai",
+          "meaning": "Tôi nói được tiếng Thái."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ได้» trong bài «Làm được với ได้»?",
+          "options": [
+            "บน chỉ vị trí phía trên bề mặt.",
+            "Diễn tả sự kiện sắp xảy ra.",
+            "ได้ sau động từ biểu thị khả năng hoặc điều kiện cho phép."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันพูดไทยได้» có nghĩa là gì?",
+          "options": [
+            "Sau khi ăn cơm, tôi đọc sách.",
+            "Tôi nói được tiếng Thái.",
+            "Tôi đi bằng tàu hỏa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_57",
+      "level": 2,
+      "title": "Không thể với ไม่ได้",
+      "formula": "V + ไม่ได้",
+      "explanation": "Phủ định khả năng hoặc sự cho phép.",
+      "examples": [
+        {
+          "text": "วันนี้ไปไม่ได้",
+          "reading": "wan ni pai mai dai",
+          "meaning": "Hôm nay không đi được."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + ไม่ได้» trong bài «Không thể với ไม่ได้»?",
+          "options": [
+            "Phủ định khả năng hoặc sự cho phép.",
+            "Phủ định trải nghiệm.",
+            "Giới thiệu sự kiện xảy ra trước hành động chính."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «วันนี้ไปไม่ได้» có nghĩa là gì?",
+          "options": [
+            "Bạn nên nghỉ ngơi.",
+            "Anh ấy trao giải cho học sinh.",
+            "Hôm nay không đi được."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_58",
+      "level": 2,
+      "title": "Có lẽ với อาจจะ",
+      "formula": "อาจจะ + V/Adj",
+      "explanation": "Diễn tả khả năng chưa chắc chắn.",
+      "examples": [
+        {
+          "text": "พรุ่งนี้อาจจะฝนตก",
+          "reading": "phrung ni at cha fon tok",
+          "meaning": "Ngày mai có thể mưa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «อาจจะ + V/Adj» trong bài «Có lẽ với อาจจะ»?",
+          "options": [
+            "Diễn tả khả năng chưa chắc chắn.",
+            "Đề xuất thử một hành động.",
+            "แก่ giới thiệu người nhận, thường trong văn phong trang trọng."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «พรุ่งนี้อาจจะฝนตก» có nghĩa là gì?",
+          "options": [
+            "Tôi chưa từng đi Nhật.",
+            "Ngày mai có thể mưa.",
+            "Tôi vẫn ở nhà."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_59",
+      "level": 2,
+      "title": "Nên với ควร",
+      "formula": "ควร + V",
+      "explanation": "Diễn tả lời khuyên.",
+      "examples": [
+        {
+          "text": "คุณควรพักผ่อน",
+          "reading": "khun khuan phakphon",
+          "meaning": "Bạn nên nghỉ ngơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ควร + V» trong bài «Nên với ควร»?",
+          "options": [
+            "บน chỉ vị trí phía trên bề mặt.",
+            "Diễn tả lời khuyên.",
+            "แก่ giới thiệu người nhận, thường trong văn phong trang trọng."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «คุณควรพักผ่อน» có nghĩa là gì?",
+          "options": [
+            "Chúng tôi về tới nhà rồi.",
+            "Bạn nên nghỉ ngơi.",
+            "Chúng tôi thường gặp nhau."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_60",
+      "level": 2,
+      "title": "Không cần với ไม่ต้อง",
+      "formula": "ไม่ต้อง + V",
+      "explanation": "Diễn tả không cần thiết.",
+      "examples": [
+        {
+          "text": "ไม่ต้องรอ",
+          "reading": "mai tong ro",
+          "meaning": "Không cần chờ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ไม่ต้อง + V» trong bài «Không cần với ไม่ต้อง»?",
+          "options": [
+            "กับ chỉ người cùng tham gia hoặc đối tác.",
+            "อยู่ sau động từ đánh dấu hành động tiếp diễn.",
+            "Diễn tả không cần thiết."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ไม่ต้องรอ» có nghĩa là gì?",
+          "options": [
+            "Tôi từng đi Bangkok.",
+            "Anh ấy cho tôi sách.",
+            "Không cần chờ."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_61",
+      "level": 2,
+      "title": "Thử với ลอง",
+      "formula": "ลอง + V",
+      "explanation": "Đề xuất thử một hành động.",
+      "examples": [
+        {
+          "text": "ลองชิมดู",
+          "reading": "long chim du",
+          "meaning": "Thử nếm xem."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ลอง + V» trong bài «Thử với ลอง»?",
+          "options": [
+            "Đề xuất thử một hành động.",
+            "Nêu hành động hoặc thời điểm xảy ra trước.",
+            "Chỉ tình trạng tiếp tục đến hiện tại."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ลองชิมดู» có nghĩa là gì?",
+          "options": [
+            "Ngày mai có thể mưa.",
+            "Thử nếm xem.",
+            "Tôi đi bằng tàu hỏa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_62",
+      "level": 2,
+      "title": "Nhờ với ช่วย",
+      "formula": "ช่วย + V + หน่อย",
+      "explanation": "ช่วย cùng หน่อย tạo lời nhờ lịch sự.",
+      "examples": [
+        {
+          "text": "ช่วยเปิดประตูหน่อย",
+          "reading": "chuai poet pratu noi",
+          "meaning": "Mở cửa giúp tôi với."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ช่วย + V + หน่อย» trong bài «Nhờ với ช่วย»?",
+          "options": [
+            "ช่วย cùng หน่อย tạo lời nhờ lịch sự.",
+            "Diễn tả mỗi thành viên hoặc mỗi thời điểm.",
+            "Phủ định khả năng hoặc sự cho phép."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ช่วยเปิดประตูหน่อย» có nghĩa là gì?",
+          "options": [
+            "Thử nếm xem.",
+            "Tôi đến từ Việt Nam.",
+            "Mở cửa giúp tôi với."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_63",
+      "level": 2,
+      "title": "Đối tượng nhận ให้",
+      "formula": "ให้ + người + vật",
+      "explanation": "ให้ diễn tả hành động đưa/cho ai vật gì.",
+      "examples": [
+        {
+          "text": "เขาให้หนังสือฉัน",
+          "reading": "khao hai nangsue chan",
+          "meaning": "Anh ấy cho tôi sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ให้ + người + vật» trong bài «Đối tượng nhận ให้»?",
+          "options": [
+            "Diễn tả lời khuyên.",
+            "ให้ diễn tả hành động đưa/cho ai vật gì.",
+            "Đề xuất thử một hành động."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «เขาให้หนังสือฉัน» có nghĩa là gì?",
+          "options": [
+            "Anh ấy cho tôi sách.",
+            "Không cần chờ.",
+            "Anh ấy trao giải cho học sinh."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_64",
+      "level": 2,
+      "title": "Cho người với แก่",
+      "formula": "V + vật + แก่ + người",
+      "explanation": "แก่ giới thiệu người nhận, thường trong văn phong trang trọng.",
+      "examples": [
+        {
+          "text": "เขามอบรางวัลแก่นักเรียน",
+          "reading": "khao mop rangwan kae nakrian",
+          "meaning": "Anh ấy trao giải cho học sinh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + vật + แก่ + người» trong bài «Cho người với แก่»?",
+          "options": [
+            "แก่ giới thiệu người nhận, thường trong văn phong trang trọng.",
+            "Diễn tả trải nghiệm đã từng có.",
+            "ช่วย cùng หน่อย tạo lời nhờ lịch sự."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «เขามอบรางวัลแก่นักเรียน» có nghĩa là gì?",
+          "options": [
+            "Tôi nói được tiếng Thái.",
+            "Anh ấy trao giải cho học sinh.",
+            "Thử nếm xem."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_65",
+      "level": 2,
+      "title": "Cùng với กับ",
+      "formula": "V + กับ + người",
+      "explanation": "กับ chỉ người cùng tham gia hoặc đối tác.",
+      "examples": [
+        {
+          "text": "ฉันไปกับเพื่อน",
+          "reading": "chan pai kap phuean",
+          "meaning": "Tôi đi cùng bạn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + กับ + người» trong bài «Cùng với กับ»?",
+          "options": [
+            "ใต้ chỉ vị trí phía dưới.",
+            "ช่วย cùng หน่อย tạo lời nhờ lịch sự.",
+            "กับ chỉ người cùng tham gia hoặc đối tác."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันไปกับเพื่อน» có nghĩa là gì?",
+          "options": [
+            "Tôi đi cùng bạn.",
+            "Tôi ăn cơm rồi.",
+            "Tôi nói được tiếng Thái."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_66",
+      "level": 2,
+      "title": "Từ với จาก",
+      "formula": "จาก + nơi",
+      "explanation": "จาก chỉ điểm xuất phát.",
+      "examples": [
+        {
+          "text": "ฉันมาจากเวียดนาม",
+          "reading": "chan ma chak wiatnam",
+          "meaning": "Tôi đến từ Việt Nam."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «จาก + nơi» trong bài «Từ với จาก»?",
+          "options": [
+            "Diễn tả thỉnh thoảng.",
+            "จาก chỉ điểm xuất phát.",
+            "Phủ định khả năng hoặc sự cho phép."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ฉันมาจากเวียดนาม» có nghĩa là gì?",
+          "options": [
+            "Tôi đến từ Việt Nam.",
+            "Chúng tôi thường gặp nhau.",
+            "Sau khi ăn cơm, tôi đọc sách."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_67",
+      "level": 2,
+      "title": "Đến với ถึง",
+      "formula": "ถึง + nơi/thời gian",
+      "explanation": "ถึง chỉ đạt tới một địa điểm hoặc mốc.",
+      "examples": [
+        {
+          "text": "เราถึงบ้านแล้ว",
+          "reading": "rao thueng ban laeo",
+          "meaning": "Chúng tôi về tới nhà rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ถึง + nơi/thời gian» trong bài «Đến với ถึง»?",
+          "options": [
+            "อยู่ sau động từ đánh dấu hành động tiếp diễn.",
+            "Diễn tả lời khuyên.",
+            "ถึง chỉ đạt tới một địa điểm hoặc mốc."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «เราถึงบ้านแล้ว» có nghĩa là gì?",
+          "options": [
+            "Mở cửa giúp tôi với.",
+            "Mèo ở dưới bàn.",
+            "Chúng tôi về tới nhà rồi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_68",
+      "level": 2,
+      "title": "Bằng với โดย",
+      "formula": "โดย + phương tiện",
+      "explanation": "โดย giới thiệu phương thức hoặc phương tiện.",
+      "examples": [
+        {
+          "text": "ฉันเดินทางโดยรถไฟ",
+          "reading": "chan doen thang doi rotfai",
+          "meaning": "Tôi đi bằng tàu hỏa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «โดย + phương tiện» trong bài «Bằng với โดย»?",
+          "options": [
+            "Chỉ giới hạn thời gian kết thúc.",
+            "โดย giới thiệu phương thức hoặc phương tiện.",
+            "Phủ định khả năng hoặc sự cho phép."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ฉันเดินทางโดยรถไฟ» có nghĩa là gì?",
+          "options": [
+            "Tôi đi bằng tàu hỏa.",
+            "Tôi chưa từng đi Nhật.",
+            "Chúng tôi về tới nhà rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_69",
+      "level": 2,
+      "title": "Ở trong ใน",
+      "formula": "ใน + N",
+      "explanation": "ใน giới thiệu vị trí bên trong.",
+      "examples": [
+        {
+          "text": "ของอยู่ในกล่อง",
+          "reading": "khong yu nai klong",
+          "meaning": "Đồ ở trong hộp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ใน + N» trong bài «Ở trong ใน»?",
+          "options": [
+            "ใน giới thiệu vị trí bên trong.",
+            "กับ chỉ người cùng tham gia hoặc đối tác.",
+            "Diễn tả mỗi thành viên hoặc mỗi thời điểm."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ของอยู่ในกล่อง» có nghĩa là gì?",
+          "options": [
+            "Đồ ở trong hộp.",
+            "Tôi tập thể dục mỗi ngày.",
+            "Sau khi ăn cơm, tôi đọc sách."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_70",
+      "level": 2,
+      "title": "Ở trên บน",
+      "formula": "บน + N",
+      "explanation": "บน chỉ vị trí phía trên bề mặt.",
+      "examples": [
+        {
+          "text": "หนังสืออยู่บนโต๊ะ",
+          "reading": "nangsue yu bon to",
+          "meaning": "Sách ở trên bàn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «บน + N» trong bài «Ở trên บน»?",
+          "options": [
+            "Phủ định trải nghiệm.",
+            "Nói sự kiện mới xảy ra gần đây.",
+            "บน chỉ vị trí phía trên bề mặt."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «หนังสืออยู่บนโต๊ะ» có nghĩa là gì?",
+          "options": [
+            "Tôi từng đi Bangkok.",
+            "Sách ở trên bàn.",
+            "Tôi tập thể dục mỗi ngày."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_71",
+      "level": 2,
+      "title": "Ở dưới ใต้",
+      "formula": "ใต้ + N",
+      "explanation": "ใต้ chỉ vị trí phía dưới.",
+      "examples": [
+        {
+          "text": "แมวอยู่ใต้โต๊ะ",
+          "reading": "maeo yu tai to",
+          "meaning": "Mèo ở dưới bàn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ใต้ + N» trong bài «Ở dưới ใต้»?",
+          "options": [
+            "ใต้ chỉ vị trí phía dưới.",
+            "Diễn tả không cần thiết.",
+            "จาก chỉ điểm xuất phát."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «แมวอยู่ใต้โต๊ะ» có nghĩa là gì?",
+          "options": [
+            "Mèo ở dưới bàn.",
+            "Tôi đi bằng tàu hỏa.",
+            "Tôi đi cùng bạn."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_72",
+      "level": 2,
+      "title": "Trước khi ก่อน",
+      "formula": "ก่อน + V",
+      "explanation": "Nêu hành động hoặc thời điểm xảy ra trước.",
+      "examples": [
+        {
+          "text": "ล้างมือก่อนกินข้าว",
+          "reading": "lang mue kon kin khao",
+          "meaning": "Rửa tay trước khi ăn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ก่อน + V» trong bài «Trước khi ก่อน»?",
+          "options": [
+            "ให้ diễn tả hành động đưa/cho ai vật gì.",
+            "Nói sự kiện mới xảy ra gần đây.",
+            "Nêu hành động hoặc thời điểm xảy ra trước."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ล้างมือก่อนกินข้าว» có nghĩa là gì?",
+          "options": [
+            "Sách ở trên bàn.",
+            "Rửa tay trước khi ăn.",
+            "Anh ấy cho tôi sách."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_73",
+      "level": 2,
+      "title": "Sau khi หลังจาก",
+      "formula": "หลังจาก + mệnh đề",
+      "explanation": "Giới thiệu sự kiện xảy ra trước hành động chính.",
+      "examples": [
+        {
+          "text": "หลังจากกินข้าว ฉันอ่านหนังสือ",
+          "reading": "lang chak kin khao chan an nangsue",
+          "meaning": "Sau khi ăn cơm, tôi đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «หลังจาก + mệnh đề» trong bài «Sau khi หลังจาก»?",
+          "options": [
+            "Diễn tả nhiều người cùng hoặc tương tác với nhau.",
+            "เป็น sau động từ biểu thị kỹ năng.",
+            "Giới thiệu sự kiện xảy ra trước hành động chính."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «หลังจากกินข้าว ฉันอ่านหนังสือ» có nghĩa là gì?",
+          "options": [
+            "Sau khi ăn cơm, tôi đọc sách.",
+            "Chúng tôi về tới nhà rồi.",
+            "Anh ấy vừa về."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_74",
+      "level": 2,
+      "title": "Đến khi จนถึง",
+      "formula": "จนถึง + thời gian",
+      "explanation": "Chỉ giới hạn thời gian kết thúc.",
+      "examples": [
+        {
+          "text": "ทำงานจนถึงหกโมง",
+          "reading": "tham ngan chon thueng hok mong",
+          "meaning": "Làm việc đến sáu giờ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «จนถึง + thời gian» trong bài «Đến khi จนถึง»?",
+          "options": [
+            "Chỉ tình trạng tiếp tục đến hiện tại.",
+            "Chỉ giới hạn thời gian kết thúc.",
+            "Phủ định trải nghiệm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ทำงานจนถึงหกโมง» có nghĩa là gì?",
+          "options": [
+            "Thử nếm xem.",
+            "Tôi vẫn ở nhà.",
+            "Làm việc đến sáu giờ."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_75",
+      "level": 2,
+      "title": "Mỗi với ทุก",
+      "formula": "ทุก + N",
+      "explanation": "Diễn tả mỗi thành viên hoặc mỗi thời điểm.",
+      "examples": [
+        {
+          "text": "ฉันออกกำลังกายทุกวัน",
+          "reading": "chan ok kamlangkai thuk wan",
+          "meaning": "Tôi tập thể dục mỗi ngày."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ทุก + N» trong bài «Mỗi với ทุก»?",
+          "options": [
+            "บน chỉ vị trí phía trên bề mặt.",
+            "Diễn tả mỗi thành viên hoặc mỗi thời điểm.",
+            "Phủ định trải nghiệm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ฉันออกกำลังกายทุกวัน» có nghĩa là gì?",
+          "options": [
+            "Tôi tập thể dục mỗi ngày.",
+            "Tôi đến từ Việt Nam.",
+            "Hôm nay không đi được."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_76",
+      "level": 2,
+      "title": "Đôi khi บางครั้ง",
+      "formula": "บางครั้ง + S + V",
+      "explanation": "Diễn tả thỉnh thoảng.",
+      "examples": [
+        {
+          "text": "บางครั้งฉันไปตลาด",
+          "reading": "bang khrang chan pai talat",
+          "meaning": "Đôi khi tôi đi chợ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «บางครั้ง + S + V» trong bài «Đôi khi บางครั้ง»?",
+          "options": [
+            "ให้ diễn tả hành động đưa/cho ai vật gì.",
+            "เป็น sau động từ biểu thị kỹ năng.",
+            "Diễn tả thỉnh thoảng."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «บางครั้งฉันไปตลาด» có nghĩa là gì?",
+          "options": [
+            "Chúng tôi về tới nhà rồi.",
+            "Tôi nói được tiếng Thái.",
+            "Đôi khi tôi đi chợ."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_77",
+      "level": 2,
+      "title": "Thường xuyên บ่อย ๆ",
+      "formula": "V + บ่อย ๆ",
+      "explanation": "Diễn tả hành động lặp lại thường xuyên.",
+      "examples": [
+        {
+          "text": "เราเจอกันบ่อย ๆ",
+          "reading": "rao choe kan boi boi",
+          "meaning": "Chúng tôi thường gặp nhau."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + บ่อย ๆ» trong bài «Thường xuyên บ่อย ๆ»?",
+          "options": [
+            "Diễn tả mỗi thành viên hoặc mỗi thời điểm.",
+            "Diễn tả hành động lặp lại thường xuyên.",
+            "Chỉ tình trạng tiếp tục đến hiện tại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «เราเจอกันบ่อย ๆ» có nghĩa là gì?",
+          "options": [
+            "Mở cửa giúp tôi với.",
+            "Chúng tôi thường gặp nhau.",
+            "Tôi đang đọc sách."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_78",
+      "level": 2,
+      "title": "Cùng nhau กัน",
+      "formula": "V + กัน",
+      "explanation": "Diễn tả nhiều người cùng hoặc tương tác với nhau.",
+      "examples": [
+        {
+          "text": "เราเรียนด้วยกัน",
+          "reading": "rao rian duai kan",
+          "meaning": "Chúng tôi học cùng nhau."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + กัน» trong bài «Cùng nhau กัน»?",
+          "options": [
+            "Diễn tả nhiều người cùng hoặc tương tác với nhau.",
+            "ใต้ chỉ vị trí phía dưới.",
+            "Diễn tả không cần thiết."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «เราเรียนด้วยกัน» có nghĩa là gì?",
+          "options": [
+            "Mèo ở dưới bàn.",
+            "Chúng tôi về tới nhà rồi.",
+            "Chúng tôi học cùng nhau."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_79",
+      "level": 3,
+      "title": "So sánh nhất ที่สุด",
+      "formula": "Adj + ที่สุด",
+      "explanation": "Chỉ mức độ cao nhất trong phạm vi.",
+      "examples": [
+        {
+          "text": "เขาสูงที่สุดในห้อง",
+          "reading": "khao sung thi sut nai hong",
+          "meaning": "Anh ấy cao nhất phòng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + ที่สุด» trong bài «So sánh nhất ที่สุด»?",
+          "options": [
+            "ที่ nối danh từ với mệnh đề mô tả.",
+            "Diễn tả nhượng bộ.",
+            "Chỉ mức độ cao nhất trong phạm vi."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «เขาสูงที่สุดในห้อง» có nghĩa là gì?",
+          "options": [
+            "Tin này làm tôi vui.",
+            "Hạnh phúc quan trọng.",
+            "Anh ấy cao nhất phòng."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_80",
+      "level": 3,
+      "title": "Ngang bằng เท่ากับ",
+      "formula": "A + เท่ากับ + B",
+      "explanation": "Chỉ hai lượng bằng nhau.",
+      "examples": [
+        {
+          "text": "ราคานี้เท่ากับราคานั้น",
+          "reading": "rakha ni thao kap rakha nan",
+          "meaning": "Giá này bằng giá kia."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + เท่ากับ + B» trong bài «Ngang bằng เท่ากับ»?",
+          "options": [
+            "Diễn tả sự tăng hoặc cải thiện về mức độ.",
+            "Giới thiệu mục đích.",
+            "Chỉ hai lượng bằng nhau."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ราคานี้เท่ากับราคานั้น» có nghĩa là gì?",
+          "options": [
+            "Giá này bằng giá kia.",
+            "Thầy bảo học sinh đọc sách.",
+            "Anh ấy nói sẽ đến."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_81",
+      "level": 3,
+      "title": "Càng…càng ยิ่ง…ยิ่ง",
+      "formula": "ยิ่ง + V ยิ่ง + Adj",
+      "explanation": "Diễn tả hai yếu tố tăng cùng nhau.",
+      "examples": [
+        {
+          "text": "ยิ่งเรียนยิ่งสนุก",
+          "reading": "ying rian ying sanuk",
+          "meaning": "Càng học càng vui."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ยิ่ง + V ยิ่ง + Adj» trong bài «Càng…càng ยิ่ง…ยิ่ง»?",
+          "options": [
+            "Chỉ mức độ cao nhất trong phạm vi.",
+            "Bao hàm đồng thời hai yếu tố.",
+            "Diễn tả hai yếu tố tăng cùng nhau."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ยิ่งเรียนยิ่งสนุก» có nghĩa là gì?",
+          "options": [
+            "Anh ấy được nhận giải thưởng.",
+            "Hạnh phúc quan trọng.",
+            "Càng học càng vui."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_82",
+      "level": 3,
+      "title": "Dần dần ขึ้น",
+      "formula": "Adj + ขึ้น",
+      "explanation": "Diễn tả sự tăng hoặc cải thiện về mức độ.",
+      "examples": [
+        {
+          "text": "อากาศดีขึ้น",
+          "reading": "akat di khuen",
+          "meaning": "Thời tiết tốt lên."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + ขึ้น» trong bài «Dần dần ขึ้น»?",
+          "options": [
+            "Diễn tả hai yếu tố tăng cùng nhau.",
+            "Diễn tả sự tăng hoặc cải thiện về mức độ.",
+            "Bổ sung đặc điểm thứ hai."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «อากาศดีขึ้น» có nghĩa là gì?",
+          "options": [
+            "Thời tiết tốt lên.",
+            "Trời mưa, vì vậy chúng tôi ở nhà.",
+            "Đi nhanh, nếu không sẽ muộn."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_83",
+      "level": 3,
+      "title": "Giảm xuống ลง",
+      "formula": "Adj + ลง",
+      "explanation": "Diễn tả thay đổi theo hướng giảm.",
+      "examples": [
+        {
+          "text": "ราคาถูกลง",
+          "reading": "rakha thuk long",
+          "meaning": "Giá rẻ hơn trước."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + ลง» trong bài «Giảm xuống ลง»?",
+          "options": [
+            "Diễn tả sự việc gần xảy ra nhưng chưa thực sự xảy ra.",
+            "Biến tính chất hoặc trạng thái thành danh từ trừu tượng.",
+            "Diễn tả thay đổi theo hướng giảm."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ราคาถูกลง» có nghĩa là gì?",
+          "options": [
+            "Mặc dù trời mưa, chúng tôi vẫn đi.",
+            "Trời mưa, vì vậy chúng tôi ở nhà.",
+            "Giá rẻ hơn trước."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_84",
+      "level": 3,
+      "title": "Mệnh đề bổ nghĩa ที่",
+      "formula": "N + ที่ + mệnh đề",
+      "explanation": "ที่ nối danh từ với mệnh đề mô tả.",
+      "examples": [
+        {
+          "text": "คนที่ยืนอยู่ตรงนั้นคือพ่อ",
+          "reading": "khon thi yuen yu trong nan khue pho",
+          "meaning": "Người đứng đằng kia là bố."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + ที่ + mệnh đề» trong bài «Mệnh đề bổ nghĩa ที่»?",
+          "options": [
+            "ที่ nối danh từ với mệnh đề mô tả.",
+            "Nêu ngoại lệ đối với điều đã nói.",
+            "Nêu tác động khiến trạng thái thay đổi."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «คนที่ยืนอยู่ตรงนั้นคือพ่อ» có nghĩa là gì?",
+          "options": [
+            "Giá này bằng giá kia.",
+            "Tin này làm tôi vui.",
+            "Người đứng đằng kia là bố."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_85",
+      "level": 3,
+      "title": "Danh từ hóa การ",
+      "formula": "การ + V",
+      "explanation": "Biến hành động thành khái niệm danh từ.",
+      "examples": [
+        {
+          "text": "การอ่านมีประโยชน์",
+          "reading": "kan an mi prayot",
+          "meaning": "Việc đọc có ích."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «การ + V» trong bài «Danh từ hóa การ»?",
+          "options": [
+            "Chỉ hai lượng bằng nhau.",
+            "Diễn tả nhận được một điều hoặc tác động, thường trung tính/tích cực.",
+            "Biến hành động thành khái niệm danh từ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «การอ่านมีประโยชน์» có nghĩa là gì?",
+          "options": [
+            "Mặc dù trời mưa, chúng tôi vẫn đi.",
+            "Việc đọc có ích.",
+            "Đi nhanh, nếu không sẽ muộn."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_86",
+      "level": 3,
+      "title": "Danh từ hóa ความ",
+      "formula": "ความ + Adj/trạng thái",
+      "explanation": "Biến tính chất hoặc trạng thái thành danh từ trừu tượng.",
+      "examples": [
+        {
+          "text": "ความสุขสำคัญ",
+          "reading": "khwam suk samkhan",
+          "meaning": "Hạnh phúc quan trọng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ความ + Adj/trạng thái» trong bài «Danh từ hóa ความ»?",
+          "options": [
+            "Biến tính chất hoặc trạng thái thành danh từ trừu tượng.",
+            "ว่า giới thiệu nội dung lời nói gián tiếp.",
+            "Nêu hậu quả nếu không làm điều trước."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ความสุขสำคัญ» có nghĩa là gì?",
+          "options": [
+            "Anh ấy mệt nhưng vẫn làm việc.",
+            "Hạnh phúc quan trọng.",
+            "Tin này làm tôi vui."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_87",
+      "level": 3,
+      "title": "Bị động với ถูก",
+      "formula": "S + ถูก + V",
+      "explanation": "ถูก thường dùng khi chủ ngữ chịu hành động, nhất là bất lợi.",
+      "examples": [
+        {
+          "text": "รถถูกขโมย",
+          "reading": "rot thuk khamoi",
+          "meaning": "Xe bị trộm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + ถูก + V» trong bài «Bị động với ถูก»?",
+          "options": [
+            "Diễn tả sự việc gần xảy ra nhưng chưa thực sự xảy ra.",
+            "ถูก thường dùng khi chủ ngữ chịu hành động, nhất là bất lợi.",
+            "Biến hành động thành khái niệm danh từ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «รถถูกขโมย» có nghĩa là gì?",
+          "options": [
+            "Càng học càng vui.",
+            "Mặc dù trời mưa, chúng tôi vẫn đi.",
+            "Xe bị trộm."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_88",
+      "level": 3,
+      "title": "Bị động với ได้รับ",
+      "formula": "ได้รับ + N",
+      "explanation": "Diễn tả nhận được một điều hoặc tác động, thường trung tính/tích cực.",
+      "examples": [
+        {
+          "text": "เขาได้รับรางวัล",
+          "reading": "khao dai rap rangwan",
+          "meaning": "Anh ấy được nhận giải thưởng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ได้รับ + N» trong bài «Bị động với ได้รับ»?",
+          "options": [
+            "Chỉ mức độ cao nhất trong phạm vi.",
+            "Diễn tả nhận được một điều hoặc tác động, thường trung tính/tích cực.",
+            "Giới thiệu mục đích."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «เขาได้รับรางวัล» có nghĩa là gì?",
+          "options": [
+            "Tôi suýt ngã.",
+            "Giá này bằng giá kia.",
+            "Anh ấy được nhận giải thưởng."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_89",
+      "level": 3,
+      "title": "Khiến với ทำให้",
+      "formula": "Nguyên nhân + ทำให้ + S + V/Adj",
+      "explanation": "Nêu tác động khiến trạng thái thay đổi.",
+      "examples": [
+        {
+          "text": "ข่าวนี้ทำให้ฉันดีใจ",
+          "reading": "khao ni thamhai chan dichai",
+          "meaning": "Tin này làm tôi vui."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Nguyên nhân + ทำให้ + S + V/Adj» trong bài «Khiến với ทำให้»?",
+          "options": [
+            "Giới thiệu kết quả hợp lý của sự việc trước.",
+            "Nêu tác động khiến trạng thái thay đổi.",
+            "Chỉ mức độ cao nhất trong phạm vi."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «ข่าวนี้ทำให้ฉันดีใจ» có nghĩa là gì?",
+          "options": [
+            "Việc đọc có ích.",
+            "Tôi sẽ đi trừ khi trời mưa.",
+            "Tin này làm tôi vui."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_90",
+      "level": 3,
+      "title": "Bảo làm với ให้",
+      "formula": "S + ให้ + người + V",
+      "explanation": "Diễn tả yêu cầu hoặc cho người khác thực hiện.",
+      "examples": [
+        {
+          "text": "ครูให้นักเรียนอ่านหนังสือ",
+          "reading": "khru hai nakrian an nangsue",
+          "meaning": "Thầy bảo học sinh đọc sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + ให้ + người + V» trong bài «Bảo làm với ให้»?",
+          "options": [
+            "Diễn tả sự tăng hoặc cải thiện về mức độ.",
+            "Giới thiệu mục đích.",
+            "Diễn tả yêu cầu hoặc cho người khác thực hiện."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ครูให้นักเรียนอ่านหนังสือ» có nghĩa là gì?",
+          "options": [
+            "Anh ấy không chỉ chăm chỉ mà còn tốt bụng.",
+            "Tôi suýt ngã.",
+            "Thầy bảo học sinh đọc sách."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_91",
+      "level": 3,
+      "title": "Mục đích เพื่อ",
+      "formula": "เพื่อ + V/N",
+      "explanation": "Giới thiệu mục đích.",
+      "examples": [
+        {
+          "text": "ฉันเรียนเพื่อหางาน",
+          "reading": "chan rian phuea ha ngan",
+          "meaning": "Tôi học để tìm việc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «เพื่อ + V/N» trong bài «Mục đích เพื่อ»?",
+          "options": [
+            "Giới thiệu mục đích.",
+            "Diễn tả yêu cầu hoặc cho người khác thực hiện.",
+            "Chỉ hai lượng bằng nhau."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ฉันเรียนเพื่อหางาน» có nghĩa là gì?",
+          "options": [
+            "Tôi học để tìm việc.",
+            "Giá này bằng giá kia.",
+            "Người đứng đằng kia là bố."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_92",
+      "level": 3,
+      "title": "Mặc dù ถึงแม้ว่า",
+      "formula": "ถึงแม้ว่า + mệnh đề + แต่ + mệnh đề",
+      "explanation": "Diễn tả nhượng bộ.",
+      "examples": [
+        {
+          "text": "ถึงแม้ว่าฝนตก แต่เราก็ไป",
+          "reading": "thueng mae wa fon tok tae rao ko pai",
+          "meaning": "Mặc dù trời mưa, chúng tôi vẫn đi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ถึงแม้ว่า + mệnh đề + แต่ + mệnh đề» trong bài «Mặc dù ถึงแม้ว่า»?",
+          "options": [
+            "Diễn tả nhượng bộ.",
+            "Diễn tả sự tăng hoặc cải thiện về mức độ.",
+            "Bổ sung đặc điểm thứ hai."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «ถึงแม้ว่าฝนตก แต่เราก็ไป» có nghĩa là gì?",
+          "options": [
+            "Càng học càng vui.",
+            "Tôi suýt ngã.",
+            "Mặc dù trời mưa, chúng tôi vẫn đi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_93",
+      "level": 3,
+      "title": "Tuy nhiên แต่",
+      "formula": "A + แต่ + B",
+      "explanation": "Nối hai ý tương phản.",
+      "examples": [
+        {
+          "text": "เขาเหนื่อยแต่ยังทำงาน",
+          "reading": "khao nueai tae yang tham ngan",
+          "meaning": "Anh ấy mệt nhưng vẫn làm việc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + แต่ + B» trong bài «Tuy nhiên แต่»?",
+          "options": [
+            "Chỉ mức độ cao nhất trong phạm vi.",
+            "Bao hàm đồng thời hai yếu tố.",
+            "Nối hai ý tương phản."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «เขาเหนื่อยแต่ยังทำงาน» có nghĩa là gì?",
+          "options": [
+            "Tôi học để tìm việc.",
+            "Trời mưa, vì vậy chúng tôi ở nhà.",
+            "Anh ấy mệt nhưng vẫn làm việc."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_94",
+      "level": 3,
+      "title": "Kết quả ดังนั้น",
+      "formula": "A ดังนั้น B",
+      "explanation": "Giới thiệu kết quả hợp lý của sự việc trước.",
+      "examples": [
+        {
+          "text": "ฝนตก ดังนั้นเราจึงอยู่บ้าน",
+          "reading": "fon tok dangnan rao chueng yu ban",
+          "meaning": "Trời mưa, vì vậy chúng tôi ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A ดังนั้น B» trong bài «Kết quả ดังนั้น»?",
+          "options": [
+            "Nêu tác động khiến trạng thái thay đổi.",
+            "Giới thiệu mục đích.",
+            "Giới thiệu kết quả hợp lý của sự việc trước."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฝนตก ดังนั้นเราจึงอยู่บ้าน» có nghĩa là gì?",
+          "options": [
+            "Thầy bảo học sinh đọc sách.",
+            "Tôi học để tìm việc.",
+            "Trời mưa, vì vậy chúng tôi ở nhà."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "th_95",
+      "level": 3,
+      "title": "Nếu không มิฉะนั้น",
+      "formula": "A มิฉะนั้น B",
+      "explanation": "Nêu hậu quả nếu không làm điều trước.",
+      "examples": [
+        {
+          "text": "รีบไป มิฉะนั้นจะสาย",
+          "reading": "rip pai michanan cha sai",
+          "meaning": "Đi nhanh, nếu không sẽ muộn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A มิฉะนั้น B» trong bài «Nếu không มิฉะนั้น»?",
+          "options": [
+            "Giới thiệu mục đích.",
+            "ที่ nối danh từ với mệnh đề mô tả.",
+            "Nêu hậu quả nếu không làm điều trước."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «รีบไป มิฉะนั้นจะสาย» có nghĩa là gì?",
+          "options": [
+            "Đi nhanh, nếu không sẽ muộn.",
+            "Việc đọc có ích.",
+            "Càng học càng vui."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_96",
+      "level": 3,
+      "title": "Trừ khi เว้นแต่",
+      "formula": "A เว้นแต่ B",
+      "explanation": "Nêu ngoại lệ đối với điều đã nói.",
+      "examples": [
+        {
+          "text": "ฉันจะไป เว้นแต่ฝนตก",
+          "reading": "chan cha pai wen tae fon tok",
+          "meaning": "Tôi sẽ đi trừ khi trời mưa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A เว้นแต่ B» trong bài «Trừ khi เว้นแต่»?",
+          "options": [
+            "ที่ nối danh từ với mệnh đề mô tả.",
+            "ถูก thường dùng khi chủ ngữ chịu hành động, nhất là bất lợi.",
+            "Nêu ngoại lệ đối với điều đã nói."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันจะไป เว้นแต่ฝนตก» có nghĩa là gì?",
+          "options": [
+            "Tôi sẽ đi trừ khi trời mưa.",
+            "Thầy bảo học sinh đọc sách.",
+            "Trời mưa, vì vậy chúng tôi ở nhà."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_97",
+      "level": 3,
+      "title": "Không những ไม่เพียงแต่",
+      "formula": "ไม่เพียงแต่ A แต่ยัง B",
+      "explanation": "Bổ sung đặc điểm thứ hai.",
+      "examples": [
+        {
+          "text": "เขาไม่เพียงแต่ขยัน แต่ยังใจดี",
+          "reading": "khao mai phiang tae khayan tae yang chai di",
+          "meaning": "Anh ấy không chỉ chăm chỉ mà còn tốt bụng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ไม่เพียงแต่ A แต่ยัง B» trong bài «Không những ไม่เพียงแต่»?",
+          "options": [
+            "Nêu tác động khiến trạng thái thay đổi.",
+            "Chỉ mức độ cao nhất trong phạm vi.",
+            "Bổ sung đặc điểm thứ hai."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «เขาไม่เพียงแต่ขยัน แต่ยังใจดี» có nghĩa là gì?",
+          "options": [
+            "Anh ấy không chỉ chăm chỉ mà còn tốt bụng.",
+            "Anh ấy mệt nhưng vẫn làm việc.",
+            "Càng học càng vui."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_98",
+      "level": 3,
+      "title": "Vừa…vừa ทั้ง…และ",
+      "formula": "ทั้ง + A + และ + B",
+      "explanation": "Bao hàm đồng thời hai yếu tố.",
+      "examples": [
+        {
+          "text": "เธอทั้งสวยและใจดี",
+          "reading": "thoe thang suai lae chai di",
+          "meaning": "Cô ấy vừa đẹp vừa tốt bụng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «ทั้ง + A + และ + B» trong bài «Vừa…vừa ทั้ง…และ»?",
+          "options": [
+            "Chỉ mức độ cao nhất trong phạm vi.",
+            "Diễn tả nhận được một điều hoặc tác động, thường trung tính/tích cực.",
+            "Bao hàm đồng thời hai yếu tố."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «เธอทั้งสวยและใจดี» có nghĩa là gì?",
+          "options": [
+            "Anh ấy không chỉ chăm chỉ mà còn tốt bụng.",
+            "Cô ấy vừa đẹp vừa tốt bụng.",
+            "Anh ấy mệt nhưng vẫn làm việc."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "th_99",
+      "level": 3,
+      "title": "Lời kể với ว่า",
+      "formula": "พูด/บอก + ว่า + mệnh đề",
+      "explanation": "ว่า giới thiệu nội dung lời nói gián tiếp.",
+      "examples": [
+        {
+          "text": "เขาบอกว่าจะมา",
+          "reading": "khao bok wa cha ma",
+          "meaning": "Anh ấy nói sẽ đến."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «พูด/บอก + ว่า + mệnh đề» trong bài «Lời kể với ว่า»?",
+          "options": [
+            "Nối hai ý tương phản.",
+            "Diễn tả sự tăng hoặc cải thiện về mức độ.",
+            "ว่า giới thiệu nội dung lời nói gián tiếp."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «เขาบอกว่าจะมา» có nghĩa là gì?",
+          "options": [
+            "Anh ấy nói sẽ đến.",
+            "Xe bị trộm.",
+            "Giá rẻ hơn trước."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "th_100",
+      "level": 3,
+      "title": "Suýt với เกือบ",
+      "formula": "เกือบ + V",
+      "explanation": "Diễn tả sự việc gần xảy ra nhưng chưa thực sự xảy ra.",
+      "examples": [
+        {
+          "text": "ฉันเกือบล้ม",
+          "reading": "chan kueap lom",
+          "meaning": "Tôi suýt ngã."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «เกือบ + V» trong bài «Suýt với เกือบ»?",
+          "options": [
+            "Nêu tác động khiến trạng thái thay đổi.",
+            "Diễn tả hai yếu tố tăng cùng nhau.",
+            "Diễn tả sự việc gần xảy ra nhưng chưa thực sự xảy ra."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «ฉันเกือบล้ม» có nghĩa là gì?",
+          "options": [
+            "Trời mưa, vì vậy chúng tôi ở nhà.",
+            "Tôi suýt ngã.",
+            "Tôi sẽ đi trừ khi trời mưa."
+          ],
+          "answer": 1
         }
       ]
     }

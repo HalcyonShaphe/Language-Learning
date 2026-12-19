@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "grammar_zh",
   "language": "zh",
-  "version": 1,
+  "version": 2,
   "lessons": [
     {
       "id": "zh_01",
@@ -226,6 +226,3100 @@
             "所以"
           ],
           "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_10",
+      "level": 1,
+      "title": "Động từ 是",
+      "formula": "A + 是 + B",
+      "explanation": "Dùng 是 để xác định danh tính hoặc loại sự vật.",
+      "examples": [
+        {
+          "text": "我是老师。",
+          "reading": "Wǒ shì lǎoshī.",
+          "meaning": "Tôi là giáo viên."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + 是 + B» trong bài «Động từ 是»?",
+          "options": [
+            "Đặt 请 trước động từ để mời hoặc yêu cầu lịch sự.",
+            "Dùng 多大 để hỏi tuổi.",
+            "Dùng 是 để xác định danh tính hoặc loại sự vật."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我是老师。» có nghĩa là gì?",
+          "options": [
+            "Tôi là giáo viên.",
+            "Ở đây có bao nhiêu người?",
+            "Ở đây được phép chụp ảnh."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_11",
+      "level": 1,
+      "title": "Có với 有",
+      "formula": "S + 有 + N",
+      "explanation": "Dùng 有 để nói sở hữu hoặc tồn tại.",
+      "examples": [
+        {
+          "text": "他有一辆车。",
+          "reading": "Tā yǒu yí liàng chē.",
+          "meaning": "Anh ấy có một chiếc xe."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 有 + N» trong bài «Có với 有»?",
+          "options": [
+            "哪儿 dùng để hỏi vị trí.",
+            "Dùng 有 để nói sở hữu hoặc tồn tại.",
+            "Dùng 还是 trong câu hỏi lựa chọn."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «他有一辆车。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy có một chiếc xe.",
+            "Tôi hơi mệt.",
+            "Bạn có thể đến không?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_12",
+      "level": 1,
+      "title": "Phủ định 没有",
+      "formula": "S + 没有 + N",
+      "explanation": "Phủ định sự sở hữu hoặc tồn tại của 有.",
+      "examples": [
+        {
+          "text": "我没有钱。",
+          "reading": "Wǒ méiyǒu qián.",
+          "meaning": "Tôi không có tiền."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 没有 + N» trong bài «Phủ định 没有»?",
+          "options": [
+            "Dùng 别 để yêu cầu đừng làm gì.",
+            "Phủ định sự sở hữu hoặc tồn tại của 有.",
+            "什么 thay thế sự vật chưa biết, giữ vị trí tân ngữ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我没有钱。» có nghĩa là gì?",
+          "options": [
+            "Người này là anh trai tôi.",
+            "Hôm nay không lạnh.",
+            "Tôi không có tiền."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_13",
+      "level": 1,
+      "title": "Nơi chốn với 在",
+      "formula": "S + 在 + địa điểm",
+      "explanation": "Dùng 在 để nói vị trí.",
+      "examples": [
+        {
+          "text": "她在家。",
+          "reading": "Tā zài jiā.",
+          "meaning": "Cô ấy ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 在 + địa điểm» trong bài «Nơi chốn với 在»?",
+          "options": [
+            "这 chỉ vật hoặc người ở gần.",
+            "可以 diễn tả sự cho phép.",
+            "Dùng 在 để nói vị trí."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «她在家。» có nghĩa là gì?",
+          "options": [
+            "Trời nóng.",
+            "Người này là anh trai tôi.",
+            "Cô ấy ở nhà."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_14",
+      "level": 1,
+      "title": "Tính từ làm vị ngữ",
+      "formula": "S + 很 + Adj",
+      "explanation": "Trong câu trung tính, 很 thường nối chủ ngữ với tính từ mà không nhất thiết nhấn mạnh rất.",
+      "examples": [
+        {
+          "text": "天气很热。",
+          "reading": "Tiānqì hěn rè.",
+          "meaning": "Trời nóng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 很 + Adj» trong bài «Tính từ làm vị ngữ»?",
+          "options": [
+            "Thường diễn tả mức độ nhẹ, nhất là điều không mong muốn.",
+            "Trong câu trung tính, 很 thường nối chủ ngữ với tính từ mà không nhất thiết nhấn mạnh rất.",
+            "哪 hỏi cụ thể vật nào trong các lựa chọn."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «天气很热。» có nghĩa là gì?",
+          "options": [
+            "Tôi không có tiền.",
+            "Đắt quá!",
+            "Trời nóng."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_15",
+      "level": 1,
+      "title": "Phủ định tính từ",
+      "formula": "不 + Adj",
+      "explanation": "Đặt 不 trước tính từ để phủ định trạng thái.",
+      "examples": [
+        {
+          "text": "今天不冷。",
+          "reading": "Jīntiān bù lěng.",
+          "meaning": "Hôm nay không lạnh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «不 + Adj» trong bài «Phủ định tính từ»?",
+          "options": [
+            "Dùng 是 để xác định danh tính hoặc loại sự vật.",
+            "Phủ định sự sở hữu hoặc tồn tại của 有.",
+            "Đặt 不 trước tính từ để phủ định trạng thái."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «今天不冷。» có nghĩa là gì?",
+          "options": [
+            "Cuốn sách kia rất đắt.",
+            "Hôm nay không lạnh.",
+            "Tôi không có tiền."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_16",
+      "level": 1,
+      "title": "Đại từ số nhiều",
+      "formula": "Đại từ + 们",
+      "explanation": "Thêm 们 vào đại từ chỉ người để tạo số nhiều.",
+      "examples": [
+        {
+          "text": "我们是朋友。",
+          "reading": "Wǒmen shì péngyou.",
+          "meaning": "Chúng tôi là bạn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Đại từ + 们» trong bài «Đại từ số nhiều»?",
+          "options": [
+            "Trong câu trung tính, 很 thường nối chủ ngữ với tính từ mà không nhất thiết nhấn mạnh rất.",
+            "Thêm 们 vào đại từ chỉ người để tạo số nhiều.",
+            "怎么样 dùng để hỏi nhận xét."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我们是朋友。» có nghĩa là gì?",
+          "options": [
+            "Tôi thích trà và cà phê.",
+            "Tôi không có tiền.",
+            "Chúng tôi là bạn."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_17",
+      "level": 1,
+      "title": "Chỉ định gần",
+      "formula": "这 + lượng từ + N",
+      "explanation": "这 chỉ vật hoặc người ở gần.",
+      "examples": [
+        {
+          "text": "这个人是我哥哥。",
+          "reading": "Zhège rén shì wǒ gēge.",
+          "meaning": "Người này là anh trai tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «这 + lượng từ + N» trong bài «Chỉ định gần»?",
+          "options": [
+            "这 chỉ vật hoặc người ở gần.",
+            "Dùng 点 để chỉ giờ đồng hồ.",
+            "哪 hỏi cụ thể vật nào trong các lựa chọn."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «这个人是我哥哥。» có nghĩa là gì?",
+          "options": [
+            "Người này là anh trai tôi.",
+            "Cô ấy ở nhà.",
+            "Trời nóng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_18",
+      "level": 1,
+      "title": "Chỉ định xa",
+      "formula": "那 + lượng từ + N",
+      "explanation": "那 chỉ vật hoặc người ở xa.",
+      "examples": [
+        {
+          "text": "那本书很贵。",
+          "reading": "Nà běn shū hěn guì.",
+          "meaning": "Cuốn sách kia rất đắt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «那 + lượng từ + N» trong bài «Chỉ định xa»?",
+          "options": [
+            "和 nối danh từ hoặc đại từ.",
+            "那 chỉ vật hoặc người ở xa.",
+            "Dùng 点 để chỉ giờ đồng hồ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «那本书很贵。» có nghĩa là gì?",
+          "options": [
+            "Cuốn sách kia rất đắt.",
+            "Tôi không có tiền.",
+            "Ở đây có bao nhiêu người?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_19",
+      "level": 1,
+      "title": "Hỏi vật với 什么",
+      "formula": "V + 什么",
+      "explanation": "什么 thay thế sự vật chưa biết, giữ vị trí tân ngữ.",
+      "examples": [
+        {
+          "text": "你喝什么？",
+          "reading": "Nǐ hē shénme?",
+          "meaning": "Bạn uống gì?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 什么» trong bài «Hỏi vật với 什么»?",
+          "options": [
+            "什么 thay thế sự vật chưa biết, giữ vị trí tân ngữ.",
+            "也 đứng trước vị ngữ để nói cũng.",
+            "多少 hỏi số lượng không xác định, kể cả số lớn."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «你喝什么？» có nghĩa là gì?",
+          "options": [
+            "Bạn uống gì?",
+            "Họ đều đến rồi.",
+            "Chúng ta đi thôi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_20",
+      "level": 1,
+      "title": "Hỏi người với 谁",
+      "formula": "谁 + V?",
+      "explanation": "谁 thay thế người chưa biết.",
+      "examples": [
+        {
+          "text": "谁来了？",
+          "reading": "Shéi lái le?",
+          "meaning": "Ai đến rồi?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «谁 + V?» trong bài «Hỏi người với 谁»?",
+          "options": [
+            "也 đứng trước vị ngữ để nói cũng.",
+            "Mẫu này nhấn mạnh mức độ, có thể là khen hoặc than.",
+            "谁 thay thế người chưa biết."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «谁来了？» có nghĩa là gì?",
+          "options": [
+            "Ai đến rồi?",
+            "Đắt quá!",
+            "Tại sao bạn cười?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_21",
+      "level": 1,
+      "title": "Hỏi nơi chốn với 哪儿",
+      "formula": "在 + 哪儿?",
+      "explanation": "哪儿 dùng để hỏi vị trí.",
+      "examples": [
+        {
+          "text": "你在哪儿？",
+          "reading": "Nǐ zài nǎr?",
+          "meaning": "Bạn ở đâu?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «在 + 哪儿?» trong bài «Hỏi nơi chốn với 哪儿»?",
+          "options": [
+            "哪儿 dùng để hỏi vị trí.",
+            "Thêm 们 vào đại từ chỉ người để tạo số nhiều.",
+            "Dùng 是 để xác định danh tính hoặc loại sự vật."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «你在哪儿？» có nghĩa là gì?",
+          "options": [
+            "Tôi ăn cơm ở nhà.",
+            "Cô ấy ở nhà.",
+            "Bạn ở đâu?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_22",
+      "level": 1,
+      "title": "Hỏi lựa chọn 哪",
+      "formula": "哪 + lượng từ + N",
+      "explanation": "哪 hỏi cụ thể vật nào trong các lựa chọn.",
+      "examples": [
+        {
+          "text": "你要哪本书？",
+          "reading": "Nǐ yào nǎ běn shū?",
+          "meaning": "Bạn muốn quyển sách nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «哪 + lượng từ + N» trong bài «Hỏi lựa chọn 哪»?",
+          "options": [
+            "Đặt 不 trước tính từ để phủ định trạng thái.",
+            "非常 nhấn mạnh mức độ rất cao.",
+            "哪 hỏi cụ thể vật nào trong các lựa chọn."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «你要哪本书？» có nghĩa là gì?",
+          "options": [
+            "Bạn muốn quyển sách nào?",
+            "Bạn có mấy người con?",
+            "Cô ấy ở nhà."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_23",
+      "level": 1,
+      "title": "Hỏi số lượng 几",
+      "formula": "几 + lượng từ + N",
+      "explanation": "几 thường hỏi số lượng nhỏ hoặc dự kiến không lớn.",
+      "examples": [
+        {
+          "text": "你有几个孩子？",
+          "reading": "Nǐ yǒu jǐ ge háizi?",
+          "meaning": "Bạn có mấy người con?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «几 + lượng từ + N» trong bài «Hỏi số lượng 几»?",
+          "options": [
+            "Cụm thời gian thường đứng trước vị ngữ.",
+            "几 thường hỏi số lượng nhỏ hoặc dự kiến không lớn.",
+            "会 có thể diễn tả kỹ năng đã học."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «你有几个孩子？» có nghĩa là gì?",
+          "options": [
+            "Cô ấy biết bơi.",
+            "Tôi hơi mệt.",
+            "Bạn có mấy người con?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_24",
+      "level": 1,
+      "title": "Hỏi lượng 多少",
+      "formula": "多少 + N",
+      "explanation": "多少 hỏi số lượng không xác định, kể cả số lớn.",
+      "examples": [
+        {
+          "text": "这里有多少人？",
+          "reading": "Zhèlǐ yǒu duōshao rén?",
+          "meaning": "Ở đây có bao nhiêu người?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «多少 + N» trong bài «Hỏi lượng 多少»?",
+          "options": [
+            "多少 hỏi số lượng không xác định, kể cả số lớn.",
+            "谁 thay thế người chưa biết.",
+            "哪 hỏi cụ thể vật nào trong các lựa chọn."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «这里有多少人？» có nghĩa là gì?",
+          "options": [
+            "Ở đây có bao nhiêu người?",
+            "Bạn uống gì?",
+            "Tôi thích trà và cà phê."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_25",
+      "level": 1,
+      "title": "Hỏi tuổi 多大",
+      "formula": "S + 多大?",
+      "explanation": "Dùng 多大 để hỏi tuổi.",
+      "examples": [
+        {
+          "text": "你多大？",
+          "reading": "Nǐ duō dà?",
+          "meaning": "Bạn bao nhiêu tuổi?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 多大?» trong bài «Hỏi tuổi 多大»?",
+          "options": [
+            "Dùng 别 để yêu cầu đừng làm gì.",
+            "谁 thay thế người chưa biết.",
+            "Dùng 多大 để hỏi tuổi."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «你多大？» có nghĩa là gì?",
+          "options": [
+            "Bạn có thể đến không?",
+            "Cửa hàng này thế nào?",
+            "Bạn bao nhiêu tuổi?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_26",
+      "level": 1,
+      "title": "Hỏi lý do 为什么",
+      "formula": "为什么 + V?",
+      "explanation": "为什么 dùng để hỏi nguyên nhân.",
+      "examples": [
+        {
+          "text": "你为什么笑？",
+          "reading": "Nǐ wèishénme xiào?",
+          "meaning": "Tại sao bạn cười?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «为什么 + V?» trong bài «Hỏi lý do 为什么»?",
+          "options": [
+            "为什么 dùng để hỏi nguyên nhân.",
+            "几 thường hỏi số lượng nhỏ hoặc dự kiến không lớn.",
+            "Dùng 还是 trong câu hỏi lựa chọn."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «你为什么笑？» có nghĩa là gì?",
+          "options": [
+            "Tại sao bạn cười?",
+            "Cuốn sách kia rất đắt.",
+            "Ngày mai tôi đi làm."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_27",
+      "level": 1,
+      "title": "Hỏi cách 怎么",
+      "formula": "怎么 + V?",
+      "explanation": "怎么 có thể hỏi cách thực hiện.",
+      "examples": [
+        {
+          "text": "这个字怎么写？",
+          "reading": "Zhège zì zěnme xiě?",
+          "meaning": "Chữ này viết thế nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «怎么 + V?» trong bài «Hỏi cách 怎么»?",
+          "options": [
+            "也 đứng trước vị ngữ để nói cũng.",
+            "非常 nhấn mạnh mức độ rất cao.",
+            "怎么 có thể hỏi cách thực hiện."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «这个字怎么写？» có nghĩa là gì?",
+          "options": [
+            "Tôi thích trà và cà phê.",
+            "Mời ngồi.",
+            "Chữ này viết thế nào?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_28",
+      "level": 1,
+      "title": "Hỏi đánh giá 怎么样",
+      "formula": "S + 怎么样?",
+      "explanation": "怎么样 dùng để hỏi nhận xét.",
+      "examples": [
+        {
+          "text": "这家店怎么样？",
+          "reading": "Zhè jiā diàn zěnmeyàng?",
+          "meaning": "Cửa hàng này thế nào?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 怎么样?» trong bài «Hỏi đánh giá 怎么样»?",
+          "options": [
+            "Đặt 不 trước tính từ để phủ định trạng thái.",
+            "怎么样 dùng để hỏi nhận xét.",
+            "Dùng 是 để xác định danh tính hoặc loại sự vật."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «这家店怎么样？» có nghĩa là gì?",
+          "options": [
+            "Bạn ở đâu?",
+            "Cửa hàng này thế nào?",
+            "Trời nóng."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_29",
+      "level": 1,
+      "title": "Trợ từ 呢",
+      "formula": "N/đại từ + 呢?",
+      "explanation": "Đặt 呢 cuối cụm để hỏi lại cùng một chủ đề.",
+      "examples": [
+        {
+          "text": "我很好，你呢？",
+          "reading": "Wǒ hěn hǎo, nǐ ne?",
+          "meaning": "Tôi khỏe, còn bạn?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N/đại từ + 呢?» trong bài «Trợ từ 呢»?",
+          "options": [
+            "Thường diễn tả mức độ nhẹ, nhất là điều không mong muốn.",
+            "这 chỉ vật hoặc người ở gần.",
+            "Đặt 呢 cuối cụm để hỏi lại cùng một chủ đề."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我很好，你呢？» có nghĩa là gì?",
+          "options": [
+            "Tôi khỏe, còn bạn?",
+            "Ở đây được phép chụp ảnh.",
+            "Uống trà hay uống nước?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_30",
+      "level": 1,
+      "title": "Cầu khiến 请",
+      "formula": "请 + V",
+      "explanation": "Đặt 请 trước động từ để mời hoặc yêu cầu lịch sự.",
+      "examples": [
+        {
+          "text": "请坐。",
+          "reading": "Qǐng zuò.",
+          "meaning": "Mời ngồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «请 + V» trong bài «Cầu khiến 请»?",
+          "options": [
+            "Đặt 请 trước động từ để mời hoặc yêu cầu lịch sự.",
+            "Thường diễn tả mức độ nhẹ, nhất là điều không mong muốn.",
+            "什么 thay thế sự vật chưa biết, giữ vị trí tân ngữ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «请坐。» có nghĩa là gì?",
+          "options": [
+            "Tôi muốn mua quần áo.",
+            "Mời ngồi.",
+            "Người này là anh trai tôi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_31",
+      "level": 1,
+      "title": "Cấm với 别",
+      "formula": "别 + V",
+      "explanation": "Dùng 别 để yêu cầu đừng làm gì.",
+      "examples": [
+        {
+          "text": "别说话。",
+          "reading": "Bié shuōhuà.",
+          "meaning": "Đừng nói chuyện."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «别 + V» trong bài «Cấm với 别»?",
+          "options": [
+            "Dùng 别 để yêu cầu đừng làm gì.",
+            "都 bao quát tất cả thành viên của chủ ngữ.",
+            "能 diễn tả khả năng hoặc điều kiện cho phép."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «别说话。» có nghĩa là gì?",
+          "options": [
+            "Tôi ăn cơm ở nhà.",
+            "Đừng nói chuyện.",
+            "Tôi là giáo viên."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_32",
+      "level": 1,
+      "title": "Đề nghị 吧",
+      "formula": "Câu + 吧",
+      "explanation": "吧 làm nhẹ đề nghị hoặc lời rủ.",
+      "examples": [
+        {
+          "text": "我们走吧。",
+          "reading": "Wǒmen zǒu ba.",
+          "meaning": "Chúng ta đi thôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Câu + 吧» trong bài «Đề nghị 吧»?",
+          "options": [
+            "吧 làm nhẹ đề nghị hoặc lời rủ.",
+            "多少 hỏi số lượng không xác định, kể cả số lớn.",
+            "什么 thay thế sự vật chưa biết, giữ vị trí tân ngữ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我们走吧。» có nghĩa là gì?",
+          "options": [
+            "Tôi muốn mua quần áo.",
+            "Cô ấy ở nhà.",
+            "Chúng ta đi thôi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_33",
+      "level": 1,
+      "title": "Cũng với 也",
+      "formula": "S + 也 + V/Adj",
+      "explanation": "也 đứng trước vị ngữ để nói cũng.",
+      "examples": [
+        {
+          "text": "我也喜欢茶。",
+          "reading": "Wǒ yě xǐhuan chá.",
+          "meaning": "Tôi cũng thích trà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 也 + V/Adj» trong bài «Cũng với 也»?",
+          "options": [
+            "会 có thể diễn tả kỹ năng đã học.",
+            "也 đứng trước vị ngữ để nói cũng.",
+            "谁 thay thế người chưa biết."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我也喜欢茶。» có nghĩa là gì?",
+          "options": [
+            "Uống trà hay uống nước?",
+            "Tôi cũng thích trà.",
+            "Họ đều đến rồi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_34",
+      "level": 1,
+      "title": "Đều với 都",
+      "formula": "S số nhiều + 都 + V",
+      "explanation": "都 bao quát tất cả thành viên của chủ ngữ.",
+      "examples": [
+        {
+          "text": "他们都来了。",
+          "reading": "Tāmen dōu lái le.",
+          "meaning": "Họ đều đến rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S số nhiều + 都 + V» trong bài «Đều với 都»?",
+          "options": [
+            "Thường diễn tả mức độ nhẹ, nhất là điều không mong muốn.",
+            "谁 thay thế người chưa biết.",
+            "都 bao quát tất cả thành viên của chủ ngữ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «他们都来了。» có nghĩa là gì?",
+          "options": [
+            "Bạn có thể đến không?",
+            "Họ đều đến rồi.",
+            "Chữ này viết thế nào?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_35",
+      "level": 1,
+      "title": "Rất với 非常",
+      "formula": "非常 + Adj",
+      "explanation": "非常 nhấn mạnh mức độ rất cao.",
+      "examples": [
+        {
+          "text": "这里非常安静。",
+          "reading": "Zhèlǐ fēicháng ānjìng.",
+          "meaning": "Ở đây rất yên tĩnh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «非常 + Adj» trong bài «Rất với 非常»?",
+          "options": [
+            "非常 nhấn mạnh mức độ rất cao.",
+            "会 có thể diễn tả kỹ năng đã học.",
+            "和 nối danh từ hoặc đại từ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «这里非常安静。» có nghĩa là gì?",
+          "options": [
+            "Chúng tôi là bạn.",
+            "Tôi hơi mệt.",
+            "Ở đây rất yên tĩnh."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_36",
+      "level": 1,
+      "title": "Quá với 太",
+      "formula": "太 + Adj + 了",
+      "explanation": "Mẫu này nhấn mạnh mức độ, có thể là khen hoặc than.",
+      "examples": [
+        {
+          "text": "太贵了！",
+          "reading": "Tài guì le!",
+          "meaning": "Đắt quá!"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «太 + Adj + 了» trong bài «Quá với 太»?",
+          "options": [
+            "Mẫu này nhấn mạnh mức độ, có thể là khen hoặc than.",
+            "Cụm thời gian thường đứng trước vị ngữ.",
+            "谁 thay thế người chưa biết."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «太贵了！» có nghĩa là gì?",
+          "options": [
+            "Mời ngồi.",
+            "Đắt quá!",
+            "Tôi là giáo viên."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_37",
+      "level": 1,
+      "title": "Một chút với 有点儿",
+      "formula": "有点儿 + Adj",
+      "explanation": "Thường diễn tả mức độ nhẹ, nhất là điều không mong muốn.",
+      "examples": [
+        {
+          "text": "我有点儿累。",
+          "reading": "Wǒ yǒudiǎnr lèi.",
+          "meaning": "Tôi hơi mệt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «有点儿 + Adj» trong bài «Một chút với 有点儿»?",
+          "options": [
+            "Thường diễn tả mức độ nhẹ, nhất là điều không mong muốn.",
+            "Cụm thời gian thường đứng trước vị ngữ.",
+            "Dùng 有 để nói sở hữu hoặc tồn tại."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我有点儿累。» có nghĩa là gì?",
+          "options": [
+            "Ở đây rất yên tĩnh.",
+            "Tôi hơi mệt.",
+            "Tôi là giáo viên."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_38",
+      "level": 1,
+      "title": "Số giờ với 点",
+      "formula": "Số + 点 + phút",
+      "explanation": "Dùng 点 để chỉ giờ đồng hồ.",
+      "examples": [
+        {
+          "text": "现在八点半。",
+          "reading": "Xiànzài bā diǎn bàn.",
+          "meaning": "Bây giờ là tám giờ rưỡi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Số + 点 + phút» trong bài «Số giờ với 点»?",
+          "options": [
+            "Dùng 点 để chỉ giờ đồng hồ.",
+            "Dùng 是 để xác định danh tính hoặc loại sự vật.",
+            "什么 thay thế sự vật chưa biết, giữ vị trí tân ngữ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «现在八点半。» có nghĩa là gì?",
+          "options": [
+            "Bây giờ là tám giờ rưỡi.",
+            "Trời nóng.",
+            "Người này là anh trai tôi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_39",
+      "level": 1,
+      "title": "Thời gian trước động từ",
+      "formula": "S + thời gian + V",
+      "explanation": "Cụm thời gian thường đứng trước vị ngữ.",
+      "examples": [
+        {
+          "text": "我明天上班。",
+          "reading": "Wǒ míngtiān shàngbān.",
+          "meaning": "Ngày mai tôi đi làm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + thời gian + V» trong bài «Thời gian trước động từ»?",
+          "options": [
+            "Cụm thời gian thường đứng trước vị ngữ.",
+            "谁 thay thế người chưa biết.",
+            "怎么 có thể hỏi cách thực hiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我明天上班。» có nghĩa là gì?",
+          "options": [
+            "Ở đây có bao nhiêu người?",
+            "Tại sao bạn cười?",
+            "Ngày mai tôi đi làm."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_40",
+      "level": 1,
+      "title": "Địa điểm của hành động",
+      "formula": "S + 在 + nơi + V",
+      "explanation": "Cụm 在 chỉ nơi thực hiện hành động đứng trước động từ.",
+      "examples": [
+        {
+          "text": "我在家吃饭。",
+          "reading": "Wǒ zài jiā chīfàn.",
+          "meaning": "Tôi ăn cơm ở nhà."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 在 + nơi + V» trong bài «Địa điểm của hành động»?",
+          "options": [
+            "哪 hỏi cụ thể vật nào trong các lựa chọn.",
+            "非常 nhấn mạnh mức độ rất cao.",
+            "Cụm 在 chỉ nơi thực hiện hành động đứng trước động từ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我在家吃饭。» có nghĩa là gì?",
+          "options": [
+            "Bạn có mấy người con?",
+            "Cửa hàng này thế nào?",
+            "Tôi ăn cơm ở nhà."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_41",
+      "level": 1,
+      "title": "Và với 和",
+      "formula": "N + 和 + N",
+      "explanation": "和 nối danh từ hoặc đại từ.",
+      "examples": [
+        {
+          "text": "我喜欢茶和咖啡。",
+          "reading": "Wǒ xǐhuan chá hé kāfēi.",
+          "meaning": "Tôi thích trà và cà phê."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «N + 和 + N» trong bài «Và với 和»?",
+          "options": [
+            "可以 diễn tả sự cho phép.",
+            "Dùng 还是 trong câu hỏi lựa chọn.",
+            "和 nối danh từ hoặc đại từ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我喜欢茶和咖啡。» có nghĩa là gì?",
+          "options": [
+            "Bạn có mấy người con?",
+            "Ngày mai tôi đi làm.",
+            "Tôi thích trà và cà phê."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_42",
+      "level": 1,
+      "title": "Hay với 还是",
+      "formula": "A + 还是 + B?",
+      "explanation": "Dùng 还是 trong câu hỏi lựa chọn.",
+      "examples": [
+        {
+          "text": "喝茶还是喝水？",
+          "reading": "Hē chá háishi hē shuǐ?",
+          "meaning": "Uống trà hay uống nước?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + 还是 + B?» trong bài «Hay với 还是»?",
+          "options": [
+            "Dùng 点 để chỉ giờ đồng hồ.",
+            "吧 làm nhẹ đề nghị hoặc lời rủ.",
+            "Dùng 还是 trong câu hỏi lựa chọn."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «喝茶还是喝水？» có nghĩa là gì?",
+          "options": [
+            "Cô ấy biết bơi.",
+            "Cô ấy ở nhà.",
+            "Uống trà hay uống nước?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_43",
+      "level": 1,
+      "title": "Muốn với 想",
+      "formula": "想 + V",
+      "explanation": "想 diễn tả mong muốn hoặc ý định.",
+      "examples": [
+        {
+          "text": "我想买衣服。",
+          "reading": "Wǒ xiǎng mǎi yīfu.",
+          "meaning": "Tôi muốn mua quần áo."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «想 + V» trong bài «Muốn với 想»?",
+          "options": [
+            "Cụm thời gian thường đứng trước vị ngữ.",
+            "哪 hỏi cụ thể vật nào trong các lựa chọn.",
+            "想 diễn tả mong muốn hoặc ý định."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我想买衣服。» có nghĩa là gì?",
+          "options": [
+            "Ở đây rất yên tĩnh.",
+            "Đừng nói chuyện.",
+            "Tôi muốn mua quần áo."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_44",
+      "level": 1,
+      "title": "Biết làm với 会",
+      "formula": "会 + V",
+      "explanation": "会 có thể diễn tả kỹ năng đã học.",
+      "examples": [
+        {
+          "text": "她会游泳。",
+          "reading": "Tā huì yóuyǒng.",
+          "meaning": "Cô ấy biết bơi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «会 + V» trong bài «Biết làm với 会»?",
+          "options": [
+            "Trong câu trung tính, 很 thường nối chủ ngữ với tính từ mà không nhất thiết nhấn mạnh rất.",
+            "会 có thể diễn tả kỹ năng đã học.",
+            "几 thường hỏi số lượng nhỏ hoặc dự kiến không lớn."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «她会游泳。» có nghĩa là gì?",
+          "options": [
+            "Bạn có mấy người con?",
+            "Cô ấy biết bơi.",
+            "Tôi thích trà và cà phê."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_45",
+      "level": 1,
+      "title": "Có thể với 能",
+      "formula": "能 + V",
+      "explanation": "能 diễn tả khả năng hoặc điều kiện cho phép.",
+      "examples": [
+        {
+          "text": "你能来吗？",
+          "reading": "Nǐ néng lái ma?",
+          "meaning": "Bạn có thể đến không?"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «能 + V» trong bài «Có thể với 能»?",
+          "options": [
+            "能 diễn tả khả năng hoặc điều kiện cho phép.",
+            "为什么 dùng để hỏi nguyên nhân.",
+            "Dùng 是 để xác định danh tính hoặc loại sự vật."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «你能来吗？» có nghĩa là gì?",
+          "options": [
+            "Ở đây có bao nhiêu người?",
+            "Bạn uống gì?",
+            "Bạn có thể đến không?"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_46",
+      "level": 1,
+      "title": "Được phép với 可以",
+      "formula": "可以 + V",
+      "explanation": "可以 diễn tả sự cho phép.",
+      "examples": [
+        {
+          "text": "这里可以拍照。",
+          "reading": "Zhèlǐ kěyǐ pāizhào.",
+          "meaning": "Ở đây được phép chụp ảnh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «可以 + V» trong bài «Được phép với 可以»?",
+          "options": [
+            "Cụm thời gian thường đứng trước vị ngữ.",
+            "可以 diễn tả sự cho phép.",
+            "想 diễn tả mong muốn hoặc ý định."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «这里可以拍照。» có nghĩa là gì?",
+          "options": [
+            "Tôi không có tiền.",
+            "Mời ngồi.",
+            "Ở đây được phép chụp ảnh."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_47",
+      "level": 2,
+      "title": "Hoàn thành với 了",
+      "formula": "V + 了 + O",
+      "explanation": "了 sau động từ đánh dấu sự việc đã hoàn tất.",
+      "examples": [
+        {
+          "text": "我买了书。",
+          "reading": "Wǒ mǎi le shū.",
+          "meaning": "Tôi đã mua sách."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 了 + O» trong bài «Hoàn thành với 了»?",
+          "options": [
+            "才 hàm ý muộn hoặc ít hơn dự kiến.",
+            "从 giới thiệu nơi hoặc lúc bắt đầu.",
+            "了 sau động từ đánh dấu sự việc đã hoàn tất."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我买了书。» có nghĩa là gì?",
+          "options": [
+            "Tôi đến từ Việt Nam.",
+            "Tôi đã mua sách.",
+            "Anh ấy chạy ra ngoài rồi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_48",
+      "level": 2,
+      "title": "Thay đổi trạng thái 了",
+      "formula": "Câu + 了",
+      "explanation": "了 cuối câu báo tình huống mới hoặc thay đổi.",
+      "examples": [
+        {
+          "text": "天黑了。",
+          "reading": "Tiān hēi le.",
+          "meaning": "Trời tối rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Câu + 了» trong bài «Thay đổi trạng thái 了»?",
+          "options": [
+            "出去 chỉ chuyển động ra xa vị trí hiện tại.",
+            "了 cuối câu báo tình huống mới hoặc thay đổi.",
+            "得 giữa động từ và kết quả diễn tả có khả năng đạt kết quả."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «天黑了。» có nghĩa là gì?",
+          "options": [
+            "Vui lòng mở cửa giúp tôi.",
+            "Trời tối rồi.",
+            "Anh ấy đi đến cửa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_49",
+      "level": 2,
+      "title": "Phủ định hành động quá khứ",
+      "formula": "没 + V",
+      "explanation": "Phủ định việc xảy ra, thường bỏ 了 chỉ hoàn tất.",
+      "examples": [
+        {
+          "text": "我没吃早饭。",
+          "reading": "Wǒ méi chī zǎofàn.",
+          "meaning": "Tôi chưa ăn sáng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «没 + V» trong bài «Phủ định hành động quá khứ»?",
+          "options": [
+            "得 giữa động từ và kết quả diễn tả có khả năng đạt kết quả.",
+            "往 chỉ hướng chuyển động.",
+            "Phủ định việc xảy ra, thường bỏ 了 chỉ hoàn tất."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我没吃早饭。» có nghĩa là gì?",
+          "options": [
+            "Tôi chưa ăn sáng.",
+            "Chúng ta nghỉ một chút nhé.",
+            "Tôi gọi điện cho mẹ."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_50",
+      "level": 2,
+      "title": "Đang với 正在",
+      "formula": "正在 + V",
+      "explanation": "Đặt 正在 trước động từ để nhấn mạnh hành động đang diễn ra.",
+      "examples": [
+        {
+          "text": "他正在开会。",
+          "reading": "Tā zhèngzài kāihuì.",
+          "meaning": "Anh ấy đang họp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «正在 + V» trong bài «Đang với 正在»?",
+          "options": [
+            "Diễn tả sự việc gần xảy ra.",
+            "了 cuối câu báo tình huống mới hoặc thay đổi.",
+            "Đặt 正在 trước động từ để nhấn mạnh hành động đang diễn ra."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «他正在开会。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy đang họp.",
+            "Anh ấy đi đến cửa.",
+            "Trời ngày càng nóng."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_51",
+      "level": 2,
+      "title": "Trạng thái 着",
+      "formula": "V + 着",
+      "explanation": "着 diễn tả trạng thái đang được duy trì.",
+      "examples": [
+        {
+          "text": "门开着。",
+          "reading": "Mén kāizhe.",
+          "meaning": "Cửa đang mở."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 着» trong bài «Trạng thái 着»?",
+          "options": [
+            "着 diễn tả trạng thái đang được duy trì.",
+            "对 giới thiệu đối tượng của thái độ.",
+            "就 có thể nhấn mạnh sớm hơn dự kiến."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «门开着。» có nghĩa là gì?",
+          "options": [
+            "Tôi chưa ăn sáng.",
+            "Cửa đang mở.",
+            "Vui lòng nói lại một lần."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_52",
+      "level": 2,
+      "title": "Sắp với 快要",
+      "formula": "快要 + V + 了",
+      "explanation": "Diễn tả sự việc gần xảy ra.",
+      "examples": [
+        {
+          "text": "快要下雨了。",
+          "reading": "Kuàiyào xiàyǔ le.",
+          "meaning": "Trời sắp mưa rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «快要 + V + 了» trong bài «Sắp với 快要»?",
+          "options": [
+            "就 có thể nhấn mạnh sớm hơn dự kiến.",
+            "Diễn tả sự việc gần xảy ra.",
+            "了 cuối câu báo tình huống mới hoặc thay đổi."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «快要下雨了。» có nghĩa là gì?",
+          "options": [
+            "Tôi đã mua sách.",
+            "Tôi đọc hiểu được tiếng Trung.",
+            "Trời sắp mưa rồi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_53",
+      "level": 2,
+      "title": "Từ điểm xuất phát",
+      "formula": "从 + nơi/thời gian",
+      "explanation": "从 giới thiệu nơi hoặc lúc bắt đầu.",
+      "examples": [
+        {
+          "text": "我从越南来。",
+          "reading": "Wǒ cóng Yuènán lái.",
+          "meaning": "Tôi đến từ Việt Nam."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «从 + nơi/thời gian» trong bài «Từ điểm xuất phát»?",
+          "options": [
+            "往 chỉ hướng chuyển động.",
+            "从 giới thiệu nơi hoặc lúc bắt đầu.",
+            "出去 chỉ chuyển động ra xa vị trí hiện tại."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我从越南来。» có nghĩa là gì?",
+          "options": [
+            "Xin mời đi vào đây.",
+            "Tôi đến từ Việt Nam.",
+            "Vui lòng nói lại một lần."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_54",
+      "level": 2,
+      "title": "Đích đến với 到",
+      "formula": "V + 到 + nơi",
+      "explanation": "到 sau động từ có thể chỉ đích đạt tới.",
+      "examples": [
+        {
+          "text": "他走到门口。",
+          "reading": "Tā zǒudào ménkǒu.",
+          "meaning": "Anh ấy đi đến cửa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 到 + nơi» trong bài «Đích đến với 到»?",
+          "options": [
+            "帮 giới thiệu người được giúp và hành động.",
+            "到 sau động từ có thể chỉ đích đạt tới.",
+            "Nêu thứ tự làm việc."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «他走到门口。» có nghĩa là gì?",
+          "options": [
+            "Tôi dùng điện thoại học.",
+            "Trời sắp mưa rồi.",
+            "Anh ấy đi đến cửa."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_55",
+      "level": 2,
+      "title": "Hướng về với 往",
+      "formula": "往 + hướng + V",
+      "explanation": "往 chỉ hướng chuyển động.",
+      "examples": [
+        {
+          "text": "往左走。",
+          "reading": "Wǎng zuǒ zǒu.",
+          "meaning": "Đi về bên trái."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «往 + hướng + V» trong bài «Hướng về với 往»?",
+          "options": [
+            "了 cuối câu báo tình huống mới hoặc thay đổi.",
+            "往 chỉ hướng chuyển động.",
+            "得 nối động từ với nhận xét về mức độ hoặc cách làm."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «往左走。» có nghĩa là gì?",
+          "options": [
+            "Tôi nghe không hiểu.",
+            "Tôi đã tìm được chìa khóa.",
+            "Đi về bên trái."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_56",
+      "level": 2,
+      "title": "Đối tượng nhận với 给",
+      "formula": "给 + người + V",
+      "explanation": "给 đặt trước người nhận hoặc được hưởng hành động.",
+      "examples": [
+        {
+          "text": "我给妈妈打电话。",
+          "reading": "Wǒ gěi māma dǎ diànhuà.",
+          "meaning": "Tôi gọi điện cho mẹ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «给 + người + V» trong bài «Đối tượng nhận với 给»?",
+          "options": [
+            "给 đặt trước người nhận hoặc được hưởng hành động.",
+            "Diễn tả mức độ thay đổi theo thời gian.",
+            "到 sau động từ có thể chỉ đích đạt tới."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我给妈妈打电话。» có nghĩa là gì?",
+          "options": [
+            "Tôi gọi điện cho mẹ.",
+            "Tôi đã mua sách.",
+            "Cửa đang mở."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_57",
+      "level": 2,
+      "title": "Cùng với 跟",
+      "formula": "跟 + người + V",
+      "explanation": "跟 chỉ người cùng tham gia hành động.",
+      "examples": [
+        {
+          "text": "我跟朋友去市场。",
+          "reading": "Wǒ gēn péngyou qù shìchǎng.",
+          "meaning": "Tôi đi chợ cùng bạn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «跟 + người + V» trong bài «Cùng với 跟»?",
+          "options": [
+            "跟 chỉ người cùng tham gia hành động.",
+            "不 giữa động từ và kết quả diễn tả không đạt được kết quả.",
+            "用 giới thiệu phương tiện thực hiện."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我跟朋友去市场。» có nghĩa là gì?",
+          "options": [
+            "Tôi đi chợ cùng bạn.",
+            "Xin mời đi vào đây.",
+            "Sáu giờ anh ấy đã dậy rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_58",
+      "level": 2,
+      "title": "Đối với với 对",
+      "formula": "对 + người/vật + Adj",
+      "explanation": "对 giới thiệu đối tượng của thái độ.",
+      "examples": [
+        {
+          "text": "他对我很好。",
+          "reading": "Tā duì wǒ hěn hǎo.",
+          "meaning": "Anh ấy đối xử với tôi rất tốt."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «对 + người/vật + Adj» trong bài «Đối với với 对»?",
+          "options": [
+            "往 chỉ hướng chuyển động.",
+            "跟 chỉ người cùng tham gia hành động.",
+            "对 giới thiệu đối tượng của thái độ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «他对我很好。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy đối xử với tôi rất tốt.",
+            "Xin mời đi vào đây.",
+            "Tôi đọc xong cuốn sách này rồi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_59",
+      "level": 2,
+      "title": "Giúp với 帮",
+      "formula": "帮 + người + V",
+      "explanation": "帮 giới thiệu người được giúp và hành động.",
+      "examples": [
+        {
+          "text": "请帮我开门。",
+          "reading": "Qǐng bāng wǒ kāimén.",
+          "meaning": "Vui lòng mở cửa giúp tôi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «帮 + người + V» trong bài «Giúp với 帮»?",
+          "options": [
+            "帮 giới thiệu người được giúp và hành động.",
+            "对 giới thiệu đối tượng của thái độ.",
+            "到 sau động từ có thể chỉ đích đạt tới."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «请帮我开门。» có nghĩa là gì?",
+          "options": [
+            "Vui lòng mở cửa giúp tôi.",
+            "Anh ấy nói rất nhanh.",
+            "Tôi đọc hiểu được tiếng Trung."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_60",
+      "level": 2,
+      "title": "Dùng phương tiện 用",
+      "formula": "用 + công cụ + V",
+      "explanation": "用 giới thiệu phương tiện thực hiện.",
+      "examples": [
+        {
+          "text": "我用手机学习。",
+          "reading": "Wǒ yòng shǒujī xuéxí.",
+          "meaning": "Tôi dùng điện thoại học."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «用 + công cụ + V» trong bài «Dùng phương tiện 用»?",
+          "options": [
+            "着 diễn tả trạng thái đang được duy trì.",
+            "Nêu thứ tự làm việc.",
+            "用 giới thiệu phương tiện thực hiện."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我用手机学习。» có nghĩa là gì?",
+          "options": [
+            "Tôi nghe hiểu rồi.",
+            "Tôi dùng điện thoại học.",
+            "Xin mời đi vào đây."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_61",
+      "level": 2,
+      "title": "Bổ ngữ kết quả 完",
+      "formula": "V + 完",
+      "explanation": "完 diễn tả làm xong hành động.",
+      "examples": [
+        {
+          "text": "我看完了这本书。",
+          "reading": "Wǒ kànwán le zhè běn shū.",
+          "meaning": "Tôi đọc xong cuốn sách này rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 完» trong bài «Bổ ngữ kết quả 完»?",
+          "options": [
+            "完 diễn tả làm xong hành động.",
+            "对 giới thiệu đối tượng của thái độ.",
+            "给 đặt trước người nhận hoặc được hưởng hành động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我看完了这本书。» có nghĩa là gì?",
+          "options": [
+            "Mười giờ anh ấy mới về.",
+            "Tôi đọc xong cuốn sách này rồi.",
+            "Anh ấy chạy ra ngoài rồi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_62",
+      "level": 2,
+      "title": "Bổ ngữ kết quả 懂",
+      "formula": "V + 懂",
+      "explanation": "懂 chỉ kết quả hiểu được.",
+      "examples": [
+        {
+          "text": "我听懂了。",
+          "reading": "Wǒ tīngdǒng le.",
+          "meaning": "Tôi nghe hiểu rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 懂» trong bài «Bổ ngữ kết quả 懂»?",
+          "options": [
+            "懂 chỉ kết quả hiểu được.",
+            "Lặp động từ hai âm tiết để diễn tả làm thử hoặc trong thời gian ngắn.",
+            "再 diễn tả làm lại trong tương lai."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我听懂了。» có nghĩa là gì?",
+          "options": [
+            "Tôi nghe hiểu rồi.",
+            "Trời sắp mưa rồi.",
+            "Đi về bên trái."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_63",
+      "level": 2,
+      "title": "Bổ ngữ kết quả 到",
+      "formula": "V + 到",
+      "explanation": "到 có thể biểu thị đạt được kết quả mong muốn.",
+      "examples": [
+        {
+          "text": "我找到了钥匙。",
+          "reading": "Wǒ zhǎodào le yàoshi.",
+          "meaning": "Tôi đã tìm được chìa khóa."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 到» trong bài «Bổ ngữ kết quả 到»?",
+          "options": [
+            "就 có thể nhấn mạnh sớm hơn dự kiến.",
+            "到 có thể biểu thị đạt được kết quả mong muốn.",
+            "Diễn tả sự việc gần xảy ra."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我找到了钥匙。» có nghĩa là gì?",
+          "options": [
+            "Tôi gọi điện cho mẹ.",
+            "Tôi chưa ăn sáng.",
+            "Tôi đã tìm được chìa khóa."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_64",
+      "level": 2,
+      "title": "Bổ ngữ mức độ 得",
+      "formula": "V + 得 + Adj",
+      "explanation": "得 nối động từ với nhận xét về mức độ hoặc cách làm.",
+      "examples": [
+        {
+          "text": "他说得很快。",
+          "reading": "Tā shuō de hěn kuài.",
+          "meaning": "Anh ấy nói rất nhanh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 得 + Adj» trong bài «Bổ ngữ mức độ 得»?",
+          "options": [
+            "得 nối động từ với nhận xét về mức độ hoặc cách làm.",
+            "用 giới thiệu phương tiện thực hiện.",
+            "Diễn tả mức độ thay đổi theo thời gian."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «他说得很快。» có nghĩa là gì?",
+          "options": [
+            "Vui lòng nói lại một lần.",
+            "Anh ấy nói rất nhanh.",
+            "Trời sắp mưa rồi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_65",
+      "level": 2,
+      "title": "Bổ ngữ khả năng 得",
+      "formula": "V + 得 + kết quả",
+      "explanation": "得 giữa động từ và kết quả diễn tả có khả năng đạt kết quả.",
+      "examples": [
+        {
+          "text": "我看得懂中文。",
+          "reading": "Wǒ kàndedǒng Zhōngwén.",
+          "meaning": "Tôi đọc hiểu được tiếng Trung."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 得 + kết quả» trong bài «Bổ ngữ khả năng 得»?",
+          "options": [
+            "对 giới thiệu đối tượng của thái độ.",
+            "得 giữa động từ và kết quả diễn tả có khả năng đạt kết quả.",
+            "Đặt 经常 trước động từ để nói thói quen thường xuyên."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我看得懂中文。» có nghĩa là gì?",
+          "options": [
+            "Tôi đến từ Việt Nam.",
+            "Tôi đọc hiểu được tiếng Trung.",
+            "Trời tối rồi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_66",
+      "level": 2,
+      "title": "Bổ ngữ bất khả năng 不",
+      "formula": "V + 不 + kết quả",
+      "explanation": "不 giữa động từ và kết quả diễn tả không đạt được kết quả.",
+      "examples": [
+        {
+          "text": "我听不懂。",
+          "reading": "Wǒ tīngbudǒng.",
+          "meaning": "Tôi nghe không hiểu."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 不 + kết quả» trong bài «Bổ ngữ bất khả năng 不»?",
+          "options": [
+            "对 giới thiệu đối tượng của thái độ.",
+            "往 chỉ hướng chuyển động.",
+            "不 giữa động từ và kết quả diễn tả không đạt được kết quả."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我听不懂。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy nói rất nhanh.",
+            "Tôi đến từ Việt Nam.",
+            "Tôi nghe không hiểu."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_67",
+      "level": 2,
+      "title": "Hướng đến 进来",
+      "formula": "V + 进来",
+      "explanation": "进来 chỉ chuyển động vào phía người nói.",
+      "examples": [
+        {
+          "text": "请走进来。",
+          "reading": "Qǐng zǒu jìnlái.",
+          "meaning": "Xin mời đi vào đây."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 进来» trong bài «Hướng đến 进来»?",
+          "options": [
+            "就 có thể nhấn mạnh sớm hơn dự kiến.",
+            "给 đặt trước người nhận hoặc được hưởng hành động.",
+            "进来 chỉ chuyển động vào phía người nói."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «请走进来。» có nghĩa là gì?",
+          "options": [
+            "Chúng ta nghỉ một chút nhé.",
+            "Trời tối rồi.",
+            "Xin mời đi vào đây."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_68",
+      "level": 2,
+      "title": "Hướng đi 出去",
+      "formula": "V + 出去",
+      "explanation": "出去 chỉ chuyển động ra xa vị trí hiện tại.",
+      "examples": [
+        {
+          "text": "他跑出去了。",
+          "reading": "Tā pǎo chūqù le.",
+          "meaning": "Anh ấy chạy ra ngoài rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 出去» trong bài «Hướng đi 出去»?",
+          "options": [
+            "用 giới thiệu phương tiện thực hiện.",
+            "出去 chỉ chuyển động ra xa vị trí hiện tại.",
+            "就 có thể nhấn mạnh sớm hơn dự kiến."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «他跑出去了。» có nghĩa là gì?",
+          "options": [
+            "Vui lòng chờ một lát.",
+            "Anh ấy chạy ra ngoài rồi.",
+            "Xin mời đi vào đây."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_69",
+      "level": 2,
+      "title": "Lặp động từ ABAB",
+      "formula": "AB + AB",
+      "explanation": "Lặp động từ hai âm tiết để diễn tả làm thử hoặc trong thời gian ngắn.",
+      "examples": [
+        {
+          "text": "我们休息休息吧。",
+          "reading": "Wǒmen xiūxi xiūxi ba.",
+          "meaning": "Chúng ta nghỉ một chút nhé."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «AB + AB» trong bài «Lặp động từ ABAB»?",
+          "options": [
+            "完 diễn tả làm xong hành động.",
+            "一下 làm nhẹ yêu cầu hoặc nói hành động ngắn.",
+            "Lặp động từ hai âm tiết để diễn tả làm thử hoặc trong thời gian ngắn."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我们休息休息吧。» có nghĩa là gì?",
+          "options": [
+            "Chúng ta nghỉ một chút nhé.",
+            "Trời sắp mưa rồi.",
+            "Tôi dùng điện thoại học."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_70",
+      "level": 2,
+      "title": "Làm thử với 一下",
+      "formula": "V + 一下",
+      "explanation": "一下 làm nhẹ yêu cầu hoặc nói hành động ngắn.",
+      "examples": [
+        {
+          "text": "请等一下。",
+          "reading": "Qǐng děng yíxià.",
+          "meaning": "Vui lòng chờ một lát."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 一下» trong bài «Làm thử với 一下»?",
+          "options": [
+            "一下 làm nhẹ yêu cầu hoặc nói hành động ngắn.",
+            "对 giới thiệu đối tượng của thái độ.",
+            "Nêu thứ tự làm việc."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «请等一下。» có nghĩa là gì?",
+          "options": [
+            "Tôi đã chờ nửa tiếng.",
+            "Vui lòng chờ một lát.",
+            "Trời tối rồi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_71",
+      "level": 2,
+      "title": "Trước rồi sau với 先…再",
+      "formula": "先 + V1，再 + V2",
+      "explanation": "Nêu thứ tự làm việc.",
+      "examples": [
+        {
+          "text": "先吃饭，再学习。",
+          "reading": "Xiān chīfàn, zài xuéxí.",
+          "meaning": "Ăn cơm trước, rồi học."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «先 + V1，再 + V2» trong bài «Trước rồi sau với 先…再»?",
+          "options": [
+            "Nêu thứ tự làm việc.",
+            "跟 chỉ người cùng tham gia hành động.",
+            "到 có thể biểu thị đạt được kết quả mong muốn."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «先吃饭，再学习。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy đi đến cửa.",
+            "Ăn cơm trước, rồi học.",
+            "Trời ngày càng nóng."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_72",
+      "level": 2,
+      "title": "Mới với 才",
+      "formula": "Thời gian + 才 + V",
+      "explanation": "才 hàm ý muộn hoặc ít hơn dự kiến.",
+      "examples": [
+        {
+          "text": "他十点才回来。",
+          "reading": "Tā shí diǎn cái huílái.",
+          "meaning": "Mười giờ anh ấy mới về."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Thời gian + 才 + V» trong bài «Mới với 才»?",
+          "options": [
+            "才 hàm ý muộn hoặc ít hơn dự kiến.",
+            "对 giới thiệu đối tượng của thái độ.",
+            "跟 chỉ người cùng tham gia hành động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «他十点才回来。» có nghĩa là gì?",
+          "options": [
+            "Vui lòng chờ một lát.",
+            "Tôi đã chờ nửa tiếng.",
+            "Mười giờ anh ấy mới về."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_73",
+      "level": 2,
+      "title": "Sớm với 就",
+      "formula": "Thời gian + 就 + V",
+      "explanation": "就 có thể nhấn mạnh sớm hơn dự kiến.",
+      "examples": [
+        {
+          "text": "他六点就起床了。",
+          "reading": "Tā liù diǎn jiù qǐchuáng le.",
+          "meaning": "Sáu giờ anh ấy đã dậy rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Thời gian + 就 + V» trong bài «Sớm với 就»?",
+          "options": [
+            "就 có thể nhấn mạnh sớm hơn dự kiến.",
+            "到 sau động từ có thể chỉ đích đạt tới.",
+            "再 diễn tả làm lại trong tương lai."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «他六点就起床了。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy nói rất nhanh.",
+            "Anh ấy đang họp.",
+            "Sáu giờ anh ấy đã dậy rồi."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_74",
+      "level": 2,
+      "title": "Lặp lại tương lai 再",
+      "formula": "再 + V",
+      "explanation": "再 diễn tả làm lại trong tương lai.",
+      "examples": [
+        {
+          "text": "请再说一遍。",
+          "reading": "Qǐng zài shuō yí biàn.",
+          "meaning": "Vui lòng nói lại một lần."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «再 + V» trong bài «Lặp lại tương lai 再»?",
+          "options": [
+            "懂 chỉ kết quả hiểu được.",
+            "再 diễn tả làm lại trong tương lai.",
+            "对 giới thiệu đối tượng của thái độ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «请再说一遍。» có nghĩa là gì?",
+          "options": [
+            "Vui lòng mở cửa giúp tôi.",
+            "Tôi đến từ Việt Nam.",
+            "Vui lòng nói lại một lần."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_75",
+      "level": 2,
+      "title": "Lặp lại đã xảy ra 又",
+      "formula": "又 + V + 了",
+      "explanation": "又 chỉ sự lặp lại đã xảy ra.",
+      "examples": [
+        {
+          "text": "他又迟到了。",
+          "reading": "Tā yòu chídào le.",
+          "meaning": "Anh ấy lại đến muộn rồi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «又 + V + 了» trong bài «Lặp lại đã xảy ra 又»?",
+          "options": [
+            "又 chỉ sự lặp lại đã xảy ra.",
+            "Diễn tả mức độ thay đổi theo thời gian.",
+            "到 có thể biểu thị đạt được kết quả mong muốn."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «他又迟到了。» có nghĩa là gì?",
+          "options": [
+            "Tôi đọc xong cuốn sách này rồi.",
+            "Anh ấy lại đến muộn rồi.",
+            "Tôi dùng điện thoại học."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_76",
+      "level": 2,
+      "title": "Thường xuyên 经常",
+      "formula": "经常 + V",
+      "explanation": "Đặt 经常 trước động từ để nói thói quen thường xuyên.",
+      "examples": [
+        {
+          "text": "我经常运动。",
+          "reading": "Wǒ jīngcháng yùndòng.",
+          "meaning": "Tôi thường tập thể dục."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «经常 + V» trong bài «Thường xuyên 经常»?",
+          "options": [
+            "得 nối động từ với nhận xét về mức độ hoặc cách làm.",
+            "Đặt 经常 trước động từ để nói thói quen thường xuyên.",
+            "Phủ định việc xảy ra, thường bỏ 了 chỉ hoàn tất."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我经常运动。» có nghĩa là gì?",
+          "options": [
+            "Cửa đang mở.",
+            "Tôi thường tập thể dục.",
+            "Anh ấy đi đến cửa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_77",
+      "level": 2,
+      "title": "Khoảng thời gian",
+      "formula": "V + 了 + khoảng thời gian",
+      "explanation": "Bổ ngữ thời lượng biểu thị hành động kéo dài bao lâu.",
+      "examples": [
+        {
+          "text": "我等了半个小时。",
+          "reading": "Wǒ děng le bàn ge xiǎoshí.",
+          "meaning": "Tôi đã chờ nửa tiếng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «V + 了 + khoảng thời gian» trong bài «Khoảng thời gian»?",
+          "options": [
+            "就 có thể nhấn mạnh sớm hơn dự kiến.",
+            "Bổ ngữ thời lượng biểu thị hành động kéo dài bao lâu.",
+            "才 hàm ý muộn hoặc ít hơn dự kiến."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我等了半个小时。» có nghĩa là gì?",
+          "options": [
+            "Tôi đã chờ nửa tiếng.",
+            "Tôi dùng điện thoại học.",
+            "Đi về bên trái."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_78",
+      "level": 2,
+      "title": "Dần dần với 越来越",
+      "formula": "越来越 + Adj",
+      "explanation": "Diễn tả mức độ thay đổi theo thời gian.",
+      "examples": [
+        {
+          "text": "天气越来越热。",
+          "reading": "Tiānqì yuèláiyuè rè.",
+          "meaning": "Trời ngày càng nóng."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «越来越 + Adj» trong bài «Dần dần với 越来越»?",
+          "options": [
+            "出去 chỉ chuyển động ra xa vị trí hiện tại.",
+            "Diễn tả mức độ thay đổi theo thời gian.",
+            "Đặt 正在 trước động từ để nhấn mạnh hành động đang diễn ra."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «天气越来越热。» có nghĩa là gì?",
+          "options": [
+            "Trời ngày càng nóng.",
+            "Tôi đọc hiểu được tiếng Trung.",
+            "Cửa đang mở."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_79",
+      "level": 3,
+      "title": "Bị động với 被",
+      "formula": "S + 被 + tác nhân + V",
+      "explanation": "被 đặt trước tác nhân trong câu bị động, nhấn mạnh người/vật chịu tác động.",
+      "examples": [
+        {
+          "text": "我的车被人偷了。",
+          "reading": "Wǒ de chē bèi rén tōu le.",
+          "meaning": "Xe của tôi bị người ta trộm."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «S + 被 + tác nhân + V» trong bài «Bị động với 被»?",
+          "options": [
+            "Thừa nhận một giả định bất lợi nhưng kết quả không đổi.",
+            "被 đặt trước tác nhân trong câu bị động, nhấn mạnh người/vật chịu tác động.",
+            "Diễn tả buộc phải làm do hoàn cảnh."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我的车被人偷了。» có nghĩa là gì?",
+          "options": [
+            "Xe của tôi bị người ta trộm.",
+            "Càng học càng thú vị.",
+            "Nếu bạn đến, tôi sẽ rất vui."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_80",
+      "level": 3,
+      "title": "Đồng thời với 一边…一边",
+      "formula": "一边 + V1，一边 + V2",
+      "explanation": "Diễn tả hai việc làm cùng lúc.",
+      "examples": [
+        {
+          "text": "她一边走路一边听音乐。",
+          "reading": "Tā yìbiān zǒulù yìbiān tīng yīnyuè.",
+          "meaning": "Cô ấy vừa đi bộ vừa nghe nhạc."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «一边 + V1，一边 + V2» trong bài «Đồng thời với 一边…一边»?",
+          "options": [
+            "Diễn tả hai việc làm cùng lúc.",
+            "Giới thiệu mục đích trước hành động chính.",
+            "Diễn tả phản ứng ngay sau sự việc."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «她一边走路一边听音乐。» có nghĩa là gì?",
+          "options": [
+            "Cô ấy vừa đi bộ vừa nghe nhạc.",
+            "Cô ấy không chỉ thông minh mà còn chăm chỉ.",
+            "Ngoài tiếng Trung tôi còn học tiếng Anh."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_81",
+      "level": 3,
+      "title": "Hễ…là với 一…就",
+      "formula": "一 + V，就 + V",
+      "explanation": "Diễn tả phản ứng ngay sau sự việc.",
+      "examples": [
+        {
+          "text": "我一到家就睡觉。",
+          "reading": "Wǒ yí dào jiā jiù shuìjiào.",
+          "meaning": "Vừa về nhà là tôi đi ngủ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «一 + V，就 + V» trong bài «Hễ…là với 一…就»?",
+          "options": [
+            "Diễn tả phản ứng ngay sau sự việc.",
+            "Diễn tả mức độ của hai yếu tố thay đổi cùng nhau.",
+            "Giới thiệu mục đích trước hành động chính."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我一到家就睡觉。» có nghĩa là gì?",
+          "options": [
+            "Vừa về nhà là tôi đi ngủ.",
+            "Cô ấy không chỉ thông minh mà còn chăm chỉ.",
+            "Quán này vừa rẻ vừa ngon."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_82",
+      "level": 3,
+      "title": "Càng…càng với 越…越",
+      "formula": "越 + V/Adj，越 + Adj",
+      "explanation": "Diễn tả mức độ của hai yếu tố thay đổi cùng nhau.",
+      "examples": [
+        {
+          "text": "越学越有意思。",
+          "reading": "Yuè xué yuè yǒu yìsi.",
+          "meaning": "Càng học càng thú vị."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «越 + V/Adj，越 + Adj» trong bài «Càng…càng với 越…越»?",
+          "options": [
+            "Loại một thành viên khỏi nhóm được bao quát.",
+            "Diễn tả A không đạt mức độ như B.",
+            "Diễn tả mức độ của hai yếu tố thay đổi cùng nhau."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «越学越有意思。» có nghĩa là gì?",
+          "options": [
+            "Ngoại trừ anh ấy, mọi người đều đến.",
+            "Càng học càng thú vị.",
+            "Nếu bạn đến, tôi sẽ rất vui."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_83",
+      "level": 3,
+      "title": "Không những với 不但…而且",
+      "formula": "不但 + A，而且 + B",
+      "explanation": "Bổ sung ý thứ hai, thường tăng mức độ.",
+      "examples": [
+        {
+          "text": "她不但聪明，而且很努力。",
+          "reading": "Tā búdàn cōngming, érqiě hěn nǔlì.",
+          "meaning": "Cô ấy không chỉ thông minh mà còn chăm chỉ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «不但 + A，而且 + B» trong bài «Không những với 不但…而且»?",
+          "options": [
+            "Loại một thành viên khỏi nhóm được bao quát.",
+            "Diễn tả phản ứng ngay sau sự việc.",
+            "Bổ sung ý thứ hai, thường tăng mức độ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «她不但聪明，而且很努力。» có nghĩa là gì?",
+          "options": [
+            "Cô ấy không chỉ thông minh mà còn chăm chỉ.",
+            "Quán này vừa rẻ vừa ngon.",
+            "Ngoại trừ anh ấy, mọi người đều đến."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_84",
+      "level": 3,
+      "title": "Nguyên nhân 因为…所以",
+      "formula": "因为 + nguyên nhân，所以 + kết quả",
+      "explanation": "Giới thiệu lý do và kết quả.",
+      "examples": [
+        {
+          "text": "因为下雨，所以我没去。",
+          "reading": "Yīnwèi xiàyǔ, suǒyǐ wǒ méi qù.",
+          "meaning": "Vì trời mưa nên tôi không đi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «因为 + nguyên nhân，所以 + kết quả» trong bài «Nguyên nhân 因为…所以»?",
+          "options": [
+            "Diễn tả điều kiện đủ.",
+            "Giới thiệu lý do và kết quả.",
+            "Bổ ngữ chỉ mức độ cực kỳ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «因为下雨，所以我没去。» có nghĩa là gì?",
+          "options": [
+            "Vì trời mưa nên tôi không đi.",
+            "Xe của tôi bị người ta trộm.",
+            "Dù bận đến đâu, anh ấy cũng học."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_85",
+      "level": 3,
+      "title": "Điều kiện 如果…就",
+      "formula": "如果 + điều kiện，就 + kết quả",
+      "explanation": "Dùng khi giả định điều kiện xảy ra.",
+      "examples": [
+        {
+          "text": "如果你来，我就很高兴。",
+          "reading": "Rúguǒ nǐ lái, wǒ jiù hěn gāoxìng.",
+          "meaning": "Nếu bạn đến, tôi sẽ rất vui."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «如果 + điều kiện，就 + kết quả» trong bài «Điều kiện 如果…就»?",
+          "options": [
+            "Dùng khi giả định điều kiện xảy ra.",
+            "Diễn tả A và B có mức độ giống nhau.",
+            "被 đặt trước tác nhân trong câu bị động, nhấn mạnh người/vật chịu tác động."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «如果你来，我就很高兴。» có nghĩa là gì?",
+          "options": [
+            "Nếu bạn đến, tôi sẽ rất vui.",
+            "Dù rất mệt tôi vẫn phải đi.",
+            "Ngoài tiếng Trung tôi còn học tiếng Anh."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_86",
+      "level": 3,
+      "title": "Chỉ cần với 只要…就",
+      "formula": "只要 + điều kiện，就 + kết quả",
+      "explanation": "Diễn tả điều kiện đủ.",
+      "examples": [
+        {
+          "text": "只要努力，就会进步。",
+          "reading": "Zhǐyào nǔlì, jiù huì jìnbù.",
+          "meaning": "Chỉ cần cố gắng là sẽ tiến bộ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «只要 + điều kiện，就 + kết quả» trong bài «Chỉ cần với 只要…就»?",
+          "options": [
+            "Nêu hai đặc điểm đồng thời.",
+            "Nhấn mạnh chi tiết của sự kiện đã xảy ra, như thời gian hay phương thức.",
+            "Diễn tả điều kiện đủ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «只要努力，就会进步。» có nghĩa là gì?",
+          "options": [
+            "Chỉ cần cố gắng là sẽ tiến bộ.",
+            "Tôi cao bằng bạn.",
+            "Cô ấy vừa đi bộ vừa nghe nhạc."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_87",
+      "level": 3,
+      "title": "Chỉ có…mới với 只有…才",
+      "formula": "只有 + điều kiện，才 + kết quả",
+      "explanation": "Diễn tả điều kiện cần.",
+      "examples": [
+        {
+          "text": "只有努力，才能成功。",
+          "reading": "Zhǐyǒu nǔlì, cái néng chénggōng.",
+          "meaning": "Chỉ có cố gắng mới có thể thành công."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «只有 + điều kiện，才 + kết quả» trong bài «Chỉ có…mới với 只有…才»?",
+          "options": [
+            "Diễn tả phản ứng ngay sau sự việc.",
+            "Diễn tả buộc phải làm do hoàn cảnh.",
+            "Diễn tả điều kiện cần."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «只有努力，才能成功。» có nghĩa là gì?",
+          "options": [
+            "Ngoài tiếng Trung tôi còn học tiếng Anh.",
+            "Chỉ có cố gắng mới có thể thành công.",
+            "Dù bận đến đâu, anh ấy cũng học."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_88",
+      "level": 3,
+      "title": "Dù…vẫn với 即使…也",
+      "formula": "即使 + điều kiện，也 + kết quả",
+      "explanation": "Thừa nhận một giả định bất lợi nhưng kết quả không đổi.",
+      "examples": [
+        {
+          "text": "即使很累，我也要去。",
+          "reading": "Jíshǐ hěn lèi, wǒ yě yào qù.",
+          "meaning": "Dù rất mệt tôi vẫn phải đi."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «即使 + điều kiện，也 + kết quả» trong bài «Dù…vẫn với 即使…也»?",
+          "options": [
+            "Thừa nhận một giả định bất lợi nhưng kết quả không đổi.",
+            "Diễn tả A và B có mức độ giống nhau.",
+            "Diễn tả điều kiện cần."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «即使很累，我也要去。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy là học sinh cao nhất lớp.",
+            "Dù rất mệt tôi vẫn phải đi.",
+            "Vì trời mưa nên tôi không đi."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_89",
+      "level": 3,
+      "title": "Bất kể với 无论…都",
+      "formula": "无论 + điều kiện，都 + kết quả",
+      "explanation": "Bao quát mọi trường hợp.",
+      "examples": [
+        {
+          "text": "无论多忙，他都学习。",
+          "reading": "Wúlùn duō máng, tā dōu xuéxí.",
+          "meaning": "Dù bận đến đâu, anh ấy cũng học."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «无论 + điều kiện，都 + kết quả» trong bài «Bất kể với 无论…都»?",
+          "options": [
+            "Bao quát mọi trường hợp.",
+            "Diễn tả điều kiện đủ.",
+            "Diễn tả A và B có mức độ giống nhau."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «无论多忙，他都学习。» có nghĩa là gì?",
+          "options": [
+            "Chỉ có cố gắng mới có thể thành công.",
+            "Vừa về nhà là tôi đi ngủ.",
+            "Dù bận đến đâu, anh ấy cũng học."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_90",
+      "level": 3,
+      "title": "Ngoài…còn với 除了…还",
+      "formula": "除了 + A，还 + B",
+      "explanation": "Bổ sung một đối tượng ngoài đối tượng đã nêu.",
+      "examples": [
+        {
+          "text": "除了中文，我还学英语。",
+          "reading": "Chúle Zhōngwén, wǒ hái xué Yīngyǔ.",
+          "meaning": "Ngoài tiếng Trung tôi còn học tiếng Anh."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «除了 + A，还 + B» trong bài «Ngoài…còn với 除了…还»?",
+          "options": [
+            "Diễn tả buộc phải làm do hoàn cảnh.",
+            "Diễn tả điều kiện đủ.",
+            "Bổ sung một đối tượng ngoài đối tượng đã nêu."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «除了中文，我还学英语。» có nghĩa là gì?",
+          "options": [
+            "Ngoài tiếng Trung tôi còn học tiếng Anh.",
+            "Vì sức khỏe, tôi tập thể dục mỗi ngày.",
+            "Vì trời mưa nên tôi không đi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_91",
+      "level": 3,
+      "title": "Ngoại trừ với 除了…都",
+      "formula": "除了 + A，其他 + 都",
+      "explanation": "Loại một thành viên khỏi nhóm được bao quát.",
+      "examples": [
+        {
+          "text": "除了他，大家都来了。",
+          "reading": "Chúle tā, dàjiā dōu lái le.",
+          "meaning": "Ngoại trừ anh ấy, mọi người đều đến."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «除了 + A，其他 + 都» trong bài «Ngoại trừ với 除了…都»?",
+          "options": [
+            "Diễn tả điều kiện cần.",
+            "Loại một thành viên khỏi nhóm được bao quát.",
+            "Giới thiệu lý do và kết quả."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «除了他，大家都来了。» có nghĩa là gì?",
+          "options": [
+            "Tôi đến vào hôm qua.",
+            "Quán này vừa rẻ vừa ngon.",
+            "Ngoại trừ anh ấy, mọi người đều đến."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_92",
+      "level": 3,
+      "title": "Kết hợp 既…又",
+      "formula": "既 + A，又 + B",
+      "explanation": "Nêu hai đặc điểm đồng thời.",
+      "examples": [
+        {
+          "text": "这家店既便宜又好吃。",
+          "reading": "Zhè jiā diàn jì piányi yòu hǎochī.",
+          "meaning": "Quán này vừa rẻ vừa ngon."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «既 + A，又 + B» trong bài «Kết hợp 既…又»?",
+          "options": [
+            "Nêu hai đặc điểm đồng thời.",
+            "Bổ sung ý thứ hai, thường tăng mức độ.",
+            "Thừa nhận một giả định bất lợi nhưng kết quả không đổi."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «这家店既便宜又好吃。» có nghĩa là gì?",
+          "options": [
+            "Ở đây đẹp tuyệt vời.",
+            "Quán này vừa rẻ vừa ngon.",
+            "Cô ấy không chỉ thông minh mà còn chăm chỉ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "zh_93",
+      "level": 3,
+      "title": "Hoặc với 或者",
+      "formula": "A 或者 B",
+      "explanation": "Dùng 或者 nối lựa chọn trong câu trần thuật.",
+      "examples": [
+        {
+          "text": "你可以坐车或者走路。",
+          "reading": "Nǐ kěyǐ zuòchē huòzhě zǒulù.",
+          "meaning": "Bạn có thể đi xe hoặc đi bộ."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A 或者 B» trong bài «Hoặc với 或者»?",
+          "options": [
+            "Nêu hai đặc điểm đồng thời.",
+            "Giới thiệu mục đích trước hành động chính.",
+            "Dùng 或者 nối lựa chọn trong câu trần thuật."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «你可以坐车或者走路。» có nghĩa là gì?",
+          "options": [
+            "Bạn có thể đi xe hoặc đi bộ.",
+            "Quán này vừa rẻ vừa ngon.",
+            "Xe của tôi bị người ta trộm."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_94",
+      "level": 3,
+      "title": "Nhấn mạnh 是…的",
+      "formula": "是 + thông tin + V + 的",
+      "explanation": "Nhấn mạnh chi tiết của sự kiện đã xảy ra, như thời gian hay phương thức.",
+      "examples": [
+        {
+          "text": "我是昨天来的。",
+          "reading": "Wǒ shì zuótiān lái de.",
+          "meaning": "Tôi đến vào hôm qua."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «是 + thông tin + V + 的» trong bài «Nhấn mạnh 是…的»?",
+          "options": [
+            "Nhấn mạnh chi tiết của sự kiện đã xảy ra, như thời gian hay phương thức.",
+            "Dùng khi giả định điều kiện xảy ra.",
+            "最 chỉ mức độ cao nhất trong phạm vi so sánh."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «我是昨天来的。» có nghĩa là gì?",
+          "options": [
+            "Tôi đến vào hôm qua.",
+            "Tôi buộc phải hủy kế hoạch.",
+            "Vì sức khỏe, tôi tập thể dục mỗi ngày."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_95",
+      "level": 3,
+      "title": "So sánh ngang bằng",
+      "formula": "跟 + B + 一样 + Adj",
+      "explanation": "Diễn tả A và B có mức độ giống nhau.",
+      "examples": [
+        {
+          "text": "我跟你一样高。",
+          "reading": "Wǒ gēn nǐ yíyàng gāo.",
+          "meaning": "Tôi cao bằng bạn."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «跟 + B + 一样 + Adj» trong bài «So sánh ngang bằng»?",
+          "options": [
+            "Giới thiệu mục đích trước hành động chính.",
+            "Diễn tả A và B có mức độ giống nhau.",
+            "Loại một thành viên khỏi nhóm được bao quát."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «我跟你一样高。» có nghĩa là gì?",
+          "options": [
+            "Tôi cao bằng bạn.",
+            "Cô ấy không chỉ thông minh mà còn chăm chỉ.",
+            "Dù bận đến đâu, anh ấy cũng học."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_96",
+      "level": 3,
+      "title": "Không bằng với 没有",
+      "formula": "A + 没有 + B + Adj",
+      "explanation": "Diễn tả A không đạt mức độ như B.",
+      "examples": [
+        {
+          "text": "今天没有昨天冷。",
+          "reading": "Jīntiān méiyǒu zuótiān lěng.",
+          "meaning": "Hôm nay không lạnh bằng hôm qua."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «A + 没有 + B + Adj» trong bài «Không bằng với 没有»?",
+          "options": [
+            "Bổ sung ý thứ hai, thường tăng mức độ.",
+            "Diễn tả A không đạt mức độ như B.",
+            "Giới thiệu lý do và kết quả."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «今天没有昨天冷。» có nghĩa là gì?",
+          "options": [
+            "Hôm nay không lạnh bằng hôm qua.",
+            "Tôi buộc phải hủy kế hoạch.",
+            "Ngoại trừ anh ấy, mọi người đều đến."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_97",
+      "level": 3,
+      "title": "So sánh nhất 最",
+      "formula": "最 + Adj",
+      "explanation": "最 chỉ mức độ cao nhất trong phạm vi so sánh.",
+      "examples": [
+        {
+          "text": "他是班上最高的学生。",
+          "reading": "Tā shì bān shàng zuì gāo de xuésheng.",
+          "meaning": "Anh ấy là học sinh cao nhất lớp."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «最 + Adj» trong bài «So sánh nhất 最»?",
+          "options": [
+            "最 chỉ mức độ cao nhất trong phạm vi so sánh.",
+            "Thừa nhận một giả định bất lợi nhưng kết quả không đổi.",
+            "Bổ sung ý thứ hai, thường tăng mức độ."
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Câu «他是班上最高的学生。» có nghĩa là gì?",
+          "options": [
+            "Quán này vừa rẻ vừa ngon.",
+            "Ở đây đẹp tuyệt vời.",
+            "Anh ấy là học sinh cao nhất lớp."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_98",
+      "level": 3,
+      "title": "Để mà với 为了",
+      "formula": "为了 + mục đích + hành động",
+      "explanation": "Giới thiệu mục đích trước hành động chính.",
+      "examples": [
+        {
+          "text": "为了健康，我每天运动。",
+          "reading": "Wèile jiànkāng, wǒ měitiān yùndòng.",
+          "meaning": "Vì sức khỏe, tôi tập thể dục mỗi ngày."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «为了 + mục đích + hành động» trong bài «Để mà với 为了»?",
+          "options": [
+            "最 chỉ mức độ cao nhất trong phạm vi so sánh.",
+            "Giới thiệu mục đích trước hành động chính.",
+            "Bổ ngữ chỉ mức độ cực kỳ."
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Câu «为了健康，我每天运动。» có nghĩa là gì?",
+          "options": [
+            "Vì sức khỏe, tôi tập thể dục mỗi ngày.",
+            "Chỉ có cố gắng mới có thể thành công.",
+            "Anh ấy là học sinh cao nhất lớp."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh_99",
+      "level": 3,
+      "title": "Mức cực đại 极了",
+      "formula": "Adj + 极了",
+      "explanation": "Bổ ngữ chỉ mức độ cực kỳ.",
+      "examples": [
+        {
+          "text": "这里美极了。",
+          "reading": "Zhèlǐ měi jí le.",
+          "meaning": "Ở đây đẹp tuyệt vời."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «Adj + 极了» trong bài «Mức cực đại 极了»?",
+          "options": [
+            "Dùng 或者 nối lựa chọn trong câu trần thuật.",
+            "被 đặt trước tác nhân trong câu bị động, nhấn mạnh người/vật chịu tác động.",
+            "Bổ ngữ chỉ mức độ cực kỳ."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «这里美极了。» có nghĩa là gì?",
+          "options": [
+            "Ngoại trừ anh ấy, mọi người đều đến.",
+            "Bạn có thể đi xe hoặc đi bộ.",
+            "Ở đây đẹp tuyệt vời."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "zh_100",
+      "level": 3,
+      "title": "Không thể không 不得不",
+      "formula": "不得不 + V",
+      "explanation": "Diễn tả buộc phải làm do hoàn cảnh.",
+      "examples": [
+        {
+          "text": "我不得不取消计划。",
+          "reading": "Wǒ bùdébù qǔxiāo jìhuà.",
+          "meaning": "Tôi buộc phải hủy kế hoạch."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cách dùng nào đúng với mẫu «不得不 + V» trong bài «Không thể không 不得不»?",
+          "options": [
+            "Diễn tả A và B có mức độ giống nhau.",
+            "Thừa nhận một giả định bất lợi nhưng kết quả không đổi.",
+            "Diễn tả buộc phải làm do hoàn cảnh."
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Câu «我不得不取消计划。» có nghĩa là gì?",
+          "options": [
+            "Anh ấy là học sinh cao nhất lớp.",
+            "Tôi buộc phải hủy kế hoạch.",
+            "Chỉ cần cố gắng là sẽ tiến bộ."
+          ],
+          "answer": 1
         }
       ]
     }
